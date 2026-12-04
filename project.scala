@@ -1,4 +1,4 @@
-//> using scala 3.9.0
+//> using scala 3.10.1
 //> using toolkit 0.9.2
 //> using options -Wconf:id=E222:s,id=E129:s
 //> using dep org.apache.commons:commons-digester3:3.2
