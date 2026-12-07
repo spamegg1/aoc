@@ -188,23 +188,23 @@ object Solving:
 
 object Test1:
   import DataDefs.*
-  val regs: Regs = (a = 729L, b = 0L, c = 0L)
-  given Prog     = List(0, 1, 5, 4, 3, 0)
-  lazy val res   = Solving.solve1(regs)
+  val regs: Regs  = (a = 729L, b = 0L, c = 0L)
+  given Prog      = List(0, 1, 5, 4, 3, 0)
+  lazy val res = Solving.solve1(regs)
 // Test1.res // part 1: 4,6,3,5,6,3,5,2,1,0
 
 object Test2:
   import DataDefs.*
-  val regs: Regs = (a = 2024L, b = 0L, c = 0L)
-  given Prog     = List(0, 3, 5, 4, 3, 0)
-  lazy val res   = Solving.solve2(regs)
+  val regs: Regs  = (a = 2024L, b = 0L, c = 0L)
+  given Prog      = List(0, 3, 5, 4, 3, 0)
+  lazy val res = Solving.solve2(regs)
 // Test2.res // part 2: 117440
 
 object Main:
   import DataDefs.*
   val regs: Regs   = (a = 63281501L, b = 0L, c = 0L)
   given prog: Prog = List(2, 4, 1, 5, 7, 5, 4, 5, 0, 3, 1, 6, 5, 5, 3, 0)
-  lazy val res1    = Solving.solve1(regs)
-  lazy val res2    = Solving.solve2(regs)
+  val res1 = Solving.solve1(regs)
+  val res2 = Solving.solve2(regs)
 // Main.res1 // part 1: 3,4,3,1,7,6,5,6,0
 // Main.res2 // part 2:
