@@ -54,15 +54,15 @@ object Solving:
   def solve2(line: String)(threshold: Int) = walk(line).count(_ >= threshold)
 
 object Test:
-  lazy val file  = os.pwd / "2018" / "20" / "20.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = lines map Solving.solve1
+  val file      = os.pwd / "2018" / "20" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = lines map Solving.solve1
 
 object Main:
-  lazy val file = os.pwd / "2018" / "20" / "20.input.txt"
+  val file      = os.pwd / "2018" / "20" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)(1000)
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)(1000)
 
 @main
 def run: Unit =

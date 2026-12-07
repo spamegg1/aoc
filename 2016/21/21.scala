@@ -87,16 +87,16 @@ object Solving:
     .foldLeft(pass)((scramble, op) => scramble.operate(op))
 
 object Test:
-  lazy val file  = os.pwd / "2016" / "21" / "21.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)("abcde")
-  lazy val res2  = Solving.solve2(lines)("decab")
+  val file      = os.pwd / "2016" / "21" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)("abcde")
+  val res2 = Solving.solve2(lines)("decab")
 
 object Main:
-  lazy val file  = os.pwd / "2016" / "21" / "21.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)("abcdefgh")
-  lazy val res2  = Solving.solve2(lines)("fbgdceah")
+  val file      = os.pwd / "2016" / "21" / "input"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)("abcdefgh")
+  val res2 = Solving.solve2(lines)("fbgdceah")
 
 @main
 def run: Unit =

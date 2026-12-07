@@ -87,7 +87,7 @@ import collection.mutable.Queue
 object DataDefs:
   type Component = String
   case class Node(component: Component, connections: List[Component])
-  type MyEdge = UnDiEdge[Component]
+  type MyEdge  = UnDiEdge[Component]
   type MyGraph = Graph[Component, MyEdge]
 
 object Parsing:
@@ -104,7 +104,7 @@ object Solving:
   def populate(nodes: Seq[Node]): MyGraph =
     val graph: MyGraph = Graph.empty
     for
-      node <- nodes
+      node       <- nodes
       connection <- node.connections
     do graph += node.component ~ connection
     graph
@@ -123,19 +123,19 @@ object Solving:
     else helper(graph)(subgraph)(crossing)
 
   def solve1(lines: Seq[String]): Long =
-    val nodes = Parsing.parseComponents(lines)
-    val graph = populate(nodes)
+    val nodes             = Parsing.parseComponents(lines)
+    val graph             = populate(nodes)
     val subgraph: MyGraph = Graph.empty
-    val threeEdges = helper(graph)(subgraph)(Set[MyEdge]())
+    val threeEdges        = helper(graph)(subgraph)(Set[MyEdge]())
     graph --= threeEdges
     graph.componentTraverser().map(_.nodes.size).product
 
 object Test:
-  val lines = os.read.lines(os.pwd / "2023" / "25" / "25.test.input.txt")
-  lazy val res1 = Solving.solve1(lines)
+  val lines = os.read.lines(os.pwd / "2023" / "25" / "test")
+  val res1  = Solving.solve1(lines)
 // Test.res1 // part 1: 54
 
 object Main:
-  private val lines = os.read.lines(os.pwd / "2023" / "25" / "25.input.txt")
-  lazy val res1 = Solving.solve1(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "25" / "input")
+  val res1          = Solving.solve1(lines)
 // Main.res1 // part 1: ???

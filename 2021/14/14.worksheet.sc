@@ -49,7 +49,7 @@ object Solving:
   val solve2 = solve(40)
 
 object Test:
-  val file     = os.pwd / "2021" / "14" / "14.test.input.txt"
+  val file     = os.pwd / "2021" / "14" / "test"
   val lines    = os.read.lines(file)
   val template = "NNCB"
   val res1     = Solving.solve1(lines, template)
@@ -58,7 +58,7 @@ object Test:
 // Test.res2 // part 2: 2188189693529
 
 object Main:
-  val file     = os.pwd / "2021" / "14" / "14.input.txt"
+  val file     = os.pwd / "2021" / "14" / "input"
   val template = "PBVHVOCOCFFNBCNCCBHK"
   val lines    = os.read.lines(file)
   val res1     = Solving.solve1(lines, template)

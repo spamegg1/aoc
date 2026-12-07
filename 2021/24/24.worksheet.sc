@@ -50,7 +50,7 @@ object Solving:
   def solve2(lines: Seq[String]) = constraints(Parsing.parse(lines)).map(_.min).mkString
 
 object Main:
-  val file  = os.pwd / "2021" / "24" / "24.input.txt"
+  val file  = os.pwd / "2021" / "24" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)

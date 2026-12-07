@@ -47,17 +47,17 @@ object Solving:
   def solve2(lines: Seq[String]) = solve(lines)(Ordering.by(identity))
 
 object Test:
-  lazy val file  = os.pwd / "2017" / "24" / "24.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file      = os.pwd / "2017" / "24" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)
 // Test.res1 // part 1: 31
 // Test.res2 // part 2: 19
 
 object Main:
-  lazy val file  = os.pwd / "2017" / "24" / "24.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file      = os.pwd / "2017" / "24" / "input"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)
 // Main.res1 // part 1: 1511
 // Main.res2 // part 2: 1471

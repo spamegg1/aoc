@@ -133,7 +133,7 @@ the north support beams?
  */
 object DataDefs:
   type Rock = Char
-  type Row = Vector[Rock]
+  type Row  = Vector[Rock]
   extension (row: Row)
     private def rollWestNoHashes: Row =
       val (ohs, dots) = row.partition(_ == 'O')
@@ -146,7 +146,7 @@ object DataDefs:
         val (noHashes, tail) =
           (current.takeWhile(_ != '#'), current.dropWhile(_ != '#'))
         val (hashes, rest) = (tail.takeWhile(_ == '#'), tail.dropWhile(_ == '#'))
-        val newAcc = acc ++ noHashes.rollWestNoHashes ++ hashes
+        val newAcc         = acc ++ noHashes.rollWestNoHashes ++ hashes
         helper(rest)(newAcc)
 
     def west: Row = helper(row)(Vector())
@@ -154,13 +154,13 @@ object DataDefs:
 
   type Platform = Vector[Row]
   extension (platform: Platform)
-    private def cols: Platform = platform.transpose
-    def rollNorth: Platform = cols.map(_.west).transpose
+    private def cols: Platform      = platform.transpose
+    def rollNorth: Platform         = cols.map(_.west).transpose
     private def rollSouth: Platform = platform.reverse.rollNorth.reverse
-    private def rollWest: Platform = platform.map(_.west)
-    private def rollEast: Platform = platform.map(_.east)
-    def runCycle: Platform = platform.rollNorth.rollWest.rollSouth.rollEast
-    def show: String = platform.map(_.mkString).mkString("\n")
+    private def rollWest: Platform  = platform.map(_.west)
+    private def rollEast: Platform  = platform.map(_.east)
+    def runCycle: Platform          = platform.rollNorth.rollWest.rollSouth.rollEast
+    def show: String                = platform.map(_.mkString).mkString("\n")
 
 object Parsing:
   import DataDefs.*
@@ -196,23 +196,23 @@ object Solving:
 
   def solve1(file: String) = loadOf(Parsing.parsePlatform(file).rollNorth)
   def solve2(file: String) =
-    val platform = Parsing.parsePlatform(file)
+    val platform     = Parsing.parsePlatform(file)
     val (start, end) = findCycle(platform)
-    val cycleSize = end - start
-    val times = (1000000000 - start) % cycleSize + start
+    val cycleSize    = end - start
+    val times        = (1000000000 - start) % cycleSize + start
     loadOf(runCycles(platform)(times))
 
 object Test:
   import DataDefs.*
-  private lazy val lines = os.read(os.pwd / "2023" / "14" / "14.test.input.txt")
-  lazy val res1 = Solving.solve1(lines)
-  lazy val res2 = Solving.solve2(lines)
+  private val lines = os.read(os.pwd / "2023" / "14" / "test")
+  val res1     = Solving.solve1(lines)
+  val res2     = Solving.solve2(lines)
 // Test.res1 // part 1: 136
 // Test.res2 // part 2: 64
 
 object Main:
-  private lazy val lines = os.read(os.pwd / "2023" / "14" / "14.input.txt")
-  lazy val res1 = Solving.solve1(lines)
-  lazy val res2 = Solving.solve2(lines)
+  private val lines = os.read(os.pwd / "2023" / "14" / "input")
+  val res1     = Solving.solve1(lines)
+  val res2     = Solving.solve2(lines)
 // Main.res1 // part 1: 110779
 // Main.res2 // part 2: 86069

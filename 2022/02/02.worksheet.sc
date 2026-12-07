@@ -55,7 +55,7 @@ object Solving:
   val solve2 = solve(Parsing.parseRound2)
 
 object Test:
-  val file  = os.pwd / "2022" / "02" / "02.test.input.txt"
+  val file  = os.pwd / "2022" / "02" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)
@@ -63,7 +63,7 @@ object Test:
 // Test.res2 // part 2: 12
 
 object Main:
-  val file  = os.pwd / "2022" / "02" / "02.input.txt"
+  val file  = os.pwd / "2022" / "02" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)

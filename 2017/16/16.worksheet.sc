@@ -54,15 +54,15 @@ object Solving:
     memo.find((string, int) => int == index).get._1
 
 object Test:
-  lazy val file = os.pwd / "2017" / "16" / "16.test.input.txt"
+  val file      = os.pwd / "2017" / "16" / "test"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)("abcde")
+  val res1 = Solving.solve1(line)("abcde")
 // Test.res1 // part 1: baedc
 
 object Main:
-  lazy val file = os.pwd / "2017" / "16" / "16.input.txt"
+  val file      = os.pwd / "2017" / "16" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)("abcdefghijklmnop")
-  lazy val res2 = Solving.solve2(line)("abcdefghijklmnop")
+  val res1 = Solving.solve1(line)("abcdefghijklmnop")
+  val res2 = Solving.solve2(line)("abcdefghijklmnop")
 // Main.res1 // part 1: hmefajngplkidocb
 // Main.res2 // part 2: fbidepghmjklcnoa

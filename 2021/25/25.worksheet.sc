@@ -46,13 +46,13 @@ object Solving:
   def solve1(lines: Seq[String]) = loop(Parsing.parse(lines), 1)
 
 object Test:
-  val file  = os.pwd / "2021" / "25" / "25.test.input.txt"
+  val file  = os.pwd / "2021" / "25" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
 // Test.res1 // part 1: 58
 
 object Main:
-  val file  = os.pwd / "2021" / "25" / "25.input.txt"
+  val file  = os.pwd / "2021" / "25" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
 // Main.res1 // part 1: 534

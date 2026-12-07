@@ -40,7 +40,7 @@ object Solving:
     helper(Cpu(code), "", Seq())
 
 object Main:
-  lazy val file = os.pwd / "2019" / "25" / "25.input.txt"
+  val file      = os.pwd / "2019" / "25" / "input"
   lazy val line = os.read.lines(file).head
   lazy val res  = Solving.solve(line)
 

@@ -207,8 +207,8 @@ object Solving:
   import DataDefs.*
 
   def solve1(start: Pos)(finish: Pos)(using maze: Seq[String]) =
-    var reins  = Reins(start)
-    var res = Seq.empty[Rein]
+    var reins = Reins(start)
+    var res   = Seq.empty[Rein]
 
     while res.size < 5 do
       println(res.size)
@@ -221,21 +221,21 @@ object Solving:
   def solve2(maze: Seq[String])(start: Pos)(finish: Pos) = 0L
 
 object Test:
-  lazy val lines1   = os.read.lines(os.pwd / "2024" / "16" / "16.test.input.1.txt")
-  lazy val lines2   = os.read.lines(os.pwd / "2024" / "16" / "16.test.input.2.txt")
-  lazy val res11 = Solving.solve1((13, 1))((1, 13))(using lines1)
-  lazy val res12 = Solving.solve1((15, 1))((1, 15))(using lines2)
-  lazy val res21 = Solving.solve2(lines1) // 45
-  lazy val res22 = Solving.solve2(lines1) // 64
+  val lines1 = os.read.lines(os.pwd / "2024" / "16" / "16.test.input.1.txt")
+  val lines2 = os.read.lines(os.pwd / "2024" / "16" / "16.test.input.2.txt")
+  val res11  = Solving.solve1((13, 1))((1, 13))(using lines1)
+  val res12  = Solving.solve1((15, 1))((1, 15))(using lines2)
+  val res21  = Solving.solve2(lines1) // 45
+  val res22  = Solving.solve2(lines1) // 64
 
 object Main:
-  lazy val lines   = os.read.lines(os.pwd / "2024" / "16" / "16.input.txt")
-  lazy val res1 = Solving.solve1((139, 1))((1, 139))(using lines)
-  lazy val res2 = Solving.solve2(lines)
+  val lines = os.read.lines(os.pwd / "2024" / "16" / "input")
+  val res1  = Solving.solve1((139, 1))((1, 139))(using lines)
+  val res2  = Solving.solve2(lines)
 
 @main
 def run: Unit =
   // println(Test.res11) // part 1: 7036
   // println(Test.res12) // part 1: 11048
-  println(Main.res1)     // part 1: 160624
-  println(Main.res1)     // part 2: 692
+  println(Main.res1) // part 1: 160624
+  println(Main.res1) // part 2: 692

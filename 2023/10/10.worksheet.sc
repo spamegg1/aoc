@@ -279,9 +279,9 @@ object Solving:
   import DataDefs.*, Exit.*
 
   def findLoop(maze: Maze[Coord])(animal: Coord): Loop =
-    var exit: Exit = animal.exits.head
+    var exit: Exit  = animal.exits.head
     var next: Coord = animal.neighbors(maze)(exit)
-    var loop = List(animal)
+    var loop        = List(animal)
     while !next.overlaps(animal) do
       loop = next :: loop
       val (exit1, exit2) = (next.exits.head, next.exits.tail.head)
@@ -293,33 +293,33 @@ object Solving:
     for row <- 0 until mazeSize yield loop.filter(_.row == row)
 
   def solve1(lines: IndexedSeq[String])(animal: Coord): Int = // part 1
-    val exitMaze = Parsing.parseExits(lines)
+    val exitMaze  = Parsing.parseExits(lines)
     val coordMaze = Parsing.parseCoords(exitMaze)
-    val loop = findLoop(coordMaze)(animal)
+    val loop      = findLoop(coordMaze)(animal)
     loop.size / 2
 
 object Test:
   import DataDefs.*, Exit.*
 
-  private lazy val lines1 = os.read.lines(os.pwd / "2023" / "10" / "10.test.input.1.txt")
+  private val lines1      = os.read.lines(os.pwd / "2023" / "10" / "10.test.input.1.txt")
   private lazy val animal = Coord(2, 0, List(S, E)) // just look at the input for this.
-  lazy val res1 = Solving.solve1(lines1)(animal)
+  val res1           = Solving.solve1(lines1)(animal)
 
-  private lazy val lines2 = os.read.lines(os.pwd / "2023" / "10" / "10.test.input.2.txt")
+  private val lines2       = os.read.lines(os.pwd / "2023" / "10" / "10.test.input.2.txt")
   private lazy val animal2 = Coord(0, 4, List(S, W)) // just look at the input for this.
-  private lazy val exitMaze2 = Parsing.parseExits(lines2)
+  private lazy val exitMaze2  = Parsing.parseExits(lines2)
   private lazy val coordMaze2 = Parsing.parseCoords(exitMaze2)
-  private lazy val loop2 = Solving.findLoop(coordMaze2)(animal2)
-  private lazy val loopLines = Solving.loopByLines(20)(loop2)
-  lazy val res2 = 0
+  private lazy val loop2      = Solving.findLoop(coordMaze2)(animal2)
+  private lazy val loopLines  = Solving.loopByLines(20)(loop2)
+  val res2               = 0
 // Test.res1 // part 1: 8
 // Test.res2 // part 2: 10
 
 object Main:
   import DataDefs.*, Exit.*
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "10" / "10.input.txt")
+  private val lines       = os.read.lines(os.pwd / "2023" / "10" / "input")
   private lazy val animal = Coord(111, 14, List(N, E)) // just look at the input for this.
-  lazy val res1 = Solving.solve1(lines)(animal)
-  lazy val res2 = 0
+  val res1           = Solving.solve1(lines)(animal)
+  val res2           = 0
 // Main.res1 // part 1: 6812
 // Main.res2 // part 2: 527

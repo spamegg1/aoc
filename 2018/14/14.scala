@@ -39,12 +39,12 @@ object Solving:
       ._2
 
 object Test:
-  lazy val res1 = Solving.solve1(2018)
-  lazy val res2 = Solving.solve2(59414)
+  val res1 = Solving.solve1(2018)
+  val res2 = Solving.solve2(59414)
 
 object Main:
-  lazy val res1 = Solving.solve1(540391)
-  lazy val res2 = Solving.solve2(540391)
+  val res1 = Solving.solve1(540391)
+  val res2 = Solving.solve2(540391)
 
 @main
 def run: Unit =

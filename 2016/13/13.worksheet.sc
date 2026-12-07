@@ -51,7 +51,7 @@ object Main:
   lazy val input = 1358L
   lazy val start = (x = 1L, y = 1L)
   lazy val goal  = (x = 31L, y = 39L)
-  lazy val res1  = Solving.solve1(input)(start, goal)._1.size - 1
-  lazy val res2  = Solving.solve2(input)(start, goal)._2.size
+  val res1  = Solving.solve1(input)(start, goal)._1.size - 1
+  val res2  = Solving.solve2(input)(start, goal)._2.size
 // Main.res1 // part 1: 96
 // Main.res2 // part 2: 141

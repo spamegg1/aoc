@@ -16,8 +16,7 @@ object Solving:
 
   def solve1(line: String) =
     val cpu = Cpu(Parsing.parse(line))
-    val out: Seq[String] = cpu
-      .allOut
+    val out: Seq[String] = cpu.allOut
       .map(_.toChar)
       .mkString
       .split("\n")
@@ -37,31 +36,31 @@ object Solving:
 
   def printPath(line: String) = // result is saved in 17.txt
     val cpu = Cpu(Parsing.parse(line))
-    val out = cpu
-      .allOut
+    val out = cpu.allOut
       .map(_.toChar)
       .mkString
     println(out)
 
   // Based on the path in 17.txt, written manually:
-  val fullPath   = "R,6,L,12,R,6,R,6,L,12,R,6,L,12,R,6,L,8,L,12,R,12,L,10,L,10,L,12,R,6,L,8,L,12,R,12,L,10,L,10,L,12,R,6,L,8,L,12,R,12,L,10,L,10,L,12,R,6,L,8,L,12,R,6,L,12,R,6"
+  val fullPath =
+    "R,6,L,12,R,6,R,6,L,12,R,6,L,12,R,6,L,8,L,12,R,12,L,10,L,10,L,12,R,6,L,8,L,12,R,12,L,10,L,10,L,12,R,6,L,8,L,12,R,12,L,10,L,10,L,12,R,6,L,8,L,12,R,6,L,12,R,6"
   val mainRoutine = "A,A,B,C,B,C,B,C,B,A"
   val functionA   = "R,6,L,12,R,6" // figured out these by looking at repeating patterns.
   val functionB   = "L,12,R,6,L,8,L,12"
   val functionC   = "R,12,L,10,L,10"
-  val videoFeed   = "n" // no, we don't want video feed
-  val movements = Seq(mainRoutine, functionA, functionB, functionC, videoFeed)
+  val videoFeed   = "n"            // no, we don't want video feed
+  val movements   = Seq(mainRoutine, functionA, functionB, functionC, videoFeed)
 
   def solve2(line: String) =
-    val cpu = Cpu(Parsing.parse(line).updated(0, 2L))
+    val cpu   = Cpu(Parsing.parse(line).updated(0, 2L))
     val input = movements.flatMap(_ + "\n").map(_.toLong) // convert to ASCII
     cpu.withIn(input*).allOut.last
 
 object Main:
-  lazy val file = os.pwd / "2019" / "17" / "17.input.txt"
+  val file      = os.pwd / "2019" / "17" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)
 
 @main
 def run: Unit =

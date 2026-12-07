@@ -51,20 +51,20 @@ object Solving:
     2 * lcm(lcm(halfX, halfY), halfZ)
 
 object Test:
-  lazy val file1  = os.pwd / "2019" / "12" / "12.test.input.1.txt"
-  lazy val file2  = os.pwd / "2019" / "12" / "12.test.input.2.txt"
-  lazy val lines1 = os.read.lines(file1)
-  lazy val lines2 = os.read.lines(file2)
-  lazy val res11  = Solving.solve1(lines1)(10)
-  lazy val res12  = Solving.solve1(lines2)(100)
-  lazy val res21  = Solving.solve2(lines1)
-  lazy val res22  = Solving.solve2(lines2)
+  val file1      = os.pwd / "2019" / "12" / "12.test.input.1.txt"
+  val file2      = os.pwd / "2019" / "12" / "12.test.input.2.txt"
+  val lines1     = os.read.lines(file1)
+  val lines2     = os.read.lines(file2)
+  val res11 = Solving.solve1(lines1)(10)
+  val res12 = Solving.solve1(lines2)(100)
+  val res21 = Solving.solve2(lines1)
+  val res22 = Solving.solve2(lines2)
 
 object Main:
-  lazy val file  = os.pwd / "2019" / "12" / "12.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)(1000)
-  lazy val res2  = Solving.solve2(lines)
+  val file      = os.pwd / "2019" / "12" / "input"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)(1000)
+  val res2 = Solving.solve2(lines)
 
 @main
 def run: Unit =

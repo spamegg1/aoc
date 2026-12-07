@@ -44,17 +44,17 @@ object Solving:
     (santaHouses union robotHouses).size
 
 object Test:
-  lazy val file = os.pwd / "2015" / "03" / "03.test.input.txt"
+  val file      = os.pwd / "2015" / "03" / "test"
   lazy val line = os.read(file)
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1      = Solving.solve1(line)
+  val res2      = Solving.solve2(line)
 // Test.res1 // part 1: 5
 // Test.res2 // part 2: 13
 
 object Main:
-  lazy val file = os.pwd / "2015" / "03" / "03.input.txt"
+  val file      = os.pwd / "2015" / "03" / "input"
   lazy val line = os.read(file)
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1      = Solving.solve1(line)
+  val res2      = Solving.solve2(line)
 // Main.res1 // part 1: 2572
 // Main.res2 // part 2: 2631

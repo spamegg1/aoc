@@ -29,16 +29,16 @@ object Solving:
     solve(Parsing.parse2(line)(repeats))(phase2)(phases)
 
 object Test:
-  lazy val file  = os.pwd / "2019" / "16" / "16.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = lines map Solving.solve1(100)
-  lazy val res2  = lines map Solving.solve2(100)(10000)
+  val file      = os.pwd / "2019" / "16" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = lines map Solving.solve1(100)
+  val res2 = lines map Solving.solve2(100)(10000)
 
 object Main:
-  lazy val file = os.pwd / "2019" / "16" / "16.input.txt"
+  val file      = os.pwd / "2019" / "16" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(100)(line)
-  lazy val res2 = Solving.solve2(100)(10000)(line)
+  val res1 = Solving.solve1(100)(line)
+  val res2 = Solving.solve2(100)(10000)(line)
 
 @main
 def run: Unit =

@@ -66,17 +66,17 @@ object Solving:
     res + (if res < 0 then div else 0)
 
 object Test:
-  lazy val file  = os.pwd / "2020" / "13" / "13.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines.head)(939L)
-  lazy val res2  = lines map Solving.solve2
+  val file      = os.pwd / "2020" / "13" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines.head)(939L)
+  val res2 = lines map Solving.solve2
 // Test.res1 // part 1: 59,5 = 295
 // Test.res2 // part 2: 1068781,3417,754018,779210,1261476,1202161486
 
 object Main:
-  lazy val file = os.pwd / "2020" / "13" / "13.input.txt"
+  val file      = os.pwd / "2020" / "13" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)(1000390L)
-  lazy val res2 = Solving.solve2(line)
+  val res1 = Solving.solve1(line)(1000390L)
+  val res2 = Solving.solve2(line)
 // Main.res1 // part 1: 2298
 // Main.res2 // part 2: 783685719679632

@@ -29,17 +29,17 @@ object Solving:
     state.time
 
 object Test:
-  lazy val file  = os.pwd / "2016" / "15" / "15.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res   = Solving.solve(lines)
+  val file     = os.pwd / "2016" / "15" / "test"
+  val lines    = os.read.lines(file)
+  lazy val res = Solving.solve(lines)
 // Test.res // part 1: 5
 
 object Main:
-  lazy val file1  = os.pwd / "2016" / "15" / "15.input.1.txt"
-  lazy val file2  = os.pwd / "2016" / "15" / "15.input.2.txt"
-  lazy val lines1 = os.read.lines(file1)
-  lazy val lines2 = os.read.lines(file2)
-  lazy val res1   = Solving.solve(lines1)
-  lazy val res2   = Solving.solve(lines2)
+  val file1  = os.pwd / "2016" / "15" / "15.input.1.txt"
+  val file2  = os.pwd / "2016" / "15" / "15.input.2.txt"
+  val lines1 = os.read.lines(file1)
+  val lines2 = os.read.lines(file2)
+  val res1   = Solving.solve(lines1)
+  val res2   = Solving.solve(lines2)
 // Main.res1 // part 1: 121834
 // Main.res2 // part 2: 3208099

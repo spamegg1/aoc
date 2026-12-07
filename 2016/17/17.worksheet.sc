@@ -53,12 +53,12 @@ object Solving:
   def solve2(code: String) = solve(code).maxBy(_.path.length).path.length
 
 object Test:
-  lazy val res11 = Solving.solve1("ihgpwlah")
-  lazy val res12 = Solving.solve1("kglvqrro")
-  lazy val res13 = Solving.solve1("ulqzkmiv")
-  lazy val res21 = Solving.solve2("ihgpwlah")
-  lazy val res22 = Solving.solve2("kglvqrro")
-  lazy val res23 = Solving.solve2("ulqzkmiv")
+  val res11 = Solving.solve1("ihgpwlah")
+  val res12 = Solving.solve1("kglvqrro")
+  val res13 = Solving.solve1("ulqzkmiv")
+  val res21 = Solving.solve2("ihgpwlah")
+  val res22 = Solving.solve2("kglvqrro")
+  val res23 = Solving.solve2("ulqzkmiv")
 // Test.res11 // part 1: DDRRRD
 // Test.res12 // part 1: DDUDRLRRUDRD
 // Test.res13 // part 1: DRURDRUDDLLDLUURRDULRLDUUDDDRR
@@ -67,7 +67,7 @@ object Test:
 // Test.res23 // part 2: 830
 
 object Main:
-  lazy val res1 = Solving.solve1("veumntbg")
-  lazy val res2 = Solving.solve2("veumntbg")
+  val res1 = Solving.solve1("veumntbg")
+  val res2 = Solving.solve2("veumntbg")
 // Main.res1 // part 1: DDRRULRDRD
 // Main.res2 // part 2: 536

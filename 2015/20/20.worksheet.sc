@@ -32,13 +32,13 @@ object Solving:
     house
 
 object Test:
-  lazy val res1 = Solving.solve1(150L)
-  lazy val res2 = Solving.solve2(150L)
+  val res1 = Solving.solve1(150L)
+  val res2 = Solving.solve2(150L)
 // Test.res1 // part 1: 8
 // Test.res2 // part 2: 8
 
 object Main:
-  lazy val res1 = Solving.solve1(33100000L)
-  lazy val res2 = Solving.solve2(33100000L)
+  val res1 = Solving.solve1(33100000L)
+  val res2 = Solving.solve2(33100000L)
 // Main.res1 // part 1: 776160
 // Main.res2 // part 2: 786240

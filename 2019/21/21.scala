@@ -20,10 +20,10 @@ object Solving:
   def solve2(line: String) = survey(Parsing.parse(line), WALK ++ RUN.appended("RUN"))
 
 object Main:
-  lazy val file = os.pwd / "2019" / "21" / "21.input.txt"
+  val file      = os.pwd / "2019" / "21" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)
 
 @main
 def run: Unit =

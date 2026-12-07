@@ -26,13 +26,13 @@ object Solving:
     (wrapArounds * Size) + finalColour
 
 object Test:
-  val file  = os.pwd / "2026" / "02" / "02.test.input.txt"
+  val file  = os.pwd / "2026" / "02" / "test"
   val lines = os.read.lines(file)
   val res1  = lines map Solving.solve1
   val res2  = lines map Solving.solve2
 
 object Main:
-  val file  = os.pwd / "2026" / "02" / "02.input.txt"
+  val file  = os.pwd / "2026" / "02" / "input"
   val lines = os.read.lines(file).head
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)

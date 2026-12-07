@@ -21,17 +21,17 @@ object Solving:
     (newSizes.sum, lines.map(_.length).sum)
 
 object Test:
-  lazy val file  = os.pwd / "2015" / "08" / "08.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file  = os.pwd / "2015" / "08" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Test.res1 // part 1: (23, 11) = 12
 // Test.res2 // part 2: (42, 23) = 19
 
 object Main:
-  lazy val file  = os.pwd / "2015" / "08" / "08.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file  = os.pwd / "2015" / "08" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: (6195, 4845) = 1350
 // Main.res2 // part 2: (8280, 6195) = 2085

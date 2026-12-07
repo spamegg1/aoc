@@ -49,14 +49,14 @@ object Solving:
       .size
 
 object Test:
-  lazy val file  = os.pwd / "2017" / "25" / "25.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res   = Solving.solve(lines)
+  val file     = os.pwd / "2017" / "25" / "test"
+  val lines    = os.read.lines(file)
+  lazy val res = Solving.solve(lines)
 
 object Main:
-  lazy val file  = os.pwd / "2017" / "25" / "25.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res   = Solving.solve(lines)
+  val file     = os.pwd / "2017" / "25" / "input"
+  val lines    = os.read.lines(file)
+  lazy val res = Solving.solve(lines)
 
 @main
 def run: Unit =

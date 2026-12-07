@@ -205,8 +205,8 @@ object Main:
   lazy val player = Character(50, 500, 0, 0)
   lazy val boss   = Character(58, 0, 9, 0)
   lazy val start  = State(player, boss, Player, Nil, 0)
-  lazy val res1   = Solving.solve(hard = false)
-  lazy val res2   = Solving.solve(hard = true)
+  val res1        = Solving.solve(hard = false)
+  val res2        = Solving.solve(hard = true)
 
 @main
 def run: Unit =

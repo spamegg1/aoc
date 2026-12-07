@@ -54,7 +54,7 @@ throughout execution. For now, consider the signal strength (the cycle number
 multiplied by the value of the X register) during the 20th cycle and every 40
 cycles after that (that is, during the 20th, 60th, 100th, 140th, 180th, and 220th cycles).
 
-For example, consider this larger program: 10.test.input.txt
+For example, consider this larger program: test
 
 The interesting signal strengths can be determined as follows:
 

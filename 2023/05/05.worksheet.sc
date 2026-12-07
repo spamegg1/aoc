@@ -164,7 +164,7 @@ the initial seed numbers?
 object DataDefs:
   type Seed = Long
   case class Triple(src: Long, dest: Long, range: Long):
-    def contains(other: Long) = src <= other && other < src + range
+    def contains(other: Long)      = src <= other && other < src + range
     def corresponding(other: Long) = dest + (other - src)
 
 object Parsing:
@@ -201,89 +201,89 @@ object Solving:
       case Some(triple) => triple.corresponding(query)
 
 object TestIndices: // line numbers in the input file.
-  val ls = os.read.lines(os.pwd / "2023" / "05" / "05.test.input.txt")
-  val seedsIndex = ls.indexWhere(_.startsWith("seeds:"))
-  val seedToSoil = ls.indexWhere(_ == "seed-to-soil map:")
-  val soilToFert = ls.indexWhere(_ == "soil-to-fertilizer map:")
-  val fertToWater = ls.indexWhere(_ == "fertilizer-to-water map:")
+  val ls           = os.read.lines(os.pwd / "2023" / "05" / "test")
+  val seedsIndex   = ls.indexWhere(_.startsWith("seeds:"))
+  val seedToSoil   = ls.indexWhere(_ == "seed-to-soil map:")
+  val soilToFert   = ls.indexWhere(_ == "soil-to-fertilizer map:")
+  val fertToWater  = ls.indexWhere(_ == "fertilizer-to-water map:")
   val waterToLight = ls.indexWhere(_ == "water-to-light map:")
-  val lightToTemp = ls.indexWhere(_ == "light-to-temperature map:")
-  val tempToHumid = ls.indexWhere(_ == "temperature-to-humidity map:")
-  val humidToLoc = ls.indexWhere(_ == "humidity-to-location map:")
+  val lightToTemp  = ls.indexWhere(_ == "light-to-temperature map:")
+  val tempToHumid  = ls.indexWhere(_ == "temperature-to-humidity map:")
+  val humidToLoc   = ls.indexWhere(_ == "humidity-to-location map:")
 
 object MainIndices: // line numbers in the input file.
-  val ls = os.read.lines(os.pwd / "2023" / "05" / "05.input.txt").filter(_.nonEmpty)
-  val seedsIndex = ls.indexWhere(_.startsWith("seeds:"))
-  val seedToSoil = ls.indexWhere(_ == "seed-to-soil map:")
-  val soilToFert = ls.indexWhere(_ == "soil-to-fertilizer map:")
-  val fertToWater = ls.indexWhere(_ == "fertilizer-to-water map:")
+  val ls           = os.read.lines(os.pwd / "2023" / "05" / "input").filter(_.nonEmpty)
+  val seedsIndex   = ls.indexWhere(_.startsWith("seeds:"))
+  val seedToSoil   = ls.indexWhere(_ == "seed-to-soil map:")
+  val soilToFert   = ls.indexWhere(_ == "soil-to-fertilizer map:")
+  val fertToWater  = ls.indexWhere(_ == "fertilizer-to-water map:")
   val waterToLight = ls.indexWhere(_ == "water-to-light map:")
-  val lightToTemp = ls.indexWhere(_ == "light-to-temperature map:")
-  val tempToHumid = ls.indexWhere(_ == "temperature-to-humidity map:")
-  val humidToLoc = ls.indexWhere(_ == "humidity-to-location map:")
+  val lightToTemp  = ls.indexWhere(_ == "light-to-temperature map:")
+  val tempToHumid  = ls.indexWhere(_ == "temperature-to-humidity map:")
+  val humidToLoc   = ls.indexWhere(_ == "humidity-to-location map:")
 
 object TestData:
   import TestIndices.*, Parsing.*
   given lines: Seq[String] = ls // avoid repeated passing of lines
 
-  val seeds = parseSeeds(ls(seedsIndex))
-  val moreSeeds = parseSeedRanges(ls(seedsIndex))
-  val seedToSoilMap = allTriples(seedToSoil, soilToFert)
-  val soilToFertMap = allTriples(soilToFert, fertToWater)
-  val fertToWaterMap = allTriples(fertToWater, waterToLight)
+  val seeds           = parseSeeds(ls(seedsIndex))
+  val moreSeeds       = parseSeedRanges(ls(seedsIndex))
+  val seedToSoilMap   = allTriples(seedToSoil, soilToFert)
+  val soilToFertMap   = allTriples(soilToFert, fertToWater)
+  val fertToWaterMap  = allTriples(fertToWater, waterToLight)
   val waterToLightMap = allTriples(waterToLight, lightToTemp)
-  val lightToTempMap = allTriples(lightToTemp, tempToHumid)
-  val tempToHumidMap = allTriples(tempToHumid, humidToLoc)
-  val humidToLocMap = allTriples(humidToLoc, lines.size)
+  val lightToTempMap  = allTriples(lightToTemp, tempToHumid)
+  val tempToHumidMap  = allTriples(tempToHumid, humidToLoc)
+  val humidToLocMap   = allTriples(humidToLoc, lines.size)
 
 object MainData:
   import MainIndices.*, Parsing.*
   given lines: Seq[String] = ls // avoid repeated passing of lines
 
-  val seeds = parseSeeds(ls(seedsIndex)) // part 1
-  val moreSeeds = parseSeedRanges(ls(seedsIndex))
-  val seedToSoilMap = allTriples(seedToSoil, soilToFert)
-  val soilToFertMap = allTriples(soilToFert, fertToWater)
-  val fertToWaterMap = allTriples(fertToWater, waterToLight)
+  val seeds           = parseSeeds(ls(seedsIndex)) // part 1
+  val moreSeeds       = parseSeedRanges(ls(seedsIndex))
+  val seedToSoilMap   = allTriples(seedToSoil, soilToFert)
+  val soilToFertMap   = allTriples(soilToFert, fertToWater)
+  val fertToWaterMap  = allTriples(fertToWater, waterToLight)
   val waterToLightMap = allTriples(waterToLight, lightToTemp)
-  val lightToTempMap = allTriples(lightToTemp, tempToHumid)
-  val tempToHumidMap = allTriples(tempToHumid, humidToLoc)
-  val humidToLocMap = allTriples(humidToLoc, lines.size)
+  val lightToTempMap  = allTriples(lightToTemp, tempToHumid)
+  val tempToHumidMap  = allTriples(tempToHumid, humidToLoc)
+  val humidToLocMap   = allTriples(humidToLoc, lines.size)
 
 object Test:
   import TestData.*, Solving.*
 
-  val soils = seeds.map(checkAllTriples(seedToSoilMap)(_)) // part 1
-  val ferts = soils.map(checkAllTriples(soilToFertMap)(_))
+  val soils  = seeds.map(checkAllTriples(seedToSoilMap)(_)) // part 1
+  val ferts  = soils.map(checkAllTriples(soilToFertMap)(_))
   val waters = ferts.map(checkAllTriples(fertToWaterMap)(_))
   val lights = waters.map(checkAllTriples(waterToLightMap)(_))
-  val temps = lights.map(checkAllTriples(lightToTempMap)(_))
+  val temps  = lights.map(checkAllTriples(lightToTempMap)(_))
   val humids = temps.map(checkAllTriples(tempToHumidMap)(_))
-  val locs = humids.map(checkAllTriples(humidToLocMap)(_))
-  val res1 = locs.min // part 1
+  val locs   = humids.map(checkAllTriples(humidToLocMap)(_))
+  val res1   = locs.min                                     // part 1
 
-  val soils2 = moreSeeds.map(checkAllTriples(seedToSoilMap)(_)) // part 2
-  val ferts2 = soils2.map(checkAllTriples(soilToFertMap)(_))
+  val soils2  = moreSeeds.map(checkAllTriples(seedToSoilMap)(_)) // part 2
+  val ferts2  = soils2.map(checkAllTriples(soilToFertMap)(_))
   val waters2 = ferts2.map(checkAllTriples(fertToWaterMap)(_))
   val lights2 = waters2.map(checkAllTriples(waterToLightMap)(_))
-  val temps2 = lights2.map(checkAllTriples(lightToTempMap)(_))
+  val temps2  = lights2.map(checkAllTriples(lightToTempMap)(_))
   val humids2 = temps2.map(checkAllTriples(tempToHumidMap)(_))
-  val locs2 = humids2.map(checkAllTriples(humidToLocMap)(_))
-  val res2 = locs2.min // part 2
+  val locs2   = humids2.map(checkAllTriples(humidToLocMap)(_))
+  val res2    = locs2.min                                        // part 2
 // Test.res1 // part 1: 35
 // Test.res2 // part 2: 46
 
 object Main:
   import MainData.*, Solving.*
 
-  val soils = seeds.map(checkAllTriples(seedToSoilMap)(_)) // part 1
-  val ferts = soils.map(checkAllTriples(soilToFertMap)(_))
+  val soils  = seeds.map(checkAllTriples(seedToSoilMap)(_)) // part 1
+  val ferts  = soils.map(checkAllTriples(soilToFertMap)(_))
   val waters = ferts.map(checkAllTriples(fertToWaterMap)(_))
   val lights = waters.map(checkAllTriples(waterToLightMap)(_))
-  val temps = lights.map(checkAllTriples(lightToTempMap)(_))
+  val temps  = lights.map(checkAllTriples(lightToTempMap)(_))
   val humids = temps.map(checkAllTriples(tempToHumidMap)(_))
-  val locs = humids.map(checkAllTriples(humidToLocMap)(_))
-  val res1 = locs.min // part 1
+  val locs   = humids.map(checkAllTriples(humidToLocMap)(_))
+  val res1   = locs.min                                     // part 1
 
   // These are too slow (brute force), took 40 mins. Needs speeding up!
   // val soils2 = moreSeeds.map(checkAllTriples(seedToSoilMap)(_)) // part 2

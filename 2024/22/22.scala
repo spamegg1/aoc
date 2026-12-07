@@ -236,14 +236,14 @@ object Solving:
     0L // clean this up later!
 
 object Test:
-  lazy val lines   = os.read.lines(os.pwd / "2024" / "22" / "22.test.input.txt")
-  lazy val res1 = Solving.solve1(lines)(2000)
-  lazy val res2 = Solving.solve2(lines)(2000)
+  val lines     = os.read.lines(os.pwd / "2024" / "22" / "test")
+  val res1 = Solving.solve1(lines)(2000)
+  val res2 = Solving.solve2(lines)(2000)
 
 object Main:
-  lazy val lines   = os.read.lines(os.pwd / "2024" / "22" / "22.input.txt")
-  lazy val res1 = Solving.solve1(lines)(2000)
-  lazy val res2 = Solving.solve2(lines)(2000)
+  val lines     = os.read.lines(os.pwd / "2024" / "22" / "input")
+  val res1 = Solving.solve1(lines)(2000)
+  val res2 = Solving.solve2(lines)(2000)
 
 @main
 def run: Unit =

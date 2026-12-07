@@ -106,14 +106,14 @@ object Solving:
 object Test:
   lazy val target = (10, 10)
   lazy val depth  = 510
-  lazy val res1   = Solving.solve1(target, depth)
-  lazy val res2   = Solving.solve2(target, depth)
+  val res1   = Solving.solve1(target, depth)
+  val res2   = Solving.solve2(target, depth)
 
 object Main:
   lazy val target = (9, 751)
   lazy val depth  = 11817
-  lazy val res1   = Solving.solve1(target, depth)
-  lazy val res2   = Solving.solve2(target, depth)
+  val res1   = Solving.solve1(target, depth)
+  val res2   = Solving.solve2(target, depth)
 
 @main
 def run: Unit =

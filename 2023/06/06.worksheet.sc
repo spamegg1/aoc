@@ -133,7 +133,7 @@ object Solving:
 
   private def disc(t: Double, d: Double) = math.sqrt(t * t - 4 * d)
   def waysToWin(race: Race): Long =
-    val (t, d) = (race.time.toDouble, race.distance.toDouble)
+    val (t, d)   = (race.time.toDouble, race.distance.toDouble)
     val (x1, x2) = (t / 2 - disc(t, d) / 2, t / 2 + disc(t, d) / 2)
     // are x1 and x2 already integers?
     val res1 = if x1.ceil == x1 then x1.ceil + 1.0 else x1.ceil
@@ -141,21 +141,21 @@ object Solving:
     res2.toLong - res1.toLong + 1L
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "06" / "06.test.input.txt")
+  private val lines = os.read.lines(os.pwd / "2023" / "06" / "test")
   lazy val raceData = Parsing.parseData(lines)
-  lazy val races1 = raceData(Parsing.parseLine1)
-  lazy val races2 = raceData(Parsing.parseLine2)
-  lazy val res1 = races1.map(Solving.waysToWin).product // part 1
-  lazy val res2 = races2.map(Solving.waysToWin).head // part 2
+  lazy val races1   = raceData(Parsing.parseLine1)
+  lazy val races2   = raceData(Parsing.parseLine2)
+  val res1     = races1.map(Solving.waysToWin).product // part 1
+  val res2     = races2.map(Solving.waysToWin).head    // part 2
 // Test.res1 // part 1: 288
 // Test.res2 // part 2: 71503
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "06" / "06.input.txt")
+  private val lines = os.read.lines(os.pwd / "2023" / "06" / "input")
   lazy val raceData = Parsing.parseData(lines)
-  lazy val races1 = raceData(Parsing.parseLine1)
-  lazy val races2 = raceData(Parsing.parseLine2)
-  lazy val res1 = races1.map(Solving.waysToWin).product
-  lazy val res2 = races2.map(Solving.waysToWin).head
+  lazy val races1   = raceData(Parsing.parseLine1)
+  lazy val races2   = raceData(Parsing.parseLine2)
+  val res1     = races1.map(Solving.waysToWin).product
+  val res2     = races2.map(Solving.waysToWin).head
 // Main.res1 // part 1: 316800
 // Main.res2 // part 2: 45647654

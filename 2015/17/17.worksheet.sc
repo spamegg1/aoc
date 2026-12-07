@@ -17,17 +17,17 @@ object Solving:
     good.count(_.size == minSize)
 
 object Test:
-  lazy val file  = os.pwd / "2015" / "17" / "17.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)(25)
-  lazy val res2  = Solving.solve2(lines)(25)
+  val file  = os.pwd / "2015" / "17" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(25)
+  val res2  = Solving.solve2(lines)(25)
 // Test.res1 // part 1: 4
 // Test.res2 // part 2: 3
 
 object Main:
-  lazy val file  = os.pwd / "2015" / "17" / "17.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)(150)
-  lazy val res2  = Solving.solve2(lines)(150)
+  val file  = os.pwd / "2015" / "17" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(150)
+  val res2  = Solving.solve2(lines)(150)
 // Main.res1 // part 1: 654
 // Main.res2 // part 2: 57

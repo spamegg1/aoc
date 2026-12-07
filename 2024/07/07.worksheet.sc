@@ -108,11 +108,11 @@ object Solving:
     .sum
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2024" / "07" / "07.test.input.txt")
-  lazy val res        = Solving.solve(lines)
+  private val lines = os.read.lines(os.pwd / "2024" / "07" / "test")
+  lazy val res      = Solving.solve(lines)
 // Test.res // 3749, 11387
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2024" / "07" / "07.input.txt")
-  lazy val res        = Solving.solve(lines)
+  private val lines = os.read.lines(os.pwd / "2024" / "07" / "input")
+  lazy val res      = Solving.solve(lines)
 // Main.res // 945512582195, 271691107779347

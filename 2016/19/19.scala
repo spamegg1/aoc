@@ -36,12 +36,12 @@ object Solving:
     elf.pos
 
 object Test:
-  lazy val res1 = Seq(5, 6, 9, 10) map Solving.solve1
-  lazy val res2 = Seq(5, 6, 9, 10) map Solving.solve2
+  val res1 = Seq(5, 6, 9, 10) map Solving.solve1
+  val res2 = Seq(5, 6, 9, 10) map Solving.solve2
 
 object Main:
-  lazy val res1 = Solving.solve1(3014387)
-  lazy val res2 = Solving.solve2(3014387)
+  val res1 = Solving.solve1(3014387)
+  val res2 = Solving.solve2(3014387)
 
 @main
 def run: Unit =

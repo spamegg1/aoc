@@ -27,13 +27,13 @@ object Solving:
     spin.nextToZero
 
 object Test:
-  lazy val res1 = Solving.solve1(3)(2017)
-  lazy val res2 = Solving.solve2(3)(2017)
+  val res1 = Solving.solve1(3)(2017)
+  val res2 = Solving.solve2(3)(2017)
 // Test.res1 // part 1: 638
 // Test.res2 // part 2: 1226
 
 object Main:
-  lazy val res1 = Solving.solve1(316)(2017)
-  lazy val res2 = Solving.solve2(316)(50_000_000)
+  val res1 = Solving.solve1(316)(2017)
+  val res2 = Solving.solve2(316)(50_000_000)
 // Main.res1 // part 1: 180
 // Main.res2 // part 2: 13326437

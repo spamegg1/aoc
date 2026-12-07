@@ -23,7 +23,7 @@ object Solving:
   def solve2(lines: Seq[String]) = overlap(Parsing.parse(lines))
 
 object Test:
-  val file  = os.pwd / "2021" / "05" / "05.test.input.txt"
+  val file  = os.pwd / "2021" / "05" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)
@@ -31,7 +31,7 @@ object Test:
 // Test.res2 // part 2: 12
 
 object Main:
-  val file  = os.pwd / "2021" / "05" / "05.input.txt"
+  val file  = os.pwd / "2021" / "05" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)

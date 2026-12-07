@@ -50,10 +50,10 @@ object Solving:
     panels.show
 
 object Main:
-  lazy val file = os.pwd / "2019" / "11" / "11.input.txt"
+  val file      = os.pwd / "2019" / "11" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)
 
 @main
 def run: Unit =

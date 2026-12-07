@@ -20,7 +20,7 @@ object Solving:
   def solve2(lines: Seq[String]) = solve(lines)(cumulativeDistance)
 
 object Test:
-  val file  = os.pwd / "2021" / "07" / "07.test.input.txt"
+  val file  = os.pwd / "2021" / "07" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)
@@ -28,7 +28,7 @@ object Test:
 // Test.res2 // part 2: 168
 
 object Main:
-  val file  = os.pwd / "2021" / "07" / "07.input.txt"
+  val file  = os.pwd / "2021" / "07" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)

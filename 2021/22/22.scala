@@ -113,13 +113,13 @@ object Solving:
       .sum
 
 object Test:
-  val file  = os.pwd / "2021" / "22" / "22.test.input.txt"
+  val file  = os.pwd / "2021" / "22" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)(50)
   val res2  = Solving.solve2(lines)
 
 object Main:
-  val file  = os.pwd / "2021" / "22" / "22.input.txt"
+  val file  = os.pwd / "2021" / "22" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)(50)
   val res2  = Solving.solve2(lines)

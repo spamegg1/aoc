@@ -53,17 +53,17 @@ object Solving:
   val solve2 = solve(process(_.go2))
 
 object Test:
-  lazy val file  = os.pwd / "2021" / "02" / "02.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file  = os.pwd / "2021" / "02" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Test.res1 // part 1: 150
 // Test.res2 // part 2: 900
 
 object Main:
-  lazy val file  = os.pwd / "2021" / "02" / "02.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file  = os.pwd / "2021" / "02" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 1459206
 // Main.res2 // part 2: 1320534480

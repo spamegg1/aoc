@@ -77,7 +77,7 @@ object Solving:
   def solve2(lines: Seq[String]) =
     val instrs  = Parsing.parse(lines)
     var enabled = true
-    var res  = 0L
+    var res     = 0L
     for instr <- instrs do
       if instr == "don't" then enabled = false
       else if instr == "do" then enabled = true
@@ -86,16 +86,16 @@ object Solving:
     res
 
 object Test:
-  lazy val lines1  = os.read.lines(os.pwd / "2024" / "03" / "03.test.input.txt")
-  lazy val lines2  = os.read.lines(os.pwd / "2024" / "03" / "03.test.input.2.txt")
-  lazy val res1 = Solving.solve1(lines1)
-  lazy val res2 = Solving.solve2(lines2)
+  val lines1    = os.read.lines(os.pwd / "2024" / "03" / "test")
+  val lines2    = os.read.lines(os.pwd / "2024" / "03" / "03.test.input.2.txt")
+  val res1 = Solving.solve1(lines1)
+  val res2 = Solving.solve2(lines2)
 // Test.res1 // part 1: 161
 // Test.res2 // part 2: 48
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2024" / "03" / "03.input.txt")
-  lazy val res1       = Solving.solve1(lines)
-  lazy val res2       = Solving.solve2(lines)
+  private val lines = os.read.lines(os.pwd / "2024" / "03" / "input")
+  val res1     = Solving.solve1(lines)
+  val res2     = Solving.solve2(lines)
 // Main.res1 // part 1: 173529487
 // Main.res2 // part 2: 99532691

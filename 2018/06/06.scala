@@ -68,16 +68,16 @@ object Solving:
     visited.size
 
 object Test:
-  lazy val file  = os.pwd / "2018" / "06" / "06.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)(32)
+  val file      = os.pwd / "2018" / "06" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)(32)
 
 object Main:
-  lazy val file  = os.pwd / "2018" / "06" / "06.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)(10000)
+  val file      = os.pwd / "2018" / "06" / "input"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)(10000)
 
 @main
 def run: Unit =

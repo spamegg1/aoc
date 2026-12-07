@@ -55,12 +55,12 @@ object Solving:
     cliques.size
 
 object Test:
-  lazy val res1 = Solving.solve1("flqrgnkx")
-  lazy val res2 = Solving.solve2("flqrgnkx")
+  val res1 = Solving.solve1("flqrgnkx")
+  val res2 = Solving.solve2("flqrgnkx")
 
 object Main:
-  lazy val res1 = Solving.solve1("nbysizxe")
-  lazy val res2 = Solving.solve2("nbysizxe")
+  val res1 = Solving.solve1("nbysizxe")
+  val res2 = Solving.solve2("nbysizxe")
 
 @main
 def run: Unit =

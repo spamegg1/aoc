@@ -62,14 +62,14 @@ object Solving:
   def solve(lines: Seq[String]) = waterfall(Parsing.parse(lines))
 
 object Test:
-  lazy val file  = os.pwd / "2018" / "17" / "17.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res   = Solving.solve(lines)
+  val file     = os.pwd / "2018" / "17" / "test"
+  val lines    = os.read.lines(file)
+  lazy val res = Solving.solve(lines)
 
 object Main:
-  lazy val file  = os.pwd / "2018" / "17" / "17.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res   = Solving.solve(lines)
+  val file     = os.pwd / "2018" / "17" / "input"
+  val lines    = os.read.lines(file)
+  lazy val res = Solving.solve(lines)
 
 @main
 def run: Unit =

@@ -91,15 +91,15 @@ object Solving:
   def solve2(lines: Seq[String]) = Parsing.parse(lines).count(_.isDampenedSafe)
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2024" / "02" / "02.test.input.txt")
-  lazy val res1       = Solving.solve1(lines)
-  lazy val res2       = Solving.solve2(lines)
+  private val lines = os.read.lines(os.pwd / "2024" / "02" / "test")
+  val res1     = Solving.solve1(lines)
+  val res2     = Solving.solve2(lines)
 // Test.res1 // part 1: 2
 // Test.res2 // part 2: 4
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2024" / "02" / "02.input.txt")
-  lazy val res1       = Solving.solve1(lines)
-  lazy val res2       = Solving.solve2(lines)
+  private val lines = os.read.lines(os.pwd / "2024" / "02" / "input")
+  val res1     = Solving.solve1(lines)
+  val res2     = Solving.solve2(lines)
 // Main.res1 // part 1: 549
 // Main.res2 // part 2: 589

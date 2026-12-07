@@ -46,15 +46,15 @@ object Solving:
       .sum
 
 object Test:
-  lazy val file  = os.pwd / "2017" / "21" / "21.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve(lines)(2)
+  val file      = os.pwd / "2017" / "21" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve(lines)(2)
 // Test.res1 // part 1: 12
 
 object Main:
-  lazy val file  = os.pwd / "2017" / "21" / "21.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve(lines)(5)
-  lazy val res2  = Solving.solve(lines)(18)
+  val file      = os.pwd / "2017" / "21" / "input"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve(lines)(5)
+  val res2 = Solving.solve(lines)(18)
 // Main.res1 // part 1: 133
 // Main.res2 // part 2: 2221990

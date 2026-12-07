@@ -42,14 +42,14 @@ object Solving:
 
 object Test:
   lazy val input = "abc"
-  lazy val res1  = Solving.solve1(input)
-  lazy val res2  = Solving.solve2(input)
+  val res1       = Solving.solve1(input)
+  val res2       = Solving.solve2(input)
 // Test.res1 // part 1: 18f47a30
 // Test.res2 // part 2: 05ace8e3
 
 object Main:
   lazy val input = "ojvtpuvg"
-  lazy val res1  = Solving.solve1(input)
-  lazy val res2  = Solving.solve2(input)
+  val res1       = Solving.solve1(input)
+  val res2       = Solving.solve2(input)
 // Main.res1 // part 1: 4543c154
 // Main.res2 // part 2: 1050cbbd

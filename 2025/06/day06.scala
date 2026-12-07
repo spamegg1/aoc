@@ -3,7 +3,7 @@ package aoc2025.`06`
 @main
 def run: Unit =
   val cols = os.read
-    .lines(os.pwd / "2025" / "06" / "06.input.txt")
+    .lines(os.pwd / "2025" / "06" / "input")
     .map(_.toCharArray)
     .toList
     .transpose

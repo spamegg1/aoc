@@ -21,17 +21,17 @@ object Solving:
   def solve2(line: String) = findNumbers(ignoreRed)(read(line))
 
 object Test:
-  lazy val file  = os.pwd / "2015" / "12" / "12.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = lines map Solving.solve1
-  lazy val res2  = lines map Solving.solve2
+  val file  = os.pwd / "2015" / "12" / "test"
+  val lines = os.read.lines(file)
+  val res1  = lines map Solving.solve1
+  val res2  = lines map Solving.solve2
 // Test.res1 // part 1: 15,6,6,6,3,3,0,0,0,0
 // Test.res2 // part 2:  0,6,6,4,3,3,0,0,0,0
 
 object Main:
-  lazy val file = os.pwd / "2015" / "12" / "12.input.txt"
+  val file      = os.pwd / "2015" / "12" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1      = Solving.solve1(line)
+  val res2      = Solving.solve2(line)
 // Main.res1 // part 1: 111754
 // Main.res2 // part 2: 65402

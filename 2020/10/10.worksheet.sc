@@ -49,17 +49,17 @@ object Solving:
     paths(jolts.head, 0)
 
 object Test:
-  lazy val file  = os.pwd / "2020" / "10" / "10.test.sorted.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file      = os.pwd / "2020" / "10" / "10.test.sorted.txt"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)
 // Test.res1 // part 1: 220
 // Test.res2 // part 2: 19208
 
 object Main:
-  lazy val file  = os.pwd / "2020" / "10" / "10.sorted.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file      = os.pwd / "2020" / "10" / "10.sorted.txt"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)
 // Main.res1 // part 1: 1876
 // Main.res2 // part 2: 14173478093824 // FIRST TRY!!!

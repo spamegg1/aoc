@@ -30,10 +30,10 @@ object Solving:
     helper(99, 99)
 
 object Main:
-  lazy val file = os.pwd / "2019" / "19" / "19.input.txt"
+  val file      = os.pwd / "2019" / "19" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)
 
 @main
 def run: Unit =

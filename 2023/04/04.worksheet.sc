@@ -114,11 +114,11 @@ do you end up with?
  */
 object DataDefs:
   type Winning = Set[Int]
-  type Drawn = Set[Int]
-  type CardId = Int
+  type Drawn   = Set[Int]
+  type CardId  = Int
   case class Card(id: CardId, winning: Winning, drawn: Drawn):
-    val matchCount = winning.intersect(drawn).size // how many matches
-    val score = math.pow(2, matchCount - 1).toInt // part 1
+    val matchCount = winning.intersect(drawn).size     // how many matches
+    val score      = math.pow(2, matchCount - 1).toInt // part 1
 
 object Parsing:
   import DataDefs.Card
@@ -127,7 +127,7 @@ object Parsing:
     val (id, win, draw) = line match
       case s"Card $i: $w | $d" => (i, w, d)
     val winning = win.split(" ").filter(_.nonEmpty).map(_.toInt).toSet
-    val drawn = draw.split(" ").filter(_.nonEmpty).map(_.toInt).toSet
+    val drawn   = draw.split(" ").filter(_.nonEmpty).map(_.toInt).toSet
     Card(id.trim.toInt, winning, drawn)
 
 object Solving:
@@ -137,26 +137,26 @@ object Solving:
     lines.map(Parsing.lineToCard(_).score).sum
 
   def processCopies(lines: Seq[String]): Int = // part 2
-    val cards = lines.map(Parsing.lineToCard(_))
+    val cards      = lines.map(Parsing.lineToCard(_))
     val matchesMap = cards.map(card => card.id -> card.matchCount).toMap
-    val copiesMap = Map.from((1 to cards.size).map(id => id -> 1))
+    val copiesMap  = Map.from((1 to cards.size).map(id => id -> 1))
     for
-      cardId <- 1 to cards.size // current card
+      cardId     <- 1 to cards.size                           // current card
       nextCardId <- cardId + 1 to cardId + matchesMap(cardId) // next cards
     do // update next cards by how many copies of current card
       copiesMap.update(nextCardId, copiesMap(nextCardId) + copiesMap(cardId))
     copiesMap.values.sum
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "04" / "04.test.input.txt")
-  lazy val res1 = Solving.sumCardPoints(lines)
-  lazy val res2 = Solving.processCopies(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "04" / "test")
+  val res1     = Solving.sumCardPoints(lines)
+  val res2     = Solving.processCopies(lines)
 // Test.res1 // part 1: 13
 // Test.res2 // part 2: 30
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "04" / "04.input.txt")
-  lazy val res1 = Solving.sumCardPoints(lines)
-  lazy val res2 = Solving.processCopies(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "04" / "input")
+  val res1     = Solving.sumCardPoints(lines)
+  val res2     = Solving.processCopies(lines)
 // Main.res1 // part 1: 33950
 // Main.res2 // part 2: 14814534

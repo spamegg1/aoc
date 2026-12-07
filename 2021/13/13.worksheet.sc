@@ -39,7 +39,7 @@ object Solving:
       .mkString("\n")
 
 object Test:
-  val file1  = os.pwd / "2021" / "13" / "13.test.input.txt"
+  val file1  = os.pwd / "2021" / "13" / "test"
   val file2  = os.pwd / "2021" / "13" / "13.test.folds.txt"
   val points = Parsing.parsePoints(os.read.lines(file1))
   val folds  = Parsing.parseFolds(os.read.lines(file2))
@@ -49,7 +49,7 @@ object Test:
 // Test.res2 // part 2:
 
 object Main:
-  val file1  = os.pwd / "2021" / "13" / "13.input.txt"
+  val file1  = os.pwd / "2021" / "13" / "input"
   val file2  = os.pwd / "2021" / "13" / "13.folds.txt"
   val points = Parsing.parsePoints(os.read.lines(file1))
   val folds  = Parsing.parseFolds(os.read.lines(file2))

@@ -114,7 +114,7 @@ object Solving:
     points2.drop(points2.length / 2).head
 
 object Test:
-  val file  = os.pwd / "2021" / "10" / "10.test.input.txt"
+  val file  = os.pwd / "2021" / "10" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)
@@ -122,7 +122,7 @@ object Test:
 // Test.res2 // part 2: 288957
 
 object Main:
-  val file  = os.pwd / "2021" / "10" / "10.input.txt"
+  val file  = os.pwd / "2021" / "10" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)

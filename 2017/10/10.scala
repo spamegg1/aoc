@@ -65,22 +65,22 @@ object Solving:
     convertBytesToHex(denseHash(state.sparseHash))
 
 object Test:
-  lazy val file   = os.pwd / "2017" / "10" / "10.test.input.txt"
+  val file        = os.pwd / "2017" / "10" / "test"
   lazy val line   = os.read.lines(file).head
   lazy val state0 = DataDefs.State(Parsing.parse(line), 5)
   lazy val state1 = state0.next // 2 1 0 [3] 4
   lazy val state2 = state1.next // 4 3 0 [1] 2
   lazy val state3 = state2.next // 4 3 0 [1] 2
   lazy val state4 = state3.next // 3 4 2 1 [0]
-  lazy val res1   = Solving.solve1(line)(5)
-  lazy val res21  = Solving.solve2("1,2,3")(256)(64)
-  lazy val res22  = Solving.solve2("1,2,4")(256)(64)
+  val res1   = Solving.solve1(line)(5)
+  val res21  = Solving.solve2("1,2,3")(256)(64)
+  val res22  = Solving.solve2("1,2,4")(256)(64)
 
 object Main:
-  lazy val file = os.pwd / "2017" / "10" / "10.input.txt"
+  val file      = os.pwd / "2017" / "10" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)(256)
-  lazy val res2 = Solving.solve2(line)(256)(64)
+  val res1 = Solving.solve1(line)(256)
+  val res2 = Solving.solve2(line)(256)(64)
 
 @main
 def run: Unit =

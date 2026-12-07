@@ -20,13 +20,13 @@ object Solving:
   val solve2 = solve(regex2)
 
 object Test:
-  val file = os.pwd / "2025" / "02" / "02.test.input.txt"
+  val file = os.pwd / "2025" / "02" / "test"
   val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)
 
 object Main:
-  val file = os.pwd / "2025" / "02" / "02.input.txt"
+  val file = os.pwd / "2025" / "02" / "input"
   val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)

@@ -51,12 +51,12 @@ object Solving:
     index - 1
 
 object Test:
-  lazy val res1 = Solving.solve("abc", 64, 0)
-  lazy val res2 = Solving.solve("abc", 64, 2016)
+  val res1 = Solving.solve("abc", 64, 0)
+  val res2 = Solving.solve("abc", 64, 2016)
 
 object Main:
-  lazy val res1 = Solving.solve("qzyelonm", 64, 0)
-  lazy val res2 = Solving.solve("qzyelonm", 64, 2016)
+  val res1 = Solving.solve("qzyelonm", 64, 0)
+  val res2 = Solving.solve("qzyelonm", 64, 2016)
 
 @main
 def run: Unit =

@@ -84,17 +84,17 @@ object Solving:
     result
 
 object Test:
-  lazy val file  = os.pwd / "2016" / "11" / "11.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res   = Solving.solve(lines)
+  val file     = os.pwd / "2016" / "11" / "test"
+  val lines    = os.read.lines(file)
+  lazy val res = Solving.solve(lines)
 
 object Main:
-  lazy val file1  = os.pwd / "2016" / "11" / "11.input.txt"
-  lazy val file2  = os.pwd / "2016" / "11" / "11.input.2.txt"
-  lazy val lines1 = os.read.lines(file1)
-  lazy val lines2 = os.read.lines(file2)
-  lazy val res1   = Solving.solve(lines1)
-  lazy val res2   = Solving.solve(lines2)
+  val file1     = os.pwd / "2016" / "11" / "input"
+  val file2     = os.pwd / "2016" / "11" / "11.input.2.txt"
+  val lines1    = os.read.lines(file1)
+  val lines2    = os.read.lines(file2)
+  val res1 = Solving.solve(lines1)
+  val res2 = Solving.solve(lines2)
 
 @main
 def run: Unit =

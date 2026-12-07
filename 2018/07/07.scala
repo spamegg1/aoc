@@ -58,16 +58,16 @@ object Solving:
     parallel(workers, time)(Parsing.parse(lines), Seq.empty[Task], 0)
 
 object Test:
-  lazy val file  = os.pwd / "2018" / "07" / "07.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)(2)(0)
+  val file      = os.pwd / "2018" / "07" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)(2)(0)
 
 object Main:
-  lazy val file  = os.pwd / "2018" / "07" / "07.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)(5)(60)
+  val file      = os.pwd / "2018" / "07" / "input"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)(5)(60)
 
 @main
 def run: Unit =

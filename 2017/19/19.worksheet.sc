@@ -53,17 +53,17 @@ object Solving:
   def solve2(lines: Seq[String]) = lines.walk._2
 
 object Test:
-  lazy val file  = os.pwd / "2017" / "19" / "19.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file      = os.pwd / "2017" / "19" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)
 // Test.res1 // part 1: ABCDEF
 // Test.res2 // part 2: 38
 
 object Main:
-  lazy val file  = os.pwd / "2017" / "19" / "19.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file      = os.pwd / "2017" / "19" / "input"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)
 // Main.res1 // part 1: PBAZYFMHT
 // Main.res2 // part 2: 16072

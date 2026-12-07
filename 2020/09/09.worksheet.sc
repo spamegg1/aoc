@@ -25,17 +25,17 @@ object Solving:
     seq.min + seq.max // 0 if this block size did not work.
 
 object Test:
-  lazy val file  = os.pwd / "2020" / "09" / "09.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)(5)
-  lazy val res2  = Solving.solve2(lines)(5)(4) // tried: 3,4
+  val file      = os.pwd / "2020" / "09" / "test"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)(5)
+  val res2 = Solving.solve2(lines)(5)(4) // tried: 3,4
 // Test.res1 // part 1: 127,14
 // Test.res2 // part 2: 15,25,47,40 => 62
 
 object Main:
-  lazy val file  = os.pwd / "2020" / "09" / "09.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)(25)
-  lazy val res2  = Solving.solve2(lines)(25)(17) // tried: 3,4,5,...,15,16,17
+  val file      = os.pwd / "2020" / "09" / "input"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)(25)
+  val res2 = Solving.solve2(lines)(25)(17) // tried: 3,4,5,...,15,16,17
 // Main.res1 // part 1: 530627549,610
 // Main.res2 // part 2: 77730285

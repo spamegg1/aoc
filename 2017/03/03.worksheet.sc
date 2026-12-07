@@ -52,14 +52,14 @@ object Solving:
     value
 
 object Test:
-  lazy val res1 = Solving.solve1(21)
-  lazy val res2 = Solving.solve2(747)
+  val res1 = Solving.solve1(21)
+  val res2 = Solving.solve2(747)
 // Test.res1 // part 1: 4
 // Test.res2 // part 2: 806
 
 object Main:
   lazy val input = 361527
-  lazy val res1  = Solving.solve1(input)
-  lazy val res2  = Solving.solve2(input)
+  val res1  = Solving.solve1(input)
+  val res2  = Solving.solve2(input)
 // Main.res1 // part 1: 326
 // Main.res2 // part 2: 363010

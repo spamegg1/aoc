@@ -192,15 +192,15 @@ object Solving:
     firstFail.map(bytes)
 
 object Test: // map size = 7, first 12 bytes only
-  lazy val lines   = os.read.lines(os.pwd / "2024" / "18" / "18.test.input.txt")
-  lazy val res1 = Solving.solve1(lines)(7)(12)
-  lazy val res2 = Solving.solve2(lines)(7)(12)
+  val lines     = os.read.lines(os.pwd / "2024" / "18" / "test")
+  val res1 = Solving.solve1(lines)(7)(12)
+  val res2 = Solving.solve2(lines)(7)(12)
 // Test.res1 // part 1: 22
 // Test.res2 // part 2: 1,6 (reverse it for submission)
 
 object Main: // map size = 71, first 1024 bytes only
-  lazy val lines   = os.read.lines(os.pwd / "2024" / "18" / "18.input.txt")
-  lazy val res1 = Solving.solve1(lines)(71)(1024)
-  lazy val res2 = Solving.solve2(lines)(71)(1024)
+  val lines     = os.read.lines(os.pwd / "2024" / "18" / "input")
+  val res1 = Solving.solve1(lines)(71)(1024)
+  val res2 = Solving.solve2(lines)(71)(1024)
 // Main.res1 // part 1: 284
 // Main.res2 // part 2: 50,51 (reverse for submission)

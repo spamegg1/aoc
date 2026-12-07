@@ -7,12 +7,12 @@ object Solving:
     number
 
 object Test:
-  lazy val lines = Seq("abcdef", "pqrstuv")
-  lazy val res1  = lines map Solving.solve(5)
+  val lines = Seq("abcdef", "pqrstuv")
+  val res1  = lines map Solving.solve(5)
 // Test.res1 // part 1: 609043, 1048970
 
 object Main:
-  lazy val res1 = Solving.solve(5)("yzbqklnj")
-  lazy val res2 = Solving.solve(6)("yzbqklnj")
+  val res1 = Solving.solve(5)("yzbqklnj")
+  val res2 = Solving.solve(6)("yzbqklnj")
 // Main.res1 // part 1: 282749
 // Main.res2 // part 2: 9962624

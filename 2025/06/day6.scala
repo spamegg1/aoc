@@ -20,16 +20,16 @@ def part2(input: String) = {
   val lines = input.split("\\r?\\n").filterNot(_.isEmpty).toList
   // Operators position tells us how to split each line
   // (we need to preserve alignment, so spaces are important)
-  val regex = "[*+]\\s+".r
+  val regex     = "[*+]\\s+".r
   val operators = regex.findAllIn(lines.last).toList
-  val indices = operators.scanLeft(0) { case (acc, op) => acc + op.length }.toList
-  lines.dropRight(1)
+  val indices   = operators.scanLeft(0) { case (acc, op) => acc + op.length }.toList
+  lines
+    .dropRight(1)
     .map { line =>
       // Split the line according to operator positions
       // (to preserve alignment)
-      indices.zip(indices.tail).map {
-        case (start, end) =>
-          line.substring(start, if end < line.length then end - 1 else end)
+      indices.zip(indices.tail).map { case (start, end) =>
+        line.substring(start, if end < line.length then end - 1 else end)
       }
     }
     .toList

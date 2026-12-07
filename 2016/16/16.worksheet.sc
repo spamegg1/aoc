@@ -30,7 +30,7 @@ object Test:
 // Test.res          // part 1: 01100
 
 object Main:
-  lazy val res1 = Solving.solve(272, "10001110011110000")
-  lazy val res2 = Solving.solve(35651584, "10001110011110000")
+  val res1 = Solving.solve(272, "10001110011110000")
+  val res2 = Solving.solve(35651584, "10001110011110000")
 // Main.res1 // part 1: 10010101010011101
 // Main.res2 // part 2: 01100111101101111

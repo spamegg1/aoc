@@ -181,7 +181,7 @@ object DataDefs:
 
     def allReflections(smudges: Int): Int =
       val horizontal = rows.reflections(smudges)
-      val vertical = cols.reflections(smudges)
+      val vertical   = cols.reflections(smudges)
       horizontal.map(_ * 100).sum + vertical.sum
 
 object Parsing:
@@ -205,15 +205,15 @@ object Solving:
     .sum
 
 object Test:
-  private lazy val lines = os.read(os.pwd / "2023" / "13" / "13.test.input.txt")
-  lazy val res1 = Solving.solve(lines)(0)
-  lazy val res2 = Solving.solve(lines)(1)
+  private val lines = os.read(os.pwd / "2023" / "13" / "test")
+  val res1     = Solving.solve(lines)(0)
+  val res2     = Solving.solve(lines)(1)
 // Test.res1 // part 1: 405
 // Test.res2 // part 2: 400
 
 object Main:
-  private lazy val lines = os.read(os.pwd / "2023" / "13" / "13.input.txt")
-  lazy val res1 = Solving.solve(lines)(0)
-  lazy val res2 = Solving.solve(lines)(1)
+  private val lines = os.read(os.pwd / "2023" / "13" / "input")
+  val res1     = Solving.solve(lines)(0)
+  val res2     = Solving.solve(lines)(1)
 // Main.res1 // part 1: 33728
 // Main.res2 // part 2: 28235

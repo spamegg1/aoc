@@ -212,14 +212,14 @@ object Solving:
     .sortBy(_.zs.start)
     .foldLeft(Seq[Brick]()): (settledPile, brick) =>
       val supporters = settledPile.filter(brick.isSupportedBy)
-      val newZ = supporters.map(_.zs.end).maxOption.getOrElse(0) + 1
+      val newZ       = supporters.map(_.zs.end).maxOption.getOrElse(0) + 1
       brick.setZ(newZ)
       settledPile :+ brick
 
   private def disintegrable(settledBricks: Seq[Brick]): Seq[Brick] =
     for
       (brick, index) <- settledBricks.zipWithIndex
-      rest = settledBricks.drop(index + 1)
+      rest       = settledBricks.drop(index + 1)
       aboveBrick = rest.filter(_.isAbove(brick))
       if aboveBrick.forall(supported =>
         settledBricks.exists(other => supported.isAbove(other) && other != brick)
@@ -227,20 +227,20 @@ object Solving:
     yield brick
 
   def solve1(lines: Seq[String]) =
-    val bricks = Parsing.parseBricks(lines)
+    val bricks  = Parsing.parseBricks(lines)
     val settled = settle(bricks)
     disintegrable(settled).size
 
 object Test:
-  val lines = os.read.lines(os.pwd / "2023" / "22" / "22.test.input.txt")
-  lazy val res1 = Solving.solve1(lines)
-  lazy val res2 = 0
+  val lines     = os.read.lines(os.pwd / "2023" / "22" / "test")
+  val res1 = Solving.solve1(lines)
+  val res2 = 0
 // Test.res1 // part 1: 5
 // Test.res2 // part 2: ???
 
 object Main:
-  private val lines = os.read.lines(os.pwd / "2023" / "22" / "22.input.txt")
-  lazy val res1 = Solving.solve1(lines)
-  lazy val res2 = 0
+  private val lines = os.read.lines(os.pwd / "2023" / "22" / "input")
+  val res1     = Solving.solve1(lines)
+  val res2     = 0
 // Main.res1 // part 1: 512
 // Main.res2 // part 2: 98167

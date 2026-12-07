@@ -190,10 +190,10 @@ object DataDefs:
       case List(1, 1, 1, 2) => OnePair
       case _                => HighCard
 
-    lazy val isAllJokers = cards.forall(_ == Jack)
-    lazy val indexedCards = cards.zipWithIndex
+    lazy val isAllJokers      = cards.forall(_ == Jack)
+    lazy val indexedCards     = cards.zipWithIndex
     lazy val (jokers, others) = indexedCards.partition((card, _) => card == Jack)
-    lazy val nonJokers = others.map(_._1).distinct
+    lazy val nonJokers        = others.map(_._1).distinct
     lazy val substitutes =
       for nonJoker <- nonJokers
       yield jokers.map((_, index) => (nonJoker, index))
@@ -246,7 +246,7 @@ object Solving:
     .sum
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "07" / "07.test.input.txt")
+  private val lines = os.read.lines(os.pwd / "2023" / "07" / "test")
   object Part1:
     val res = Solving.solve(lines)
   object Part2:
@@ -256,7 +256,7 @@ object Test:
 // Test.Part2.res // part 2: 5905
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "07" / "07.input.txt")
+  private val lines = os.read.lines(os.pwd / "2023" / "07" / "input")
   object Part1:
     val res = Solving.solve(lines)
   object Part2:

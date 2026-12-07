@@ -128,17 +128,17 @@ object Solving:
   // jnz X -2    nop
 
 object Test:
-  lazy val file  = os.pwd / "2016" / "23" / "23.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res   = Solving.solve(lines)(7)
+  val file     = os.pwd / "2016" / "23" / "test"
+  val lines    = os.read.lines(file)
+  lazy val res = Solving.solve(lines)(7)
 
 object Main:
-  lazy val file1 = os.pwd / "2016" / "23" / "23.input.1.txt"
-  lazy val file2 = os.pwd / "2016" / "23" / "23.input.2.txt" // optimized
+  val file1      = os.pwd / "2016" / "23" / "23.input.1.txt"
+  val file2      = os.pwd / "2016" / "23" / "23.input.2.txt" // optimized
   lazy val line1 = os.read.lines(file1)
   lazy val line2 = os.read.lines(file2)
-  lazy val res1  = Solving.solve(line1)(7)
-  lazy val res2  = Solving.solve(line2)(12)
+  val res1  = Solving.solve(line1)(7)
+  val res2  = Solving.solve(line2)(12)
 
 @main
 def run: Unit =

@@ -51,18 +51,18 @@ object Solving:
     steps
 
 object Test:
-  lazy val file  = os.pwd / "2015" / "19" / "19.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)("HOHOHO") // 7
-  lazy val res2  = Solving.solve2(lines)("HOHOHO") // 6
+  val file  = os.pwd / "2015" / "19" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)("HOHOHO") // 7
+  val res2  = Solving.solve2(lines)("HOHOHO") // 6
 
 object Main:
-  lazy val file1 = os.pwd / "2015" / "19" / "19.input.txt"
-  lazy val file2 = os.pwd / "2015" / "19" / "19.input.2.txt"
-  lazy val lines = os.read.lines(file1)
-  lazy val line  = os.read.lines(file2).head
-  lazy val res1  = Solving.solve1(lines)(line)
-  lazy val res2  = Solving.solve2(lines)(line)
+  val file1     = os.pwd / "2015" / "19" / "input"
+  val file2     = os.pwd / "2015" / "19" / "19.input.2.txt"
+  val lines     = os.read.lines(file1)
+  lazy val line = os.read.lines(file2).head
+  val res1      = Solving.solve1(lines)(line)
+  val res2      = Solving.solve2(lines)(line)
 
 @main
 def run =

@@ -63,24 +63,24 @@ What is the sum of all of the calibration values?
  */
 object DataDefs:
   val numbers = Map(
-    "one" -> 1,
-    "two" -> 2,
+    "one"   -> 1,
+    "two"   -> 2,
     "three" -> 3,
-    "four" -> 4,
-    "five" -> 5,
-    "six" -> 6,
+    "four"  -> 4,
+    "five"  -> 5,
+    "six"   -> 6,
     "seven" -> 7,
     "eight" -> 8,
-    "nine" -> 9,
-    "1" -> 1,
-    "2" -> 2,
-    "3" -> 3,
-    "4" -> 4,
-    "5" -> 5,
-    "6" -> 6,
-    "7" -> 7,
-    "8" -> 8,
-    "9" -> 9
+    "nine"  -> 9,
+    "1"     -> 1,
+    "2"     -> 2,
+    "3"     -> 3,
+    "4"     -> 4,
+    "5"     -> 5,
+    "6"     -> 6,
+    "7"     -> 7,
+    "8"     -> 8,
+    "9"     -> 9
   )
 
   val regex = "(?=([1-9]|one|two|three|four|five|six|seven|eight|nine))".r
@@ -93,7 +93,7 @@ object Solving:
     nums.head.asDigit * 10 + nums.last.asDigit
 
   def lineToValue(line: String): Int = // Part 2
-    val matches = regex.findAllMatchIn(line).map(_.group(1)).toVector
+    val matches       = regex.findAllMatchIn(line).map(_.group(1)).toVector
     val (first, last) = (numbers(matches.head), numbers(matches.last))
     first * 10 + last
 
@@ -102,11 +102,11 @@ object Solving:
 
 object Test: // Handle overlapping matches
   val eightyThree = Solving.lineToValue("eighthree") // should be 83 not 88
-  val seventyNine = Solving.lineToValue("sevenine") // should be 79 not 77
+  val seventyNine = Solving.lineToValue("sevenine")  // should be 79 not 77
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "01" / "01.input.txt")
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "01" / "input")
+  val res1          = Solving.solve1(lines)
+  val res2          = Solving.solve2(lines)
 // Main.res1 // 54708
 // Main.res2 // 54087

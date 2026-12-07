@@ -26,12 +26,12 @@ object Solving:
       .count(_.judge(_))
 
 object Test:
-  lazy val res1 = Solving.solve1(40000000)(65L, 16807L, 8921L, 48271L)
-  lazy val res2 = Solving.solve2(5000000)(65L, 16807L, 8921L, 48271L)
+  val res1 = Solving.solve1(40000000)(65L, 16807L, 8921L, 48271L)
+  val res2 = Solving.solve2(5000000)(65L, 16807L, 8921L, 48271L)
 
 object Main:
-  lazy val res1 = Solving.solve1(40000000)(116L, 16807L, 299L, 48271L)
-  lazy val res2 = Solving.solve2(5000000)(116L, 16807L, 299L, 48271L)
+  val res1 = Solving.solve1(40000000)(116L, 16807L, 299L, 48271L)
+  val res2 = Solving.solve2(5000000)(116L, 16807L, 299L, 48271L)
 
 @main
 def run: Unit =

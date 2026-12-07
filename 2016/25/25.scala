@@ -91,9 +91,9 @@ object Solving:
       .indexWhere(_ == "010101010101")
 
 object Main:
-  lazy val file  = os.pwd / "2016" / "25" / "25.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res   = Solving.solve(lines)
+  val file     = os.pwd / "2016" / "25" / "input"
+  val lines    = os.read.lines(file)
+  lazy val res = Solving.solve(lines)
 
 @main
 def run: Unit = println(Main.res) // part 1: 158

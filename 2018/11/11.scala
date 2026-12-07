@@ -62,12 +62,12 @@ object Solving:
 
 object Test:
   lazy val serials = Seq(18, 42)
-  lazy val res1    = serials map Solving.solve1(3, 300)
-  lazy val res2    = serials map Solving.solve2(1, 300)
+  val res1    = serials map Solving.solve1(3, 300)
+  val res2    = serials map Solving.solve2(1, 300)
 
 object Main:
-  lazy val res1 = Solving.solve1(3, 300)(8444)
-  lazy val res2 = Solving.solve2(1, 300)(8444)
+  val res1 = Solving.solve1(3, 300)(8444)
+  val res2 = Solving.solve2(1, 300)(8444)
 
 @main
 def run: Unit =

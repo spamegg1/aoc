@@ -115,10 +115,10 @@ object Test:
 // Test.res // part 1: Winner = User
 
 object Main:
-  lazy val file  = os.pwd / "2015" / "21" / "21.input.shop.txt"
-  lazy val lines = os.read(file)
-  lazy val shop  = Parsing.parseShop(lines)
-  lazy val res1  = Solving.solve1(shop)
-  lazy val res2  = Solving.solve2(shop)
+  val file      = os.pwd / "2015" / "21" / "21.input.shop.txt"
+  val lines     = os.read(file)
+  lazy val shop = Parsing.parseShop(lines)
+  val res1      = Solving.solve1(shop)
+  val res2      = Solving.solve2(shop)
 // Main.res1 // part 1: 78
 // Main.res2 // part 2: 148

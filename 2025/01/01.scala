@@ -40,14 +40,14 @@ object Solving:
       dial.next(instr)
 
 object Test:
-  val file   = os.pwd / "2025" / "01" / "01.test.input.txt"
+  val file   = os.pwd / "2025" / "01" / "test"
   val lines  = os.read.lines(file)
   val solved = Solving.solve(lines)
   val res1   = solved.hits
   val res2   = solved.passes
 
 object Main:
-  val file   = os.pwd / "2025" / "01" / "01.input.txt"
+  val file   = os.pwd / "2025" / "01" / "input"
   val lines  = os.read.lines(file)
   val solved = Solving.solve(lines)
   val res1   = solved.hits

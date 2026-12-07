@@ -152,8 +152,8 @@ counts?
 import util.matching.Regex
 
 object DataDefs:
-  type Count = Int // size of a contiguous group of broken springs
-  type Spring = Char // one spring: . # ?
+  type Count   = Int    // size of a contiguous group of broken springs
+  type Spring  = Char   // one spring: . # ?
   type Springs = String // a group of springs
   // enum Condition:
   //   case Operational, Damaged, Unknown
@@ -225,23 +225,23 @@ object Solving:
 
   def solve2OneLine(line: String): Long =
     val (springs, counts) = Parsing.parseLine(line)
-    val unfoldedSprings = List.fill(5)(springs).mkString("?")
-    val unfoldedCounts = List.fill(5)(counts).flatten
+    val unfoldedSprings   = List.fill(5)(springs).mkString("?")
+    val unfoldedCounts    = List.fill(5)(counts).flatten
     memoize("." + unfoldedSprings)(unfoldedCounts)
 
   def solve2(lines: List[String]): Long = lines.map(solve2OneLine).sum
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "12" / "12.test.input.txt")
-  lazy val res1 = Solving.solve1(lines.toList)
-  lazy val res2 = Solving.solve2(lines.toList)
+  private val lines = os.read.lines(os.pwd / "2023" / "12" / "test")
+  val res1     = Solving.solve1(lines.toList)
+  val res2     = Solving.solve2(lines.toList)
 // Test.res1 // part 1: 21
 // Test.res2 // part 2: 525152
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "12" / "12.input.txt")
-  lazy val res1 = Solving.solve1(lines.toList)
-  // lazy val res2 = Solving.solve2OneLine(lines.head)
-  lazy val res2 = Solving.solve2(lines.toList)
+  private val lines = os.read.lines(os.pwd / "2023" / "12" / "input")
+  val res1     = Solving.solve1(lines.toList)
+  // val res2 = Solving.solve2OneLine(lines.head)
+  val res2 = Solving.solve2(lines.toList)
 // Main.res1 // part 1: 7090
 // Main.res2 // part 2: 6792010726878

@@ -45,7 +45,7 @@ object Solving:
     simulate(rock, floor, _ == Start) - rock.size + 1
 
 object Test:
-  val file  = os.pwd / "2022" / "14" / "14.test.input.txt"
+  val file  = os.pwd / "2022" / "14" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)
@@ -53,7 +53,7 @@ object Test:
 // Test.res2 // part 2: 93
 
 object Main:
-  val file  = os.pwd / "2022" / "14" / "14.input.txt"
+  val file  = os.pwd / "2022" / "14" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)

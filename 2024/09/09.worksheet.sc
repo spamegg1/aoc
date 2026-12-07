@@ -170,15 +170,15 @@ object Solving:
     disk.checksum
 
 object Test:
-  private lazy val line = os.read(os.pwd / "2024" / "09" / "09.test.input.txt")
-  lazy val res1      = Solving.solve1(line)
-  lazy val res2      = Solving.solve2(line)
+  private lazy val line = os.read(os.pwd / "2024" / "09" / "test")
+  val res1         = Solving.solve1(line)
+  val res2         = Solving.solve2(line)
 // Test.res1 // part 1: 1928
 // Test.res2 // part 2: 2858
 
 object Main:
-  private lazy val line = os.read(os.pwd / "2024" / "09" / "09.input.txt")
-  lazy val res1      = Solving.solve1(line)
-  lazy val res2      = Solving.solve2(line)
+  private lazy val line = os.read(os.pwd / "2024" / "09" / "input")
+  val res1         = Solving.solve1(line)
+  val res2         = Solving.solve2(line)
 // Main.res1 // part 1: 6242766523059
 // Main.res2 // part 2: 6272188244509

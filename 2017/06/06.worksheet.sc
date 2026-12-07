@@ -58,17 +58,17 @@ object Solving:
     helper2(firstSeen.next)(firstSeen.banks)(1)
 
 object Test:
-  lazy val file = os.pwd / "2017" / "06" / "06.test.input.txt"
+  val file      = os.pwd / "2017" / "06" / "test"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1      = Solving.solve1(line)
+  val res2      = Solving.solve2(line)
 // Test.res1 // part 1: 5
 // Test.res2 // part 2: 4
 
 object Main:
-  lazy val file = os.pwd / "2017" / "06" / "06.input.txt"
+  val file      = os.pwd / "2017" / "06" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1      = Solving.solve1(line)
+  val res2      = Solving.solve2(line)
 // Main.res1 // part 1: 12841
 // Main.res2 // part 2: 8038

@@ -104,17 +104,17 @@ object DataDefs:
   extension (char: Char)
     def toMove: Move = char match
       case 'L' => Left
-      case 'R' => Right      
+      case 'R' => Right
 
-  type Node = String // node labels
+  type Node      = String // node labels
   type Wasteland = Graph[Node, LDiEdge[Node, Move]]
 
   case class Bond(label: Node, left: Node, right: Node)
-  
+
   // for infix sugar n1 ~> n2 +: l ; ~> is given by DiEdgeImplicits.
   extension (e: DiEdge[Node])
     def +:(move: Move) = new LDiEdge[Node, Move]:
-      def label: Move = move
+      def label: Move  = move
       def source: Node = e.source
       def target: Node = e.target
 
@@ -129,7 +129,7 @@ object Parsing:
   def parseBonds(lines: Seq[String]): Seq[Bond] = lines.map(parseBond)
 
   def parseInput(raw: Seq[String]): (List[Move], Seq[Bond]) =
-    val lines = raw.filter(_.nonEmpty)
+    val lines          = raw.filter(_.nonEmpty)
     val (moves, bonds) = (lines(0), lines.drop(1))
     (parseMoves(moves), parseBonds(bonds))
 
@@ -182,10 +182,10 @@ object Test:
       |ZZZ = (ZZZ, ZZZ)""".stripMargin.split("\n").toSeq
   lazy val (moves1, bonds1) = Parsing.parseInput(testInput1)
   lazy val (moves2, bonds2) = Parsing.parseInput(testInput2)
-  lazy val wasteland1 = Wasteland.populate(bonds1)
-  lazy val wasteland2 = Wasteland.populate(bonds2)
-  lazy val testResult1 = 0
-  lazy val testResult2 = 0
+  lazy val wasteland1       = Wasteland.populate(bonds1)
+  lazy val wasteland2       = Wasteland.populate(bonds2)
+  lazy val testResult1      = 0
+  lazy val testResult2      = 0
 // given DataDefs.Wasteland = Test.wasteland1
 // Wasteland.runMoves(Test.moves1)("AAA")
 // given DataDefs.Wasteland = Test.wasteland2
@@ -195,11 +195,11 @@ object Test:
 // Test.testResult2 // part 2: ???
 
 object Main:
-  private lazy val lines: Seq[String] = os.read.lines(os.pwd / "08.input.txt")
-  lazy val (moves, bonds) = Parsing.parseInput(lines)
-  lazy val wasteland = Wasteland.populate(bonds)
-  lazy val res1 = 0
-  lazy val res2 = 0
+  private val lines: Seq[String] = os.read.lines(os.pwd / "input")
+  lazy val (moves, bonds)        = Parsing.parseInput(lines)
+  lazy val wasteland             = Wasteland.populate(bonds)
+  val res1                  = 0
+  val res2                  = 0
 // Main.wasteland.nodes
 // Main.res1 // part 1: 11309
 // Main.res2 // part 2: 13740108158591

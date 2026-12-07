@@ -162,7 +162,7 @@ The head smoothie chef places it in the blender.
  */
 object DataDefs:
   type BaseFive = String
-  type Snafu = String
+  type Snafu    = String
 
   extension (c: Char)
     def fromSnafu = c match
@@ -175,8 +175,8 @@ object DataDefs:
   extension (baseFive: String)
     def toSnafu: Snafu =
       val digits = baseFive.reverse.map(_.asDigit)
-      var carry = 0
-      var res = List[String]()
+      var carry  = 0
+      var res    = List[String]()
 
       for digit <- digits do
         val newDigit = digit + carry
@@ -199,7 +199,7 @@ object DataDefs:
 
 object Parsing:
   import DataDefs.*
-  def parseLine(line: String) = line.reverse.map(_.fromSnafu).zipWithIndex
+  def parseLine(line: String)   = line.reverse.map(_.fromSnafu).zipWithIndex
   def parse(lines: Seq[String]) = lines map parseLine
 
 object Solving:
@@ -219,11 +219,11 @@ object Solving:
     .toSnafu
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2022" / "25" / "25.test.input.txt")
-  lazy val res1 = Solving.solve1(lines)
+  private val lines = os.read.lines(os.pwd / "2022" / "25" / "test")
+  val res1          = Solving.solve1(lines)
 // Test.res1 // part 1: 4890, 2=-1=0
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2022" / "25" / "25.input.txt")
-  lazy val res1 = Solving.solve1(lines)
+  private val lines = os.read.lines(os.pwd / "2022" / "25" / "input")
+  val res1          = Solving.solve1(lines)
 // Main.res1 // part 1: 32005641587247, 2=20---01==222=0=0-2

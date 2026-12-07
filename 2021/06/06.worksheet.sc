@@ -29,7 +29,7 @@ object Solving:
     lantern.fish.values.sum
 
 object Test:
-  val file  = os.pwd / "2021" / "06" / "06.test.input.txt"
+  val file  = os.pwd / "2021" / "06" / "test"
   val lines = os.read.lines(file)
   val res11 = Solving.solve(lines)(18)
   val res12 = Solving.solve(lines)(80)
@@ -39,7 +39,7 @@ object Test:
 // Test.res2 // part 2: 26984457539
 
 object Main:
-  val file  = os.pwd / "2021" / "06" / "06.input.txt"
+  val file  = os.pwd / "2021" / "06" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve(lines)(80)
   val res2  = Solving.solve(lines)(256)

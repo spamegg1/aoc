@@ -110,21 +110,21 @@ object Parsing:
   def finder(pred: Char => Boolean)(lines: Seq[String]): Seq[Point] =
     for
       (line, y) <- lines.zipWithIndex
-      (c, x) <- line.zipWithIndex
+      (c, x)    <- line.zipWithIndex
       if pred(c)
     yield Point(x, y)
 
   val findAllSymbols = finder(_.isSymbol) // part 1
-  val findAsterisks = finder(_ == '*') // part 2
+  val findAsterisks  = finder(_ == '*')   // part 2
 
   def findNumbersInLine(y: Y, line: String): Seq[Part] =
     val matches = "[0-9]+".r.findAllIn(line)
     val numbers = collection.mutable.Queue.empty[Part]
     while matches.hasNext do
       val number = matches.next()
-      val start = Point(matches.start, y)
-      val end = Point(matches.end - 1, y) // this index is off-by-1, so fix it.
-      val part = Part(number.toInt, Interval(start, end))
+      val start  = Point(matches.start, y)
+      val end    = Point(matches.end - 1, y) // this index is off-by-1, so fix it.
+      val part   = Part(number.toInt, Interval(start, end))
       numbers.append(part)
     numbers.toSeq
 
@@ -134,7 +134,7 @@ object PartsAndGears:
   def findAllParts(lines: Seq[String], symbols: Seq[Point]): Seq[Part] =
     for
       (line, y) <- lines.zipWithIndex
-      part <- Parsing.findNumbersInLine(y, line)
+      part      <- Parsing.findNumbersInLine(y, line)
       if symbols.exists(_.isNear(part.interval))
     yield part
 
@@ -146,30 +146,30 @@ object PartsAndGears:
 
   def findAllGears(lines: Seq[String], symbols: Seq[Point]): Seq[Gear] =
     val asterisks = Parsing.findAsterisks(lines)
-    val parts = findAllParts(lines, symbols)
+    val parts     = findAllParts(lines, symbols)
     asterisks.flatMap(findGear(_, parts))
 
 object Solving:
   def sumPartNumbers(lines: Seq[String]): Int = // for part 1
     val symbols = Parsing.findAllSymbols(lines)
-    val parts = PartsAndGears.findAllParts(lines, symbols)
+    val parts   = PartsAndGears.findAllParts(lines, symbols)
     parts.map(_.partNumber).sum
 
   def sumGearRatios(lines: Seq[String]): Int = // for part 2
     val symbols = Parsing.findAllSymbols(lines)
-    val gears = PartsAndGears.findAllGears(lines, symbols)
+    val gears   = PartsAndGears.findAllGears(lines, symbols)
     gears.map(_.ratio).sum
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "03" / "03.test.input.txt")
-  lazy val res1 = Solving.sumPartNumbers(lines)
-  lazy val res2 = Solving.sumGearRatios(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "03" / "test")
+  val res1     = Solving.sumPartNumbers(lines)
+  val res2     = Solving.sumGearRatios(lines)
 // Test.res1 // part 1: 4361
 // Test.res2 // part 2: 467835
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "03" / "03.input.txt")
-  lazy val res1 = Solving.sumPartNumbers(lines)
-  lazy val res2 = Solving.sumGearRatios(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "03" / "input")
+  val res1     = Solving.sumPartNumbers(lines)
+  val res2     = Solving.sumGearRatios(lines)
 // Main.res1 // Part 1: 514969
 // Main.res2 // Part 2: 78915902

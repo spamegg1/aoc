@@ -116,9 +116,9 @@ object Parsing:
   // some hands have the colors out of order, or don't have all 3 colors.
   // Add missing colors with 0 count, and in correct order.
   def addMissingColors(cubes: List[Cubes]): Hand =
-    val red = cubes.find(_.color == Red).getOrElse(Cubes(Red, 0))
+    val red   = cubes.find(_.color == Red).getOrElse(Cubes(Red, 0))
     val green = cubes.find(_.color == Green).getOrElse(Cubes(Green, 0))
-    val blue = cubes.find(_.color == Blue).getOrElse(Cubes(Blue, 0))
+    val blue  = cubes.find(_.color == Blue).getOrElse(Cubes(Blue, 0))
     Hand(red, green, blue)
 
   // parse strings like "3 red" or "4 blue" etc.
@@ -128,7 +128,7 @@ object Parsing:
   // parse strings like "3 blue, 4 red", add missing colors / counts.
   def parseHand(rawHand: String): Hand =
     val matches = rawHand.split(", ").toList
-    val cubes = matches.map(parseCubes(_))
+    val cubes   = matches.map(parseCubes(_))
     addMissingColors(cubes)
 
   // parse strings like "Game 13"
@@ -140,18 +140,18 @@ object GameDefs:
 
   // each game has multiple hands, choose highest RGB counts.
   def bestOfAllHands(hands: List[Hand]): Hand =
-    val bestRed = hands.map(_.red.count).max
+    val bestRed   = hands.map(_.red.count).max
     val bestGreen = hands.map(_.green.count).max
-    val bestBlue = hands.map(_.blue.count).max
+    val bestBlue  = hands.map(_.blue.count).max
     Hand(Cubes(Red, bestRed), Cubes(Green, bestGreen), Cubes(Blue, bestBlue))
 
   // convert one line with multiple hands to a game with highest RGB values.
   def lineToGame(line: String): Game =
-    val rawData = line.split(": ").toList // "Game 23: ..."
-    val rawGame = rawData(0) // "Game 23"
+    val rawData  = line.split(": ").toList       // "Game 23: ..."
+    val rawGame  = rawData(0)                    // "Game 23"
     val rawHands = rawData(1).split("; ").toList // "3 blue, 4 red; ..."
-    val gameId = Parsing.parseGameId(rawGame)
-    val hands = rawHands.map(Parsing.parseHand(_))
+    val gameId   = Parsing.parseGameId(rawGame)
+    val hands    = rawHands.map(Parsing.parseHand(_))
     val bestHand = bestOfAllHands(hands)
     Game(gameId, bestHand)
 
@@ -172,17 +172,17 @@ object Solving:
 
 object Test:
   private lazy val goodLine = "Game 1: 3 blue, 4 red; 1 red, 2 green, 6 blue; 2 green"
-  private lazy val badLine = "Game 3: 8 green, 6 blue, 20 red; 5 blue, 4 red, 13 green"
+  private lazy val badLine  = "Game 3: 8 green, 6 blue, 20 red; 5 blue, 4 red, 13 green"
   private lazy val goodGame = GameDefs.lineToGame(goodLine)
-  private lazy val badGame = GameDefs.lineToGame(badLine)
-  lazy val good = goodGame.hand.isLegal(Solving.globalLimit)
-  lazy val bad = badGame.hand.isLegal(Solving.globalLimit)
+  private lazy val badGame  = GameDefs.lineToGame(badLine)
+  lazy val good             = goodGame.hand.isLegal(Solving.globalLimit)
+  lazy val bad              = badGame.hand.isLegal(Solving.globalLimit)
 // Test.good // true
 // Test.bad // false
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "02" / "02.input.txt")
-  lazy val res1 = Solving.solve1(lines)(Solving.globalLimit)
-  lazy val res2 = Solving.solve2(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "02" / "input")
+  val res1     = Solving.solve1(lines)(Solving.globalLimit)
+  val res2     = Solving.solve2(lines)
 // Main.res1 // Part 1: 2913
 // Main.res2 // Part 2: 55593

@@ -56,17 +56,17 @@ object Solving:
     circuit(wire)
 
 object Test:
-  lazy val file  = os.pwd / "2015" / "07" / "07.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)("i")
-  lazy val res2  = Solving.solve2(lines)("y")(65079)("i")
+  val file  = os.pwd / "2015" / "07" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)("i")
+  val res2  = Solving.solve2(lines)("y")(65079)("i")
 // Test.res1 // part 1: 65079
 // Test.res2 // part 2: 456
 
 object Main:
-  lazy val file  = os.pwd / "2015" / "07" / "07.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)("a")
-  lazy val res2  = Solving.solve2(lines)("b")(16076)("a")
+  val file  = os.pwd / "2015" / "07" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)("a")
+  val res2  = Solving.solve2(lines)("b")(16076)("a")
 // Main.res1 // part 1: 16076
 // Main.res2 // part 2: 2797

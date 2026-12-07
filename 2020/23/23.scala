@@ -50,13 +50,13 @@ object Solving:
     first.value.toLong * second.value.toLong
 
 object Test:
-  lazy val res11 = Solving.solve1(389125467)(10)
-  lazy val res12 = Solving.solve1(389125467)(100)
-  lazy val res2  = Solving.solve2(389125467)(10000000)(1000000)
+  val res11 = Solving.solve1(389125467)(10)
+  val res12 = Solving.solve1(389125467)(100)
+  val res2  = Solving.solve2(389125467)(10000000)(1000000)
 
 object Main:
-  lazy val res1 = Solving.solve1(589174263)(100)
-  lazy val res2 = Solving.solve2(589174263)(10000000)(1000000)
+  val res1 = Solving.solve1(589174263)(100)
+  val res2 = Solving.solve2(589174263)(10000000)(1000000)
 
 @main
 def run: Unit =

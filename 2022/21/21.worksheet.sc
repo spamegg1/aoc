@@ -55,7 +55,7 @@ object Solving:
     (eval(left), eval(right))
 
 object Test:
-  val file  = os.pwd / "2022" / "21" / "21.test.input.txt"
+  val file  = os.pwd / "2022" / "21" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)(301L)
@@ -63,7 +63,7 @@ object Test:
 // Test.res2 // part 2: 301
 
 object Main:
-  val file  = os.pwd / "2022" / "21" / "21.input.txt"
+  val file  = os.pwd / "2022" / "21" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)(3_560_324_848_168L) // guess here!

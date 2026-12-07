@@ -39,19 +39,19 @@ object Solving:
     "shiny gold".totalBags - 1
 
 object Test:
-  lazy val file1  = os.pwd / "2020" / "07" / "07.test.input.txt"
-  lazy val file2  = os.pwd / "2020" / "07" / "07.test.input.2.txt"
-  lazy val lines1 = os.read.lines(file1)
-  lazy val lines2 = os.read.lines(file2)
-  lazy val res1   = Solving.solve1(lines1)
-  lazy val res2   = Solving.solve2(lines2)
+  val file1     = os.pwd / "2020" / "07" / "test"
+  val file2     = os.pwd / "2020" / "07" / "07.test.input.2.txt"
+  val lines1    = os.read.lines(file1)
+  val lines2    = os.read.lines(file2)
+  val res1 = Solving.solve1(lines1)
+  val res2 = Solving.solve2(lines2)
 // Test.res1 // part 1: 4
 // Test.res2 // part 2: 126
 
 object Main:
-  lazy val file  = os.pwd / "2020" / "07" / "07.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file      = os.pwd / "2020" / "07" / "input"
+  val lines     = os.read.lines(file)
+  val res1 = Solving.solve1(lines)
+  val res2 = Solving.solve2(lines)
 // Main.res1 // part 1: 268
 // Main.res2 // part 2: 7867

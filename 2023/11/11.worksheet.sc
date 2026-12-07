@@ -136,9 +136,9 @@ rules, then find the length of the shortest path between every pair of galaxies.
 What is the sum of these lengths?
  */
 object DataDefs:
-  type Galaxy = (Int, Int)
+  type Galaxy   = (Int, Int)
   type Distance = Long
-  type Space = Char
+  type Space    = Char
   type Universe = Vector[Vector[Space]]
   extension (u: Universe) def show: String = u.map(_.mkString).mkString("\n")
 
@@ -191,15 +191,15 @@ object Solving:
     allDistances(expanded).sum
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "11" / "11.test.input.txt")
-  lazy val res1 = Solving.solve(lines)(2)
-  lazy val res2 = Solving.solve(lines)(10)
+  private val lines = os.read.lines(os.pwd / "2023" / "11" / "test")
+  val res1     = Solving.solve(lines)(2)
+  val res2     = Solving.solve(lines)(10)
 // Test.res1 // part 1: 374
 // Test.res2 // part 2: 1030
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "11" / "11.input.txt")
-  lazy val res1 = Solving.solve(lines)(2)
-  lazy val res2 = Solving.solve(lines)(1000000)
+  private val lines = os.read.lines(os.pwd / "2023" / "11" / "input")
+  val res1     = Solving.solve(lines)(2)
+  val res2     = Solving.solve(lines)(1000000)
 // Main.res1 // part 1: 9556896
 // Main.res2 // part 2: 685038186836

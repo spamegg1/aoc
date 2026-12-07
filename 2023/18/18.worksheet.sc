@@ -159,7 +159,7 @@ object Solving:
   // since both endpoints are included: #######
   // So we can calculate the perimeter, add its half, plus 1 (because off by 1).
   private def solve(parseFun: List[String] => List[Dig])(lines: List[String]): Long =
-    val digs = parseFun(lines)
+    val digs  = parseFun(lines)
     val posts = digAll(start)(digs)(Nil)
     shoelace(posts) + perimeter(digs) / 2 + 1
 
@@ -167,15 +167,15 @@ object Solving:
   def solve2 = solve(_.map(Parsing.parseDig2(_)))
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "18" / "18.test.input.txt")
-  lazy val res1 = Solving.solve1(lines.toList)
-  lazy val res2 = Solving.solve2(lines.toList)
+  private val lines = os.read.lines(os.pwd / "2023" / "18" / "test")
+  val res1     = Solving.solve1(lines.toList)
+  val res2     = Solving.solve2(lines.toList)
 // Test.res1 // part 1: 62
 // Test.res2 // part 2: 952408144115
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "18" / "18.input.txt")
-  lazy val res1 = Solving.solve1(lines.toList)
-  lazy val res2 = Solving.solve2(lines.toList)
+  private val lines = os.read.lines(os.pwd / "2023" / "18" / "input")
+  val res1     = Solving.solve1(lines.toList)
+  val res2     = Solving.solve2(lines.toList)
 // Main.res1 // part 1: 36807
 // Main.res2 // part 2: 48797603984357

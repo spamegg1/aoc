@@ -77,21 +77,21 @@ object Solving:
     start.howManyOn
 
 object Test:
-  lazy val file1  = os.pwd / "2015" / "18" / "18.test.input.txt"
-  lazy val file2  = os.pwd / "2015" / "18" / "18.test.input.2.txt"
-  lazy val lines1 = os.read.lines(file1)
-  lazy val lines2 = os.read.lines(file2)
-  lazy val res1   = Solving.solve1(lines1)(4)
-  lazy val res2   = Solving.solve2(lines2)(5)
+  val file1  = os.pwd / "2015" / "18" / "test"
+  val file2  = os.pwd / "2015" / "18" / "18.test.input.2.txt"
+  val lines1 = os.read.lines(file1)
+  val lines2 = os.read.lines(file2)
+  val res1   = Solving.solve1(lines1)(4)
+  val res2   = Solving.solve2(lines2)(5)
 // Test.res1 // part 1: 4
 // Test.res2 // part 2: 17
 
 object Main:
-  lazy val file1  = os.pwd / "2015" / "18" / "18.input.txt"
-  lazy val file2  = os.pwd / "2015" / "18" / "18.input.2.txt"
-  lazy val lines1 = os.read.lines(file1)
-  lazy val lines2 = os.read.lines(file2)
-  lazy val res1   = Solving.solve1(lines1)(100)
-  lazy val res2   = Solving.solve2(lines2)(100)
+  val file1  = os.pwd / "2015" / "18" / "input"
+  val file2  = os.pwd / "2015" / "18" / "18.input.2.txt"
+  val lines1 = os.read.lines(file1)
+  val lines2 = os.read.lines(file2)
+  val res1   = Solving.solve1(lines1)(100)
+  val res2   = Solving.solve2(lines2)(100)
 // Main.res1 // part 1: 814
 // Main.res2 // part 2: 924

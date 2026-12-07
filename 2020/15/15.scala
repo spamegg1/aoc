@@ -31,13 +31,13 @@ object Test:
     Seq(3, 2, 1),
     Seq(3, 1, 2)
   )
-  lazy val res1 = nums map Solving.solve(2020)
-  lazy val res2 = nums map Solving.solve(30000000)
+  val res1 = nums map Solving.solve(2020)
+  val res2 = nums map Solving.solve(30000000)
 
 object Main:
   lazy val inp  = Seq(8, 13, 1, 0, 18, 9)
-  lazy val res1 = Solving.solve(2020)(inp)
-  lazy val res2 = Solving.solve(30000000)(inp)
+  val res1 = Solving.solve(2020)(inp)
+  val res2 = Solving.solve(30000000)(inp)
 
 @main
 def run: Unit =

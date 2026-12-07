@@ -137,7 +137,7 @@ object DataDefs:
   import Direction.*
 
   case class Tile(row: Row, col: Col, content: Char, var isEnergized: Boolean = false):
-    def energize: Unit = isEnergized = true
+    def energize: Unit   = isEnergized = true
     def deEnergize: Unit = isEnergized = false
 
   case class Beam(row: Row, col: Col, direction: Direction):
@@ -180,11 +180,11 @@ object DataDefs:
     final def advanceBeams(beams: Beams)(visited: Beams): Beams = beams match
       case head :: next =>
         val (row, col) = (head.row, head.col)
-        val tile = tiles(row)(col)
+        val tile       = tiles(row)(col)
         tile.energize
-        val newBeams = head.advance(tile.content)
+        val newBeams   = head.advance(tile.content)
         val newVisited = head :: visited
-        val nextBeams = filterBeams(newBeams)(newVisited) ::: next
+        val nextBeams  = filterBeams(newBeams)(newVisited) ::: next
         advanceBeams(nextBeams)(newVisited)
       case Nil => Nil
 
@@ -220,8 +220,8 @@ object Solving:
 
   def northBeams(size: Int) = for i <- 0 until size yield Beam(size - 1, i, N)
   def southBeams(size: Int) = for i <- 0 until size yield Beam(0, i, S)
-  def eastBeams(size: Int) = for i <- 0 until size yield Beam(i, 0, E)
-  def westBeams(size: Int) = for i <- 0 until size yield Beam(i, size - 1, W)
+  def eastBeams(size: Int)  = for i <- 0 until size yield Beam(i, 0, E)
+  def westBeams(size: Int)  = for i <- 0 until size yield Beam(i, size - 1, W)
 
   def solve2(lines: Seq[String]): Int =
     val grid = Parsing.parseFile(lines)
@@ -231,15 +231,15 @@ object Solving:
     part2Beams.map(beam => countEnergized(grid)(List(beam))).max
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "16" / "16.test.input.txt")
-  lazy val res1 = Solving.solve1(lines)
-  lazy val res2 = Solving.solve2(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "16" / "test")
+  val res1     = Solving.solve1(lines)
+  val res2     = Solving.solve2(lines)
 // Test.res1 // part 1: 46
 // Test.res2 // part 2: 51
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "16" / "16.input.txt")
-  lazy val res1 = Solving.solve1(lines)
-  lazy val res2 = Solving.solve2(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "16" / "input")
+  val res1     = Solving.solve1(lines)
+  val res2     = Solving.solve2(lines)
 // Main.res1 // part 1: 8021
 // Main.res2 // part 2: 8216 // very slow! 2 mins, needs speeding up

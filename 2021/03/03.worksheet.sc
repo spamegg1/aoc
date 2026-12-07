@@ -29,17 +29,17 @@ object Solving:
     parseLong(oxygen.head.mkString, 2) * parseLong(co2.head.mkString, 2)
 
 object Test:
-  lazy val file  = os.pwd / "2021" / "03" / "03.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file  = os.pwd / "2021" / "03" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Test.res1 // part 1: 198
 // Test.res2 // part 2: 230
 
 object Main:
-  lazy val file  = os.pwd / "2021" / "03" / "03.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)
-  lazy val res2  = Solving.solve2(lines)
+  val file  = os.pwd / "2021" / "03" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 775304
 // Main.res2 // part 2: 1370737

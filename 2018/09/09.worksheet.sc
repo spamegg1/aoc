@@ -62,11 +62,11 @@ object Solving:
 
 object Test:
   val pt1 = Seq((9, 25L), (10, 1618L), (13, 7999L), (17, 1104L), (21, 6111L), (30, 5807L))
-  lazy val res1 = pt1.map((p, m) => Solving.solve(p)(m))
+  val res1 = pt1.map((p, m) => Solving.solve(p)(m))
 // Test.res1 // part 1: 32,8317,146373,2764,54718,37305
 
 object Main:
-  lazy val res1 = Solving.solve(470)(72170L)
-  lazy val res2 = Solving.solve(470)(7217000L)
+  val res1 = Solving.solve(470)(72170L)
+  val res2 = Solving.solve(470)(7217000L)
 // Main.res1 // part 1: 388024
 // Main.res2 // part 2: 3180929875

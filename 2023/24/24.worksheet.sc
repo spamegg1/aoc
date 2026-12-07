@@ -158,15 +158,15 @@ object Solving:
   ???
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "24" / "24.test.input.txt")
-  lazy val res1 = 0
-  lazy val res2 = 0
+  private val lines = os.read.lines(os.pwd / "2023" / "24" / "test")
+  val res1     = 0
+  val res2     = 0
 // Test.res1 // part 1: ???
 // Test.res2 // part 2: ???
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "24" / "24.input.txt")
-  lazy val res1 = 0
-  lazy val res2 = 0
+  private val lines = os.read.lines(os.pwd / "2023" / "24" / "input")
+  val res1     = 0
+  val res2     = 0
 // Main.res1 // part 1: 15107
 // Main.res2 // part 2: 856642398547748

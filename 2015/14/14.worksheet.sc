@@ -34,17 +34,17 @@ object Solving:
     scores.maxBy(_._2)._2
 
 object Test:
-  lazy val file  = os.pwd / "2015" / "14" / "14.test.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)(1000)
-  lazy val res2  = Solving.solve2(lines)(1000)
+  val file  = os.pwd / "2015" / "14" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(1000)
+  val res2  = Solving.solve2(lines)(1000)
 // Test.res1 // part 1: 1120
 // Test.res2 // part 2: 689
 
 object Main:
-  lazy val file  = os.pwd / "2015" / "14" / "14.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res1  = Solving.solve1(lines)(2503)
-  lazy val res2  = Solving.solve2(lines)(2503)
+  val file  = os.pwd / "2015" / "14" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(2503)
+  val res2  = Solving.solve2(lines)(2503)
 // Main.res1 // part 1: 2640
 // Main.res2 // part 2: 1102

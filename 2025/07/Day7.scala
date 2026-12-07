@@ -4,7 +4,7 @@ import io.Source
 
 @main
 def day7(): Unit =
-  val grid = Source.fromFile("2025/07/07.input.txt").getLines().toArray
+  val grid = Source.fromFile("2025/07/input").getLines().toArray
   val (startY, startX) = (for
     y <- grid.indices
     x <- grid(y).indices

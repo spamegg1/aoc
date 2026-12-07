@@ -255,18 +255,18 @@ object Solving:
     findRegions.map(_.price2).sum
 
 object Test:
-  lazy val lines1  = os.read.lines(os.pwd / "2024" / "12" / "12.test.input.1.txt")
-  lazy val lines2  = os.read.lines(os.pwd / "2024" / "12" / "12.test.input.2.txt")
-  lazy val lines3  = os.read.lines(os.pwd / "2024" / "12" / "12.test.input.3.txt")
-  lazy val lines   = Seq(lines1, lines2, lines3)
-  lazy val res1 = lines map Solving.solve1
-  lazy val res2 = lines map Solving.solve2
+  val lines1 = os.read.lines(os.pwd / "2024" / "12" / "12.test.input.1.txt")
+  val lines2 = os.read.lines(os.pwd / "2024" / "12" / "12.test.input.2.txt")
+  val lines3 = os.read.lines(os.pwd / "2024" / "12" / "12.test.input.3.txt")
+  val lines  = Seq(lines1, lines2, lines3)
+  val res1   = lines map Solving.solve1
+  val res2   = lines map Solving.solve2
 // Test.res1 // part 1: 140, 772, 1930
 // Test.res2 // part 2: 80, 436, 1206
 
 object Main:
-  lazy val lines   = os.read.lines(os.pwd / "2024" / "12" / "12.input.txt")
-  lazy val res1 = Solving.solve1(lines)
-  lazy val res2 = Solving.solve2(lines)
+  val lines = os.read.lines(os.pwd / "2024" / "12" / "input")
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 1489582
 // Main.res2 // part 2: 914966

@@ -157,8 +157,8 @@ object DataDefs:
   case class Grid(grid: Seq[Seq[Tile]]):
     val rowSize = grid.size
     val colSize = grid(0).size
-    val start = grid(0)(0)
-    val end = grid(rowSize - 1)(colSize - 1)
+    val start   = grid(0)(0)
+    val end     = grid(rowSize - 1)(colSize - 1)
 
     def neighborInDirection(tile: Tile)(direction: Direction): Tile =
       direction match
@@ -195,8 +195,8 @@ object Solving:
   def populate(grid: Grid): MyGraph =
     val myGraph: MyGraph = Graph.empty
     for
-      tiles <- grid.grid
-      tile <- tiles
+      tiles    <- grid.grid
+      tile     <- tiles
       neighbor <- grid.neighborsOf(tile)
     do myGraph += tile ~ neighbor // ~ provided by UnDiEdgeImplicits
     myGraph
@@ -216,17 +216,17 @@ object Solving:
 
 object Test:
   import DataDefs.*, Direction.*
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "17" / "17.test.input.txt")
+  private val lines           = os.read.lines(os.pwd / "2023" / "17" / "test")
   lazy val (grid, start, end) = Parsing.parse(lines)
-  lazy val graph = Solving.populate(grid)
-  lazy val res1 = Solving.solve1(lines)
-  lazy val res2 = Solving.solve2(lines)
+  lazy val graph              = Solving.populate(grid)
+  val res1               = Solving.solve1(lines)
+  val res2               = Solving.solve2(lines)
 // Test.res1 // part 1: 102
 // Test.res2 // part 2: ???
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "17" / "17.input.txt")
-  lazy val res1 = Solving.solve1(lines)
-  lazy val res2 = Solving.solve2(lines)
+  private val lines = os.read.lines(os.pwd / "2023" / "17" / "input")
+  val res1     = Solving.solve1(lines)
+  val res2     = Solving.solve2(lines)
 // Main.res1 // part 1: 814
 // Main.res2 // part 2: 974

@@ -48,17 +48,17 @@ object Solving:
   def solve2(line: String)           = findRoot(line).map(_.value)
 
 object Test:
-  lazy val file = os.pwd / "2018" / "08" / "08.test.input.txt"
+  val file      = os.pwd / "2018" / "08" / "test"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)
 // Test.res1 // part 1: 138
 // Test.res2 // part 2: 66
 
 object Main:
-  lazy val file = os.pwd / "2018" / "08" / "08.input.txt"
+  val file      = os.pwd / "2018" / "08" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)
 // Main.res1 // part 1: 43825
 // Main.res2 // part 2: 19276

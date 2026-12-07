@@ -120,7 +120,7 @@ object Solving:
     point.score + Seq(i * 2, j * 2, i * -2, j * -2).indexOf(direction)
 
 object Test:
-  val file  = os.pwd / "2022" / "22" / "22.test.input.txt"
+  val file  = os.pwd / "2022" / "22" / "test"
   val lines = os.read.lines(file)
   val path  = "10R5L5R10L4R5L5"
   val res1  = Solving.solve1(lines)(path)

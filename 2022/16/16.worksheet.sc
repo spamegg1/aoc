@@ -71,7 +71,7 @@ object Solving:
     disjoint.max
 
 object Test:
-  val file  = os.pwd / "2022" / "16" / "16.test.input.txt"
+  val file  = os.pwd / "2022" / "16" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)
@@ -79,7 +79,7 @@ object Test:
 // Test.res2 // part 2: 1707
 
 object Main:
-  val file  = os.pwd / "2022" / "16" / "16.input.txt"
+  val file  = os.pwd / "2022" / "16" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)
   val res2  = Solving.solve2(lines)

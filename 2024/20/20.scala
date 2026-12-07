@@ -295,22 +295,22 @@ object Solving:
 
 object Test: // s=3,1 e=7,5 size=15 saved=100
   import DataDefs.*
-  given Track      = os.read.lines(os.pwd / "2024" / "20" / "20.test.input.txt")
-  given size: Int  = 15
-  val start        = (3, 1)
-  val finish       = (7, 5)
-  lazy val res1 = Solving.solve1(start, finish)(10) // 2+3+1+1+1+1+1=10
-  lazy val res2 = Solving.solve2
+  given Track     = os.read.lines(os.pwd / "2024" / "20" / "test")
+  given size: Int = 15
+  val start       = (3, 1)
+  val finish      = (7, 5)
+  val res1        = Solving.solve1(start, finish)(10) // 2+3+1+1+1+1+1=10
+  val res2        = Solving.solve2
 // Test.res2 // part 2:
 
 object Main: // s=67,75 e=43,71 size=141
   import DataDefs.*
-  given Track      = os.read.lines(os.pwd / "2024" / "20" / "20.input.txt")
-  given size: Int  = 141
-  val start        = (67, 75)
-  val finish       = (43, 71)
-  lazy val res1 = Solving.solve1(start, finish)(100)
-  lazy val res2 = Solving.solve2
+  given Track     = os.read.lines(os.pwd / "2024" / "20" / "input")
+  given size: Int = 141
+  val start       = (67, 75)
+  val finish      = (43, 71)
+  val res1        = Solving.solve1(start, finish)(100)
+  val res2        = Solving.solve2
 
 @main
 def run: Unit =

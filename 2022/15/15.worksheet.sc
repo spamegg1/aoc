@@ -50,7 +50,7 @@ object Solving:
   def solve2(lines: Seq[String]) = helper(Parsing.parse(lines), 0)
 
 object Test:
-  val file  = os.pwd / "2022" / "15" / "15.test.input.txt"
+  val file  = os.pwd / "2022" / "15" / "test"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)(10)
   val res2  = Solving.solve2(lines)
@@ -58,7 +58,7 @@ object Test:
 // Test.res2 // part 2: 56000011
 
 object Main:
-  val file  = os.pwd / "2022" / "15" / "15.input.txt"
+  val file  = os.pwd / "2022" / "15" / "input"
   val lines = os.read.lines(file)
   val res1  = Solving.solve1(lines)(2000000)
   val res2  = Solving.solve2(lines)

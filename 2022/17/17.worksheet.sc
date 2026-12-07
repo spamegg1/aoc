@@ -69,7 +69,7 @@ object Solving:
 end Solving
 
 object Test:
-  val file = os.pwd / "2022" / "17" / "17.test.input.txt"
+  val file = os.pwd / "2022" / "17" / "test"
   val line = os.read.lines(file).head
   val res1 = Solving.solve1(2022)(line)
   val res2 = Solving.solve2(1000000000000L)(line)
@@ -77,7 +77,7 @@ object Test:
 // Test.res2 // part 2: 1514285714288
 
 object Main:
-  val file = os.pwd / "2022" / "17" / "17.input.txt"
+  val file = os.pwd / "2022" / "17" / "input"
   val line = os.read.lines(file).head
   val res1 = Solving.solve1(2022)(line)
   val res2 = Solving.solve2(1000000000000L)(line)

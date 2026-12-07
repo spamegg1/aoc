@@ -101,7 +101,7 @@ object Solving:
   def solve2(line: String) = Decoder.decode(Parsing.parse(line))._2.exprVal
 
 object Test:
-  val file  = os.pwd / "2021" / "16" / "16.test.input.txt"
+  val file  = os.pwd / "2021" / "16" / "test"
   val lines = os.read.lines(file)
   val res1  = lines map Solving.solve1
   val res2  = lines map Solving.solve2
@@ -109,7 +109,7 @@ object Test:
 // Test.res2 // part 2: 16, 12, 23, 31, 14, 8, 15, 11, 13, 19, 16, 20
 
 object Main:
-  val file = os.pwd / "2021" / "16" / "16.input.txt"
+  val file = os.pwd / "2021" / "16" / "input"
   val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)

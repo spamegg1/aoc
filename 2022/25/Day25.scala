@@ -11,7 +11,8 @@ object Day25:
     5 * total + digit
   }
 
-  def toSnafu(i: Long): String = if i == 0 then "" else
+  def toSnafu(i: Long): String = if i == 0 then ""
+  else
     val suffix = i % 5 match
       case 0 => "0"
       case 1 => "1"

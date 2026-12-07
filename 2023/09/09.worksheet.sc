@@ -132,9 +132,9 @@ Analyze your OASIS report again, this time extrapolating the previous value for
 each history. What is the sum of these extrapolated values?
  */
 object DataDefs:
-  type Record = Long
+  type Record  = Long
   type History = Seq[Record]
-  type BinOp = (Record, Record) => Record
+  type BinOp   = (Record, Record) => Record
 
 object Parsing:
   import DataDefs.*
@@ -154,7 +154,7 @@ object Solving:
     history.lazyZip(history.tail).map(binOp)
 
   def processManyTimes(binOp: BinOp)(history: History): List[History] =
-    var current = history
+    var current        = history
     var processHistory = List[History](current)
     while current.exists(_ != 0L) do
       current = processOnce(binOp)(current)
@@ -171,15 +171,15 @@ object Solving:
     processHistories.map(reverseProcess(binOp)).sum
 
 object Test:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "09" / "09.test.input.txt")
-  lazy val histories = Parsing.parseAll(lines)
+  private val lines         = os.read.lines(os.pwd / "2023" / "09" / "test")
+  lazy val histories        = Parsing.parseAll(lines)
   lazy val processHistories = Solving.processAll(_ - _)(histories)
-  lazy val res = Solving.reverseAll(_ + _)(processHistories)
+  lazy val res              = Solving.reverseAll(_ + _)(processHistories)
 // Test.res // part 1: 114, part2: 2
 
 object Main:
-  private lazy val lines = os.read.lines(os.pwd / "2023" / "09" / "09.input.txt")
-  lazy val histories = Parsing.parseAll(lines)
+  private val lines          = os.read.lines(os.pwd / "2023" / "09" / "input")
+  lazy val histories         = Parsing.parseAll(lines)
   lazy val processHistories1 = Solving.processAll(_ - _)(histories)
-  lazy val res = Solving.reverseAll(_ + _)(processHistories1)
+  lazy val res               = Solving.reverseAll(_ + _)(processHistories1)
 // Main.res // part 1: 1479011877, part 2: 973

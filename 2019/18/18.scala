@@ -104,30 +104,30 @@ object Solving:
     explore(tunnels, remainingKeys, robots)
 
 object Test:
-  lazy val path   = os.pwd / "2019" / "18"
-  lazy val file1  = path / "18.test.input.1.txt"
-  lazy val file2  = path / "18.test.input.2.txt"
-  lazy val file3  = path / "18.test.input.3.txt"
-  lazy val file4  = path / "18.test.input.4.txt"
-  lazy val file5  = path / "18.test.input.5.txt"
-  lazy val file6  = path / "18.test.input.6.txt"
-  lazy val file7  = path / "18.test.input.7.txt"
-  lazy val file8  = path / "18.test.input.8.txt"
-  lazy val file9  = path / "18.test.input.9.txt"
-  lazy val files1 = Seq(file1, file2, file3, file4, file5)
-  lazy val files2 = Seq(file6, file7, file8, file9)
-  lazy val lines1 = files1 map os.read.lines
-  lazy val lines2 = files2 map os.read.lines
-  lazy val res1   = lines1 map Solving.solve
-  lazy val res2   = lines2 map Solving.solve
+  lazy val path = os.pwd / "2019" / "18"
+  val file1     = path / "18.test.input.1.txt"
+  val file2     = path / "18.test.input.2.txt"
+  val file3     = path / "18.test.input.3.txt"
+  val file4     = path / "18.test.input.4.txt"
+  val file5     = path / "18.test.input.5.txt"
+  val file6     = path / "18.test.input.6.txt"
+  val file7     = path / "18.test.input.7.txt"
+  val file8     = path / "18.test.input.8.txt"
+  val file9     = path / "18.test.input.9.txt"
+  val files1    = Seq(file1, file2, file3, file4, file5)
+  val files2    = Seq(file6, file7, file8, file9)
+  val lines1    = files1 map os.read.lines
+  val lines2    = files2 map os.read.lines
+  val res1 = lines1 map Solving.solve
+  val res2 = lines2 map Solving.solve
 
 object Main:
-  lazy val file1 = os.pwd / "2019" / "18" / "18.input.txt"
-  lazy val file2 = os.pwd / "2019" / "18" / "18.input.patched.txt"
+  val file1      = os.pwd / "2019" / "18" / "input"
+  val file2      = os.pwd / "2019" / "18" / "18.input.patched.txt"
   lazy val line1 = os.read.lines(file1)
   lazy val line2 = os.read.lines(file2)
-  lazy val res1  = Solving.solve(line1)
-  lazy val res2  = Solving.solve(line2)
+  val res1  = Solving.solve(line1)
+  val res2  = Solving.solve(line2)
 
 @main
 def run: Unit =

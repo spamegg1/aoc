@@ -33,7 +33,7 @@ object Solving:
     // os.write(os.pwd / "2018" / "10" / s"${guess}.txt", grid.show)
 
 object Main:
-  lazy val file  = os.pwd / "2018" / "10" / "10.input.txt"
-  lazy val lines = os.read.lines(file)
-  lazy val res   = Solving.solve(lines) // check output text file
+  val file     = os.pwd / "2018" / "10" / "input"
+  val lines    = os.read.lines(file)
+  lazy val res = Solving.solve(lines) // check output text file
 // Main.res // part 1: JLPZFJRH, part 2: 10595

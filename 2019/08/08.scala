@@ -53,18 +53,18 @@ object Solving:
 object Test:
   import DataDefs.*
   given d: Dim  = Dim(2, 2)
-  lazy val file = os.pwd / "2019" / "08" / "08.test.input.txt"
+  val file      = os.pwd / "2019" / "08" / "test"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)
 
 object Main:
   import DataDefs.*
   given d: Dim  = Dim(25, 6)
-  lazy val file = os.pwd / "2019" / "08" / "08.input.txt"
+  val file      = os.pwd / "2019" / "08" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(line)
-  lazy val res2 = Solving.solve2(line)
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)
 
 @main
 def run: Unit =

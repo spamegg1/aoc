@@ -2,7 +2,7 @@ package aoc2025.day8
 
 import math.{pow, sqrt}
 
-val file  = os.pwd / "2025" / "08" / "08.input.txt"
+val file  = os.pwd / "2025" / "08" / "input"
 val lines = os.read.lines(file)
 
 case class Coord(x: Int, y: Int, z: Int):

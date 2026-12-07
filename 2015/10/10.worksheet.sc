@@ -1,5 +1,5 @@
 object DataDefs:
-  lazy val file     = os.pwd / "2015" / "10" / "10.table.txt"
+  val file          = os.pwd / "2015" / "10" / "10.table.txt"
   lazy val tableRaw = os.read.lines(file)
 
   type Name     = String
@@ -35,7 +35,7 @@ object Solving:
   val solve = decayMany(start)
 
 object Main:
-  lazy val res1 = Solving.solve(40)
-  lazy val res2 = Solving.solve(50)
+  val res1 = Solving.solve(40)
+  val res2 = Solving.solve(50)
 // Main.res1 // part 1: 492982
 // Main.res2 // part 2: 6989950

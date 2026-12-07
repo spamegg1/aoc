@@ -40,10 +40,9 @@ object Day13:
 
   def part1(memory: Seq[Long]): Int = IntCode(memory).allOutput
     .grouped(3)
-    .foldLeft(Map.empty[Point, Long]):
-      (tiles, seq) =>
-        val Seq(x, y, id) = seq
-        tiles.updated(Point(x, y), id)
+    .foldLeft(Map.empty[Point, Long]): (tiles, seq) =>
+      val Seq(x, y, id) = seq
+      tiles.updated(Point(x, y), id)
     .values
     .count(_ == 2)
 
@@ -60,13 +59,14 @@ object Day13:
         tiles: Map[Point, Long],
         output: Seq[Long]
     ): (Long, Long, Long, Map[Point, Long]) =
-      output.grouped(3).foldLeft((score, paddle, ball, tiles)):
-        (quad, seq) =>
+      output
+        .grouped(3)
+        .foldLeft((score, paddle, ball, tiles)): (quad, seq) =>
           val (score, paddle, ball, tiles) = quad
-          val Seq(x, y, id) = seq
-          val nextScore  = if x == -1 then id else score
-          val nextPaddle = if id == 3 then x else paddle
-          val nextBall   = if id == 4 then x else ball
+          val Seq(x, y, id)                = seq
+          val nextScore                    = if x == -1 then id else score
+          val nextPaddle                   = if id == 3 then x else paddle
+          val nextBall                     = if id == 4 then x else ball
           (nextScore, nextPaddle, nextBall, tiles.updated(Point(x, y), id))
 
     @tailrec
@@ -97,7 +97,7 @@ object Day13:
   end part2
 
   def main(args: Array[String]): Unit =
-    // val file = os.pwd / "2019" / "13" / "13.input.txt"
+    // val file = os.pwd / "2019" / "13" / "input"
     val file = os.pwd / "2019" / "13" / "13.input.2.txt"
     val line = os.read.lines(file).head
     val data = line.split(",").map(_.toLong).toSeq

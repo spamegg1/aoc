@@ -181,13 +181,13 @@ object DataDefs:
   // Part 2
   extension (r: Range)
     def cap(that: Range): Range =
-      val lower = math.max(r.start, that.start)
+      val lower  = math.max(r.start, that.start)
       val higher = math.min(r.end, that.end)
       Range(lower, higher)
 
   case class Ranges(xs: Range, ms: Range, as: Range, ss: Range, flow: Flow):
     lazy val product: Long = xs.size.toLong * ms.size * as.size * ss.size
-    def isEmpty: Boolean = xs.isEmpty || ms.isEmpty || as.isEmpty || ss.isEmpty
+    def isEmpty: Boolean   = xs.isEmpty || ms.isEmpty || as.isEmpty || ss.isEmpty
 
     private def processRule(rule: Rule): Ranges = rule match
       case Less(category, flow) =>
@@ -207,7 +207,7 @@ object DataDefs:
     def processRules(rules: List[Rule])(acc: Queue[Ranges]): Queue[Ranges] =
       rules match
         case head :: next =>
-          val normal = processRule(head)
+          val normal   = processRule(head)
           val opposite = processRule(head.opposite)
           acc.enqueue(normal)
           opposite.processRules(next)(acc)
@@ -232,7 +232,7 @@ object Parsing:
 
   private def parseWorkflow(line: String): Workflow = line match
     case s"$label{$stuff}" =>
-      val parsedStuff = stuff.split(",").toList
+      val parsedStuff         = stuff.split(",").toList
       val (listOfRules, flow) = (parsedStuff.init, parsedStuff.last)
       Workflow(label.toFlow, parseRules(listOfRules) :+ Unconditional(flow.toFlow))
 
@@ -264,9 +264,9 @@ object Solving:
     Ranges(Range(1, 4001), Range(1, 4001), Range(1, 4001), Range(1, 4001), Name("in"))
 
   private def processRanges(workflows: Map[Flow, Workflow]): Long =
-    var res = 0L
+    var res    = 0L
     var ranges = start
-    val queue = Queue(start)
+    val queue  = Queue(start)
     while queue.nonEmpty do
       ranges = queue.dequeue()
       if ranges.flow == Accepted then res += ranges.product
@@ -278,7 +278,7 @@ object Solving:
 
   def solve1(lines1: List[String])(lines2: List[String]): Long =
     val workflows = Parsing.parseWorkflows(lines1)
-    val parts = Parsing.parseParts(lines2)
+    val parts     = Parsing.parseParts(lines2)
     processParts(workflows)(parts)
 
   def solve2(lines: List[String]): Long =
@@ -286,17 +286,17 @@ object Solving:
     processRanges(workflows)
 
 object Test:
-  lazy val workflows = os.read.lines(os.pwd / "2023" / "19" / "19.test.input.txt").toList
+  lazy val workflows = os.read.lines(os.pwd / "2023" / "19" / "test").toList
   lazy val parts = os.read.lines(os.pwd / "2023" / "19" / "19.test.input.2.txt").toList
-  lazy val res1 = Solving.solve1(workflows)(parts)
-  lazy val res2 = Solving.solve2(workflows)
+  val res1  = Solving.solve1(workflows)(parts)
+  val res2  = Solving.solve2(workflows)
 // Test.res1 // part 1: 19114
 // Test.res2 // part 2: 167.409.079.868.000
 
 object Main:
-  lazy val workflows = os.read.lines(os.pwd / "2023" / "19" / "19.input.txt").toList
-  lazy val parts = os.read.lines(os.pwd / "2023" / "19" / "19.input.2.txt").toList
-  lazy val res1 = Solving.solve1(workflows)(parts)
-  lazy val res2 = Solving.solve2(workflows)
+  lazy val workflows = os.read.lines(os.pwd / "2023" / "19" / "input").toList
+  lazy val parts     = os.read.lines(os.pwd / "2023" / "19" / "19.input.2.txt").toList
+  val res1      = Solving.solve1(workflows)(parts)
+  val res2      = Solving.solve2(workflows)
 // Main.res1 // part 1: 348378
 // Main.res2 // part 2: 121.158.073.425.385

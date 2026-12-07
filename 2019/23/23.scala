@@ -69,10 +69,10 @@ object Solving:
     helper2(Network(Parsing.parse(line)), Seq(), 0, None, adr)
 
 object Main:
-  lazy val file = os.pwd / "2019" / "23" / "23.input.txt"
+  val file      = os.pwd / "2019" / "23" / "input"
   lazy val line = os.read.lines(file).head
-  lazy val res1 = Solving.solve1(255)(line)
-  lazy val res2 = Solving.solve2(255)(line)
+  val res1 = Solving.solve1(255)(line)
+  val res2 = Solving.solve2(255)(line)
 
 @main
 def run: Unit =
