@@ -45,11 +45,11 @@ object Solving:
   val solve2 = solve(checkSue2)
 
 object Main:
-  val file1     = os.pwd / "2015" / "16" / "test"
-  val file2     = os.pwd / "2015" / "16" / "input"
-  lazy val mems = os.read.lines(file1)
-  val lines     = os.read.lines(file2)
-  val res1      = Solving.solve1(lines)(mems)
-  val res2      = Solving.solve2(lines)(mems)
+  val file1 = os.pwd / "2015" / "16" / "test"
+  val file2 = os.pwd / "2015" / "16" / "input"
+  val mems  = os.read.lines(file1)
+  val lines = os.read.lines(file2)
+  val res1  = Solving.solve1(lines)(mems)
+  val res2  = Solving.solve2(lines)(mems)
 // Main.res1 // part 1: 213
 // Main.res2 // part 2: 323

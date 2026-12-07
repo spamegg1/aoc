@@ -73,19 +73,19 @@ object Solving:
 
   def solve2(lines: Seq[String])(row: Int, col: Int) =
     val msg  = solve(lines)(row, col).toString
-    val file = os.pwd / "2016" / "08" / "08.output.txt"
+    val file = os.pwd / "2016" / "08" / "output"
     os.write(file, msg)
 
 object Test:
-  val file     = os.pwd / "2016" / "08" / "test"
-  val lines    = os.read.lines(file)
-  lazy val res = Solving.solve1(lines)(3, 7)
+  val file  = os.pwd / "2016" / "08" / "test"
+  val lines = os.read.lines(file)
+  val res   = Solving.solve1(lines)(3, 7)
 // Test.res // part 1: 6
 
 object Main:
-  val file      = os.pwd / "2016" / "08" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)(6, 50)
-  val res2 = Solving.solve2(lines)(6, 50)
+  val file  = os.pwd / "2016" / "08" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(6, 50)
+  val res2  = Solving.solve2(lines)(6, 50)
 // Main.res1 // part 1: 106
 // Main.res2 // part 2: CFLELOYFCS

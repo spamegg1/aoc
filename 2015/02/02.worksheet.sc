@@ -1,20 +1,20 @@
 object DataDefs:
   case class Dimensions(length: Long, width: Long, height: Long):
-    lazy val side1 = length * width
-    lazy val side2 = width * height
-    lazy val side3 = height * length
+    val side1 = length * width
+    val side2 = width * height
+    val side3 = height * length
 
-    lazy val perim1 = 2 * (length + width)
-    lazy val perim2 = 2 * (width + height)
-    lazy val perim3 = 2 * (height + length)
+    val perim1 = 2 * (length + width)
+    val perim2 = 2 * (width + height)
+    val perim3 = 2 * (height + length)
 
-    lazy val wrapping   = 2 * (side1 + side2 + side3)   // part 1
-    lazy val slack      = List(side1, side2, side3).min // part 1
-    lazy val totalPaper = wrapping + slack              // part 1
+    val wrapping   = 2 * (side1 + side2 + side3)   // part 1
+    val slack      = List(side1, side2, side3).min // part 1
+    val totalPaper = wrapping + slack              // part 1
 
-    lazy val volume      = length * width * height          // part 2
-    lazy val perim       = List(perim1, perim2, perim3).min // part 2
-    lazy val totalRibbon = volume + perim                   // part 2
+    val volume      = length * width * height          // part 2
+    val perim       = List(perim1, perim2, perim3).min // part 2
+    val totalRibbon = volume + perim                   // part 2
 
 object Parsing:
   import DataDefs.*

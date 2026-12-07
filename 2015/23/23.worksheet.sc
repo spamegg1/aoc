@@ -20,7 +20,7 @@ object DataDefs:
   import Instr.*
 
   case class State(ptr: Int, a: Int, b: Int)(using instrs: Seq[Instr]):
-    lazy val halted = ptr < 0 || ptr >= instrs.size
+    val halted = ptr < 0 || ptr >= instrs.size
 
     def updateRegister(reg: Register, fun: Int => Int): State = reg match
       case A => copy(ptr = ptr + 1, a = fun(a))
@@ -75,9 +75,9 @@ object Solving:
   val solve2 = solve(0, 1, 0)
 
 object Test:
-  val file     = os.pwd / "2015" / "23" / "test"
-  val lines    = os.read.lines(file)
-  lazy val res = Solving.solve1(lines).a
+  val file  = os.pwd / "2015" / "23" / "test"
+  val lines = os.read.lines(file)
+  val res   = Solving.solve1(lines).a
 // Test.res // part 1: 2
 
 object Main:

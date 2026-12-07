@@ -1,6 +1,6 @@
 object DataDefs:
-  val file          = os.pwd / "2015" / "10" / "10.table.txt"
-  lazy val tableRaw = os.read.lines(file)
+  val file     = os.pwd / "2015" / "10" / "table"
+  val tableRaw = os.read.lines(file)
 
   type Name     = String
   type Sequence = String
@@ -9,8 +9,8 @@ object DataDefs:
   case class Element(name: Name, seq: Sequence, decays: List[Name])
 
   case class Compound(elements: List[Name])(using table: Table):
-    lazy val decaysTo = Compound(elements.flatMap(table(_).decays))
-    lazy val size     = elements.map(table(_).seq.size).sum
+    val decaysTo = Compound(elements.flatMap(table(_).decays))
+    val size     = elements.map(table(_).seq.size).sum
 
 object Parsing:
   import DataDefs.*

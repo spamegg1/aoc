@@ -43,13 +43,13 @@ object Solving:
       .total
 
 object Test:
-  val file      = os.pwd / "2016" / "18" / "test"
-  lazy val line = os.read.lines(file).head
-  lazy val res  = Solving.solve(line)(10)
+  val file = os.pwd / "2016" / "18" / "test"
+  val line = os.read.lines(file).head
+  val res  = Solving.solve(line)(10)
 
 object Main:
-  val file      = os.pwd / "2016" / "18" / "input"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2016" / "18" / "input"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve(line)(40)
   val res2 = Solving.solve(line)(400000)
 

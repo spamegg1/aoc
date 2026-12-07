@@ -84,25 +84,25 @@ object Solving:
     traverseLines(start, Parsing.parseMoves(lines), Nil)(keypad).map(_.code).mkString
 
 object Test:
-  lazy val start1  = (1, 1, 5)
-  lazy val start2  = (2, 0, 5)
-  lazy val keypad1 = Parsing.generateKeypad1(3)
-  lazy val keypad2 = Parsing.generateKeypad2
-  val file         = os.pwd / "2016" / "02" / "test"
-  val lines        = os.read.lines(file)
-  val res1         = Solving.solve(lines)(start1)(keypad1)
-  val res2         = Solving.solve(lines)(start2)(keypad2)
+  val start1  = (1, 1, 5)
+  val start2  = (2, 0, 5)
+  val keypad1 = Parsing.generateKeypad1(3)
+  val keypad2 = Parsing.generateKeypad2
+  val file    = os.pwd / "2016" / "02" / "test"
+  val lines   = os.read.lines(file)
+  val res1    = Solving.solve(lines)(start1)(keypad1)
+  val res2    = Solving.solve(lines)(start2)(keypad2)
 // Test.res1 // part 1: 1985
 // Test.res2 // part 2: 5DB3
 
 object Main:
-  lazy val start1  = (1, 1, 5)
-  lazy val start2  = (2, 0, 5)
-  lazy val keypad1 = Parsing.generateKeypad1(3)
-  lazy val keypad2 = Parsing.generateKeypad2
-  val file         = os.pwd / "2016" / "02" / "input"
-  val lines        = os.read.lines(file)
-  val res1         = Solving.solve(lines)(start1)(keypad1)
-  val res2         = Solving.solve(lines)(start2)(keypad2)
+  val start1  = (1, 1, 5)
+  val start2  = (2, 0, 5)
+  val keypad1 = Parsing.generateKeypad1(3)
+  val keypad2 = Parsing.generateKeypad2
+  val file    = os.pwd / "2016" / "02" / "input"
+  val lines   = os.read.lines(file)
+  val res1    = Solving.solve(lines)(start1)(keypad1)
+  val res2    = Solving.solve(lines)(start2)(keypad2)
 // Main.res1 // part 1: 78985
 // Main.res2 // part 2: 57DD8

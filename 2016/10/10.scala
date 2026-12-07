@@ -101,16 +101,16 @@ object Solving:
     state.outs.values.filter(_.id.id <= 2).map(_.chips.head).product
 
 object Test: // there are 3 bots, 3 outputs in test
-  val file      = os.pwd / "2016" / "10" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)(3, 3)(2, 5) // 2
-  val res2 = Solving.solve2(lines)(3, 3)       // 5*2*3 = 30
+  val file  = os.pwd / "2016" / "10" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(3, 3)(2, 5) // 2
+  val res2  = Solving.solve2(lines)(3, 3)       // 5*2*3 = 30
 
 object Main: // there are 210 bots, 21 outputs in main
-  val file      = os.pwd / "2016" / "10" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)(210, 21)(17, 61) // 157
-  val res2 = Solving.solve2(lines)(210, 21)         // 1085
+  val file  = os.pwd / "2016" / "10" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(210, 21)(17, 61) // 157
+  val res2  = Solving.solve2(lines)(210, 21)         // 1085
 
 @main
 def run: Unit =

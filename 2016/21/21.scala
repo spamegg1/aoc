@@ -87,7 +87,7 @@ object Solving:
     .foldLeft(pass)((scramble, op) => scramble.operate(op))
 
 object Test:
-  val file      = os.pwd / "2016" / "21" / "test"
+  val file      = os.pwd / "2016" / "21" / "test1"
   val lines     = os.read.lines(file)
   val res1 = Solving.solve1(lines)("abcde")
   val res2 = Solving.solve2(lines)("decab")

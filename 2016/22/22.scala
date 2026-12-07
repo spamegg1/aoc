@@ -62,7 +62,7 @@ object Solving:
     var res   = 0                                         // number of steps
     val grid  = nodes.map(node => node.pos -> node.state(empty.size)).toMap
 
-    // val target = os.pwd / "2016" / "22" / "grid.txt"
+    // val target = os.pwd / "2016" / "22" / "grid"
     // val graph  = Parsing.graph(nodes)(29, empty.pos, goal.pos, empty.size)
     // os.write(target, graph) // this treats x=row (0-34), y=col (0-28)
 
@@ -88,16 +88,16 @@ object Solving:
     res
 
 object Test:
-  val file      = os.pwd / "2016" / "22" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2016" / "22" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 object Main:
-  val file      = os.pwd / "2016" / "22" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2016" / "22" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 @main
 def run: Unit =

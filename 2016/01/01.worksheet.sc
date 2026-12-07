@@ -74,15 +74,15 @@ object Solving:
     travel(startPos)(Parsing.parseMoves(line))(Seq(startCoord)).distance
 
 object Test:
-  lazy val inps = Seq("R2, L3", "R2, R2, R2", "R5, L5, R5, R3")
+  val inps = Seq("R2, L3", "R2, R2, R2", "R5, L5, R5, R3")
   val res1 = inps map Solving.solve1
   val res2 = Solving.solve2("R8, R4, R4, R8")
 // Test.res1 // part 1: 5, 2, 12
 // Test.res2 // part 2: 4
 
 object Main:
-  val file      = os.pwd / "2016" / "01" / "input"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2016" / "01" / "input"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)
 // Main.res1 // part 1: 298

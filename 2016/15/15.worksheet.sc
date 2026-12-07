@@ -35,8 +35,8 @@ object Test:
 // Test.res // part 1: 5
 
 object Main:
-  val file1  = os.pwd / "2016" / "15" / "15.input.1.txt"
-  val file2  = os.pwd / "2016" / "15" / "15.input.2.txt"
+  val file1  = os.pwd / "2016" / "15" / "input1"
+  val file2  = os.pwd / "2016" / "15" / "input2"
   val lines1 = os.read.lines(file1)
   val lines2 = os.read.lines(file2)
   val res1   = Solving.solve(lines1)

@@ -17,14 +17,14 @@ object Items:
     require(weapon.kind == Weapon)
     require(armor.forall(_.kind == Armor))
     require(rings.forall(_.kind == Ring))
-    lazy val cost    = weapon.cost + armor.map(_.cost).sum + rings.map(_.cost).sum
-    lazy val defense = weapon.armor + armor.map(_.armor).sum + rings.map(_.armor).sum
-    lazy val attack  = weapon.damage + armor.map(_.damage).sum + rings.map(_.damage).sum
+    val cost    = weapon.cost + armor.map(_.cost).sum + rings.map(_.cost).sum
+    val defense = weapon.armor + armor.map(_.armor).sum + rings.map(_.armor).sum
+    val attack  = weapon.damage + armor.map(_.damage).sum + rings.map(_.damage).sum
 
   case class Shop(weapons: List[Item], armors: List[Item], rings: List[Item]):
-    lazy val allArmors = Nil :: armors.map(List(_))
-    lazy val allRings = (Nil :: rings.map(List(_))) ++ rings.combinations(2).map(_.toList)
-    lazy val allGears =
+    val allArmors = Nil :: armors.map(List(_))
+    val allRings = (Nil :: rings.map(List(_))) ++ rings.combinations(2).map(_.toList)
+    val allGears =
       for
         weapon <- weapons
         armor  <- allArmors
@@ -100,25 +100,31 @@ object Solving:
     val start  = State(player, boss)
     playGame(start)
 
-  def solve1(shop: Shop) =
-    shop.allGears.filter(tryGear(_) == Winner.User).map(_.cost).min
+  def solve1(shop: Shop) = shop
+    .allGears
+    .filter(tryGear(_) == Winner.User)
+    .map(_.cost)
+    .min
 
-  def solve2(shop: Shop) =
-    shop.allGears.filter(tryGear(_) == Winner.Computer).map(_.cost).max
+  def solve2(shop: Shop) = shop
+    .allGears
+    .filter(tryGear(_) == Winner.Computer)
+    .map(_.cost)
+    .max
 
 object Test:
   import Items.*, Characters.*, Agent.*, Game.*
-  lazy val player = Character(Player, 8, 5, 5)
-  lazy val boss   = Character(Boss, 12, 7, 2)
-  lazy val start  = State(player, boss, Turn.User)
-  lazy val res    = Solving.playGame(start)
+  val player = Character(Player, 8, 5, 5)
+  val boss   = Character(Boss, 12, 7, 2)
+  val start  = State(player, boss, Turn.User)
+  val res    = Solving.playGame(start)
 // Test.res // part 1: Winner = User
 
 object Main:
-  val file      = os.pwd / "2015" / "21" / "21.input.shop.txt"
-  val lines     = os.read(file)
-  lazy val shop = Parsing.parseShop(lines)
-  val res1      = Solving.solve1(shop)
-  val res2      = Solving.solve2(shop)
+  val file  = os.pwd / "2015" / "21" / "shop"
+  val lines = os.read(file)
+  val shop  = Parsing.parseShop(lines)
+  val res1  = Solving.solve1(shop)
+  val res2  = Solving.solve2(shop)
 // Main.res1 // part 1: 78
 // Main.res2 // part 2: 148

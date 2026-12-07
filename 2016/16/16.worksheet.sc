@@ -20,10 +20,10 @@ object Solving:
   def solve(length: Int, input: String) = checksum(modifyUntil(input, length))
 
 object Test:
-  lazy val modifyTest   = Solving.modify("111100001010")
-  lazy val checkTest    = Solving.check("110010110100")
-  lazy val checksumTest = Solving.checksum("110010110100")
-  lazy val res          = Solving.solve(20, "10000")
+  val modifyTest   = Solving.modify("111100001010")
+  val checkTest    = Solving.check("110010110100")
+  val checksumTest = Solving.checksum("110010110100")
+  val res          = Solving.solve(20, "10000")
 // Test.modifyTest   // 1111000010100101011110000
 // Test.checkTest    // 110101
 // Test.checksumTest // 100

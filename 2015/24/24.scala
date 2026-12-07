@@ -14,15 +14,15 @@ object Solving:
     val third = nums.sum / factor
     (1 to MAX) // get all subsets of size 1, ..., MAX
       .flatMap: size =>
-        nums                      // Seq[Long]
-          .combinations(size)     // Iterator[Seq[Long]]
-          .filter(_.sum == third) // Iterator[Seq[Long]]
-          .toSeq                  // Seq[Seq[Long]]
-      .groupBy(_.size)            // Map[Int, Seq[Seq[Long]]]
-      .minBy(_._1)                // (Int, Seq[Seq[Long]])
-      ._2                         // Seq[Seq[Long]]
-      .minBy(_.product)           // Seq[Long]
-      .product                    // Long
+        nums
+          .combinations(size)
+          .filter(_.sum == third)
+          .toSeq
+      .groupBy(_.size)
+      .minBy(_._1)
+      ._2
+      .minBy(_.product)
+      .product
 
   val solve1 = solve(3L)
   val solve2 = solve(4L)

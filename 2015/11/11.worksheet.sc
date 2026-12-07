@@ -24,15 +24,15 @@ object Solving:
     nextPass
 
 object Test:
-  val file     = os.pwd / "2015" / "11" / "test"
-  val lines    = os.read.lines(file)
-  lazy val res = lines map Solving.solve
+  val file  = os.pwd / "2015" / "11" / "test"
+  val lines = os.read.lines(file)
+  val res   = lines map Solving.solve
 // Test.res // abcdffaa, ghjaabcc
 
 object Main:
   import DataDefs.*
-  lazy val line = "cqjxjnds"
-  val res1      = Solving.solve(line)
-  val res2      = Solving.solve(res1.increment)
+  val line = "cqjxjnds"
+  val res1 = Solving.solve(line)
+  val res2 = Solving.solve(res1.increment)
 // Main.res1 // part 1: cqjxxyzz
 // Main.res2 // part 2: cqkaabcc

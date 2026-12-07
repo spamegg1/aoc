@@ -57,12 +57,12 @@ object Test:
   val res2  = Solving.solve2(lines)("HOHOHO") // 6
 
 object Main:
-  val file1     = os.pwd / "2015" / "19" / "input"
-  val file2     = os.pwd / "2015" / "19" / "19.input.2.txt"
-  val lines     = os.read.lines(file1)
-  lazy val line = os.read.lines(file2).head
-  val res1      = Solving.solve1(lines)(line)
-  val res2      = Solving.solve2(lines)(line)
+  val file1 = os.pwd / "2015" / "19" / "input1"
+  val file2 = os.pwd / "2015" / "19" / "input2"
+  val lines = os.read.lines(file1)
+  val line  = os.read.lines(file2).head
+  val res1  = Solving.solve1(lines)(line)
+  val res2  = Solving.solve2(lines)(line)
 
 @main
 def run =

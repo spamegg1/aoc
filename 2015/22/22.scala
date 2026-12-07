@@ -140,15 +140,15 @@ object Solving:
 
 object Test:
   import Characters.*, Game.*, Turn.*, Spells.*, Spell.*
-  lazy val player = Character(10, 250, 0, 0)
-  lazy val boss   = Character(13, 0, 8, 0)
-  lazy val start  = State(player, boss, Player, Nil, 0)
-  lazy val state1 = start.cast(Poison)
-  lazy val state2 = state1.applyEffects
-  lazy val state3 = state2.attack
-  lazy val state4 = state3.applyEffects
-  lazy val state5 = state4.cast(MagicMissile)
-  lazy val state6 = state5.applyEffects
+  val player = Character(10, 250, 0, 0)
+  val boss   = Character(13, 0, 8, 0)
+  val start  = State(player, boss, Player, Nil, 0)
+  val state1 = start.cast(Poison)
+  val state2 = state1.applyEffects
+  val state3 = state2.attack
+  val state4 = state3.applyEffects
+  val state5 = state4.cast(MagicMissile)
+  val state6 = state5.applyEffects
 // Test.start // P 10 hp, 0 armor, 250 mana - B 13 hp
 // Test.state1 // P 10 hp, 0 armor, 77 mana - B 13 hp
 // Test.state2 // P 10 hp, 0 armor, 77 mana - B 10 hp
@@ -159,27 +159,27 @@ object Test:
 
 object Test2:
   import Characters.*, Game.*, Turn.*, Spells.*, Spell.*
-  lazy val player  = Character(10, 250, 0, 0)
-  lazy val boss    = Character(14, 0, 8, 0)
-  lazy val start   = State(player, boss, Player, Nil, 0)
-  lazy val state1  = start.cast(Recharge)       // 229
-  lazy val state2  = state1.applyEffects
-  lazy val state3  = state2.attack
-  lazy val state4  = state3.applyEffects
-  lazy val state5  = state4.cast(Shield)        // 229 + 113 = 342
-  lazy val state6  = state5.applyEffects
-  lazy val state7  = state6.attack
-  lazy val state8  = state7.applyEffects
-  lazy val state9  = state8.cast(Drain)         // 342 + 73 = 415
-  lazy val state10 = state9.applyEffects
-  lazy val state11 = state10.attack
-  lazy val state12 = state11.applyEffects
-  lazy val state13 = state12.cast(Poison)       // 415 + 173 = 588
-  lazy val state14 = state13.applyEffects
-  lazy val state15 = state14.attack
-  lazy val state16 = state15.applyEffects
-  lazy val state17 = state16.cast(MagicMissile) // 588 + 53 = 641
-  lazy val state18 = state17.applyEffects
+  val player  = Character(10, 250, 0, 0)
+  val boss    = Character(14, 0, 8, 0)
+  val start   = State(player, boss, Player, Nil, 0)
+  val state1  = start.cast(Recharge)       // 229
+  val state2  = state1.applyEffects
+  val state3  = state2.attack
+  val state4  = state3.applyEffects
+  val state5  = state4.cast(Shield)        // 229 + 113 = 342
+  val state6  = state5.applyEffects
+  val state7  = state6.attack
+  val state8  = state7.applyEffects
+  val state9  = state8.cast(Drain)         // 342 + 73 = 415
+  val state10 = state9.applyEffects
+  val state11 = state10.attack
+  val state12 = state11.applyEffects
+  val state13 = state12.cast(Poison)       // 415 + 173 = 588
+  val state14 = state13.applyEffects
+  val state15 = state14.attack
+  val state16 = state15.applyEffects
+  val state17 = state16.cast(MagicMissile) // 588 + 53 = 641
+  val state18 = state17.applyEffects
 // Test2.start // P 10 hp, 0 armor, 250 mana - B 14 hp
 // Test2.state1 // P 10 hp, 0 armor, 21 mana - B 14 hp - ManaRegen 5
 // Test2.state2 // P 10 hp, 0 armor, 122 mana - B 14 hp - ManaRegen 4
@@ -202,11 +202,11 @@ object Test2:
 
 object Main:
   import Characters.*, Game.*, Turn.*, Spells.*, Spell.*
-  lazy val player = Character(50, 500, 0, 0)
-  lazy val boss   = Character(58, 0, 9, 0)
-  lazy val start  = State(player, boss, Player, Nil, 0)
-  val res1        = Solving.solve(hard = false)
-  val res2        = Solving.solve(hard = true)
+  val player = Character(50, 500, 0, 0)
+  val boss   = Character(58, 0, 9, 0)
+  val start  = State(player, boss, Player, Nil, 0)
+  val res1   = Solving.solve(hard = false)
+  val res2   = Solving.solve(hard = true)
 
 @main
 def run: Unit =

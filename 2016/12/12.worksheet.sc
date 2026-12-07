@@ -62,13 +62,13 @@ object Solving:
     state.regs(Reg.A)
 
 object Test:
-  val file     = os.pwd / "2016" / "12" / "test"
-  val lines    = os.read.lines(file)
-  lazy val res = Solving.solve(lines)
+  val file  = os.pwd / "2016" / "12" / "test"
+  val lines = os.read.lines(file)
+  val res   = Solving.solve(lines)
 // Test.res // part 1: 42
 
 object Main:
-  val file     = os.pwd / "2016" / "12" / "input"
-  val lines    = os.read.lines(file)
-  lazy val res = Solving.solve(lines)
+  val file  = os.pwd / "2016" / "12" / "input"
+  val lines = os.read.lines(file)
+  val res   = Solving.solve(lines)
 // Main.res // part 1: 318117, part 2: 9227771

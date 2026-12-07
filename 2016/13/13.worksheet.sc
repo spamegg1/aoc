@@ -41,16 +41,16 @@ object Solving:
   val solve2 = findPath(_.size <= 50)
 
 object Test:
-  lazy val input = 10L
-  lazy val start = (x = 1L, y = 1L)
-  lazy val goal  = (x = 7L, y = 4L)
-  lazy val res   = Solving.solve1(input)(start, goal)._1.size - 1
+  val input = 10L
+  val start = (x = 1L, y = 1L)
+  val goal  = (x = 7L, y = 4L)
+  val res   = Solving.solve1(input)(start, goal)._1.size - 1
 // Test.res // part 1: 11
 
 object Main:
-  lazy val input = 1358L
-  lazy val start = (x = 1L, y = 1L)
-  lazy val goal  = (x = 31L, y = 39L)
+  val input = 1358L
+  val start = (x = 1L, y = 1L)
+  val goal  = (x = 31L, y = 39L)
   val res1  = Solving.solve1(input)(start, goal)._1.size - 1
   val res2  = Solving.solve2(input)(start, goal)._2.size
 // Main.res1 // part 1: 96

@@ -27,8 +27,8 @@ object Solving:
   def solve2(lines: Seq[String]) = lines.count(_.isNice2)
 
 object Test:
-  val file1  = os.pwd / "2015" / "05" / "test"
-  val file2  = os.pwd / "2015" / "05" / "05.test.input.2.txt"
+  val file1  = os.pwd / "2015" / "05" / "test1"
+  val file2  = os.pwd / "2015" / "05" / "test2"
   val lines1 = os.read.lines(file1)
   val lines2 = os.read.lines(file2)
   val res1   = Solving.solve1(lines1)

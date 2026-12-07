@@ -29,9 +29,9 @@ object Test:
 // Test.res2 // part 2:  0,6,6,4,3,3,0,0,0,0
 
 object Main:
-  val file      = os.pwd / "2015" / "12" / "input"
-  lazy val line = os.read.lines(file).head
-  val res1      = Solving.solve1(line)
-  val res2      = Solving.solve2(line)
+  val file = os.pwd / "2015" / "12" / "input"
+  val line = os.read.lines(file).head
+  val res1 = Solving.solve1(line)
+  val res2 = Solving.solve2(line)
 // Main.res1 // part 1: 111754
 // Main.res2 // part 2: 65402

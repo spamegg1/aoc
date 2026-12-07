@@ -40,12 +40,12 @@ object DataDefs:
       .filter(_.clamp(size))
       .map((r, c) => lights(r)(c))
 
-    lazy val nextLights =
+    def nextLights =
       for row <- 0 until size
       yield for col <- 0 until size
       yield lights(row)(col).next(neighborsOf(row, col))
 
-    lazy val nextLights2 =
+    def nextLights2 =
       for row <- 0 until size
       yield for
         col <- 0 until size
@@ -54,9 +54,9 @@ object DataDefs:
         if pos.isCorner(size) then On
         else lights(row)(col).next(neighborsOf(row, col))
 
-    lazy val next      = Grid(nextLights, size)
-    lazy val next2     = Grid(nextLights2, size)
-    lazy val howManyOn = lights.foldLeft(0)((total, row) => total + row.count(_ == On))
+    def next      = Grid(nextLights, size)
+    def next2     = Grid(nextLights2, size)
+    def howManyOn = lights.foldLeft(0)((total, row) => total + row.count(_ == On))
 
 object Parsing:
   import DataDefs.*
@@ -77,8 +77,8 @@ object Solving:
     start.howManyOn
 
 object Test:
-  val file1  = os.pwd / "2015" / "18" / "test"
-  val file2  = os.pwd / "2015" / "18" / "18.test.input.2.txt"
+  val file1  = os.pwd / "2015" / "18" / "test1"
+  val file2  = os.pwd / "2015" / "18" / "test2"
   val lines1 = os.read.lines(file1)
   val lines2 = os.read.lines(file2)
   val res1   = Solving.solve1(lines1)(4)
@@ -87,8 +87,8 @@ object Test:
 // Test.res2 // part 2: 17
 
 object Main:
-  val file1  = os.pwd / "2015" / "18" / "input"
-  val file2  = os.pwd / "2015" / "18" / "18.input.2.txt"
+  val file1  = os.pwd / "2015" / "18" / "input1"
+  val file2  = os.pwd / "2015" / "18" / "input2"
   val lines1 = os.read.lines(file1)
   val lines2 = os.read.lines(file2)
   val res1   = Solving.solve1(lines1)(100)
