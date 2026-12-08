@@ -44,10 +44,10 @@ object Solving:
     .shuffle(card)
 
 object Main:
-  val file      = os.pwd / "2019" / "22" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)(10007)(2019)
-  val res2 = Solving.solve2(lines)(119315717514047L)(101741582076661L)(2020)
+  val file  = os.pwd / "2019" / "22" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(10007)(2019)
+  val res2  = Solving.solve2(lines)(119315717514047L)(101741582076661L)(2020)
 
 @main
 def run: Unit =

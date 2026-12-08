@@ -85,16 +85,16 @@ object Solving:
       i += 1
 
 object Test: // #ip 0
-  val file      = os.pwd / "2018" / "19" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
+  val file  = os.pwd / "2018" / "19" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
 // Test.res1 // part 1: 7
 
 object Main: // #ip 2
-  val file      = os.pwd / "2018" / "19" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2018" / "19" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 1728
 // Main.res2 // part 2: 18200448
 

@@ -74,13 +74,13 @@ object Solving:
     noun * 100 + verb
 
 object Test:
-  val file      = os.pwd / "2019" / "02" / "test"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2019" / "02" / "test"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
 
 object Main:
-  val file      = os.pwd / "2019" / "02" / "input"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2019" / "02" / "input"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)
 

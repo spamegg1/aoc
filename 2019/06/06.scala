@@ -26,16 +26,16 @@ object Solving:
     you.shortestPathTo(santa).get.length - 2
 
 object Test:
-  val file      = os.pwd / "2019" / "06" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2019" / "06" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 object Main:
-  val file      = os.pwd / "2019" / "06" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2019" / "06" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 @main
 def run: Unit =

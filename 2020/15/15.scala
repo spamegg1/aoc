@@ -35,9 +35,9 @@ object Test:
   val res2 = nums map Solving.solve(30000000)
 
 object Main:
-  lazy val inp  = Seq(8, 13, 1, 0, 18, 9)
-  val res1 = Solving.solve(2020)(inp)
-  val res2 = Solving.solve(30000000)(inp)
+  lazy val inp = Seq(8, 13, 1, 0, 18, 9)
+  val res1     = Solving.solve(2020)(inp)
+  val res2     = Solving.solve(30000000)(inp)
 
 @main
 def run: Unit =

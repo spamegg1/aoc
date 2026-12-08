@@ -128,21 +128,21 @@ object Solving:
   def solve2(lines: Seq[String]): Int = explore(Parsing.parse(lines), true)
 
 object Test:
-  val file1      = os.pwd / "2019" / "20" / "20.test.input.1.txt"
-  val file2      = os.pwd / "2019" / "20" / "20.test.input.2.txt"
-  val file3      = os.pwd / "2019" / "20" / "20.test.input.3.txt"
-  val lines1     = os.read.lines(file1)
-  val lines2     = os.read.lines(file2)
-  val lines3     = os.read.lines(file3)
-  val res11 = Solving.solve1(lines1)
-  val res12 = Solving.solve1(lines2)
-  val res2  = Solving.solve2(lines3)
+  val file1  = os.pwd / "2019" / "20" / "20.test.input.1.txt"
+  val file2  = os.pwd / "2019" / "20" / "20.test.input.2.txt"
+  val file3  = os.pwd / "2019" / "20" / "20.test.input.3.txt"
+  val lines1 = os.read.lines(file1)
+  val lines2 = os.read.lines(file2)
+  val lines3 = os.read.lines(file3)
+  val res11  = Solving.solve1(lines1)
+  val res12  = Solving.solve1(lines2)
+  val res2   = Solving.solve2(lines3)
 
 object Main:
-  val file      = os.pwd / "2019" / "20" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2019" / "20" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 @main
 def run: Unit =

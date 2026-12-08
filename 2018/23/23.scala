@@ -57,18 +57,18 @@ object Solving:
     helper(power, Seq(Cube(run, run, run)), nanos)
 
 object Test:
-  val file1     = os.pwd / "2018" / "23" / "23.test.input.1.txt"
-  val file2     = os.pwd / "2018" / "23" / "23.test.input.2.txt"
-  val lines1    = os.read.lines(file1)
-  val lines2    = os.read.lines(file2)
-  val res1 = Solving.solve1(lines1)
-  val res2 = Solving.solve2(lines2)
+  val file1  = os.pwd / "2018" / "23" / "test1"
+  val file2  = os.pwd / "2018" / "23" / "test2"
+  val lines1 = os.read.lines(file1)
+  val lines2 = os.read.lines(file2)
+  val res1   = Solving.solve1(lines1)
+  val res2   = Solving.solve2(lines2)
 
 object Main:
-  val file      = os.pwd / "2018" / "23" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2018" / "23" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 @main
 def run: Unit =

@@ -61,7 +61,7 @@ object Solving:
     Seq(pos.x - size + 1, pos.y - size + 1, size).mkString(",")
 
 object Test:
-  lazy val serials = Seq(18, 42)
+  val serials = Seq(18, 42)
   val res1    = serials map Solving.solve1(3, 300)
   val res2    = serials map Solving.solve2(1, 300)
 

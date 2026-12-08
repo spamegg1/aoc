@@ -22,14 +22,14 @@ object Solving:
     variations.map(shorten).min
 
 object Test:
-  val file      = os.pwd / "2018" / "05" / "test"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2018" / "05" / "test"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)
 
 object Main:
-  val file      = os.pwd / "2018" / "05" / "input"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2018" / "05" / "input"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)
 

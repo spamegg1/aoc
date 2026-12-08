@@ -232,15 +232,15 @@ object Solving:
     disintegrable(settled).size
 
 object Test:
-  val lines     = os.read.lines(os.pwd / "2023" / "22" / "test")
-  val res1 = Solving.solve1(lines)
-  val res2 = 0
+  val lines = os.read.lines(os.pwd / "2023" / "22" / "test")
+  val res1  = Solving.solve1(lines)
+  val res2  = 0
 // Test.res1 // part 1: 5
 // Test.res2 // part 2: ???
 
 object Main:
   private val lines = os.read.lines(os.pwd / "2023" / "22" / "input")
-  val res1     = Solving.solve1(lines)
-  val res2     = 0
+  val res1          = Solving.solve1(lines)
+  val res2          = 0
 // Main.res1 // part 1: 512
 // Main.res2 // part 2: 98167

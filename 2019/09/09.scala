@@ -61,15 +61,15 @@ object Solving:
   val solve2                        = solve(2L)
 
 object Test:
-  val file      = os.pwd / "2019" / "09" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = lines map Solving.solve1
+  val file  = os.pwd / "2019" / "09" / "test"
+  val lines = os.read.lines(file)
+  val res1  = lines map Solving.solve1
 
 object Main:
   val file      = os.pwd / "2019" / "09" / "input"
   lazy val line = os.read.lines(file).head
-  val res1 = Solving.solve1(line)
-  val res2 = Solving.solve2(line)
+  val res1      = Solving.solve1(line)
+  val res2      = Solving.solve2(line)
 
 @main
 def run: Unit =

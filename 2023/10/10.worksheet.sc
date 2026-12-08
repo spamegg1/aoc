@@ -303,7 +303,7 @@ object Test:
 
   private val lines1      = os.read.lines(os.pwd / "2023" / "10" / "10.test.input.1.txt")
   private lazy val animal = Coord(2, 0, List(S, E)) // just look at the input for this.
-  val res1           = Solving.solve1(lines1)(animal)
+  val res1                = Solving.solve1(lines1)(animal)
 
   private val lines2       = os.read.lines(os.pwd / "2023" / "10" / "10.test.input.2.txt")
   private lazy val animal2 = Coord(0, 4, List(S, W)) // just look at the input for this.
@@ -311,7 +311,7 @@ object Test:
   private lazy val coordMaze2 = Parsing.parseCoords(exitMaze2)
   private lazy val loop2      = Solving.findLoop(coordMaze2)(animal2)
   private lazy val loopLines  = Solving.loopByLines(20)(loop2)
-  val res2               = 0
+  val res2                    = 0
 // Test.res1 // part 1: 8
 // Test.res2 // part 2: 10
 
@@ -319,7 +319,7 @@ object Main:
   import DataDefs.*, Exit.*
   private val lines       = os.read.lines(os.pwd / "2023" / "10" / "input")
   private lazy val animal = Coord(111, 14, List(N, E)) // just look at the input for this.
-  val res1           = Solving.solve1(lines)(animal)
-  val res2           = 0
+  val res1                = Solving.solve1(lines)(animal)
+  val res2                = 0
 // Main.res1 // part 1: 6812
 // Main.res2 // part 2: 527

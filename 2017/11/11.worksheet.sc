@@ -50,16 +50,16 @@ object Solving:
     ._2
 
 object Test:
-  val file      = os.pwd / "2017" / "11" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = lines map Solving.solve1
-  val res2 = lines map Solving.solve2
+  val file  = os.pwd / "2017" / "11" / "test"
+  val lines = os.read.lines(file)
+  val res1  = lines map Solving.solve1
+  val res2  = lines map Solving.solve2
 // Test.res1 // part 1: 3,0,2,3
 // Test.res2 // part 2: 3,2,2,3
 
 object Main:
-  val file      = os.pwd / "2017" / "11" / "input"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2017" / "11" / "input"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)
 // Main.res1 // part 1: 743

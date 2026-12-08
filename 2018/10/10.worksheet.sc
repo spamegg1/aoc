@@ -30,10 +30,10 @@ object Solving:
     val guess     = 10595 // 10000 is obvious from input, rest is guesswork
     val newLights = lights map (_.move(guess))
     val grid      = Grid(newLights)
-    // os.write(os.pwd / "2018" / "10" / s"${guess}.txt", grid.show)
+    os.write(os.pwd / "2018" / "10" / s"$guess", grid.show)
 
 object Main:
-  val file     = os.pwd / "2018" / "10" / "input"
-  val lines    = os.read.lines(file)
-  lazy val res = Solving.solve(lines) // check output text file
+  val file  = os.pwd / "2018" / "10" / "input"
+  val lines = os.read.lines(file)
+  val res   = Solving.solve(lines) // check output text file
 // Main.res // part 1: JLPZFJRH, part 2: 10595

@@ -141,14 +141,14 @@ object Solving:
     designs.map(solutions).sum
 
 object Test:
-  val lines     = os.read.lines(os.pwd / "2024" / "19" / "test")
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val lines = os.read.lines(os.pwd / "2024" / "19" / "test")
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 object Main:
-  val lines     = os.read.lines(os.pwd / "2024" / "19" / "input")
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val lines = os.read.lines(os.pwd / "2024" / "19" / "input")
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 @main
 def run: Unit =

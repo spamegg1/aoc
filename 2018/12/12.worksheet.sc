@@ -53,22 +53,22 @@ object Solving:
     //   state = state.next
     //   count += 1
     //   memo(count) = state.plants
-    // os.write(os.pwd / "2018" / "12" / "memo.txt", memo.mkString("\n"))
+    // os.write(os.pwd / "2018" / "12" / "memo", memo.mkString("\n"))
 
     // starting gen 98, every gen increases plants by 51
     // at gen 98, the plant count is 6193
     (generations - 98L) * 51L + 6193L
 
 object Test:
-  val file      = os.pwd / "2018" / "12" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)(20)
+  val file  = os.pwd / "2018" / "12" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(20)
 // Test.res1 // part 1: 325
 
 object Main:
-  val file      = os.pwd / "2018" / "12" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)(20)
-  val res2 = Solving.solve2(lines)(50000000000L)
+  val file  = os.pwd / "2018" / "12" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)(20)
+  val res2  = Solving.solve2(lines)(50000000000L)
 // Main.res1 // part 1: 3421
 // Main.res2 // part 2: 2550000001195

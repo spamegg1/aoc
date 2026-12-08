@@ -90,15 +90,15 @@ object Test:
   val file2     = path / "16.test.input.2.txt"
   val lines1    = os.read(file1)
   val lines2    = os.read(file2)
-  val res1 = Solving.solve1(lines1)
-  val res2 = Solving.solve2(lines2)
+  val res1      = Solving.solve1(lines1)
+  val res2      = Solving.solve2(lines2)
 Test.res1 // part 1: 71
 Test.res2 // part 2: row:11,class:12,seat:13 = 1716
 
 object Main:
-  val file      = os.pwd / "2020" / "16" / "input"
-  val lines     = os.read(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2020" / "16" / "input"
+  val lines = os.read(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 Main.res1 // part 1: 26009
 Main.res2 // part 2: 589685618167

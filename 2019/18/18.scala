@@ -118,16 +118,16 @@ object Test:
   val files2    = Seq(file6, file7, file8, file9)
   val lines1    = files1 map os.read.lines
   val lines2    = files2 map os.read.lines
-  val res1 = lines1 map Solving.solve
-  val res2 = lines2 map Solving.solve
+  val res1      = lines1 map Solving.solve
+  val res2      = lines2 map Solving.solve
 
 object Main:
   val file1      = os.pwd / "2019" / "18" / "input"
   val file2      = os.pwd / "2019" / "18" / "18.input.patched.txt"
   lazy val line1 = os.read.lines(file1)
   lazy val line2 = os.read.lines(file2)
-  val res1  = Solving.solve(line1)
-  val res2  = Solving.solve(line2)
+  val res1       = Solving.solve(line1)
+  val res2       = Solving.solve(line2)
 
 @main
 def run: Unit =

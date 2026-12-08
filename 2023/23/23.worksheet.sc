@@ -131,14 +131,14 @@ object Solving:
 
 object Test:
   private val lines = os.read.lines(os.pwd / "2023" / "23" / "test")
-  val res1     = 0
-  val res2     = 0
+  val res1          = 0
+  val res2          = 0
 // Test.res1 // part 1: 94
 // Test.res2 // part 2: ???
 
 object Main:
   private val lines = os.read.lines(os.pwd / "2023" / "23" / "input")
-  val res1     = 0
-  val res2     = 0
+  val res1          = 0
+  val res2          = 0
 // Main.res1 // part 1: 2106
 // Main.res2 // part 2: 6350

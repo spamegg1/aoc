@@ -59,16 +59,16 @@ object Solving:
     .size
 
 object Test:
-  val file      = os.pwd / "2019" / "24" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)(200)
+  val file  = os.pwd / "2019" / "24" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)(200)
 
 object Main:
-  val file      = os.pwd / "2019" / "24" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)(200)
+  val file  = os.pwd / "2019" / "24" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)(200)
 
 @main
 def run: Unit =

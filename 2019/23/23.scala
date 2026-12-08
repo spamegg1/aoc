@@ -71,8 +71,8 @@ object Solving:
 object Main:
   val file      = os.pwd / "2019" / "23" / "input"
   lazy val line = os.read.lines(file).head
-  val res1 = Solving.solve1(255)(line)
-  val res2 = Solving.solve2(255)(line)
+  val res1      = Solving.solve1(255)(line)
+  val res2      = Solving.solve2(255)(line)
 
 @main
 def run: Unit =

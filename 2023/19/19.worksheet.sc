@@ -288,15 +288,15 @@ object Solving:
 object Test:
   lazy val workflows = os.read.lines(os.pwd / "2023" / "19" / "test").toList
   lazy val parts = os.read.lines(os.pwd / "2023" / "19" / "19.test.input.2.txt").toList
-  val res1  = Solving.solve1(workflows)(parts)
-  val res2  = Solving.solve2(workflows)
+  val res1       = Solving.solve1(workflows)(parts)
+  val res2       = Solving.solve2(workflows)
 // Test.res1 // part 1: 19114
 // Test.res2 // part 2: 167.409.079.868.000
 
 object Main:
   lazy val workflows = os.read.lines(os.pwd / "2023" / "19" / "input").toList
   lazy val parts     = os.read.lines(os.pwd / "2023" / "19" / "19.input.2.txt").toList
-  val res1      = Solving.solve1(workflows)(parts)
-  val res2      = Solving.solve2(workflows)
+  val res1           = Solving.solve1(workflows)(parts)
+  val res2           = Solving.solve2(workflows)
 // Main.res1 // part 1: 348378
 // Main.res2 // part 2: 121.158.073.425.385

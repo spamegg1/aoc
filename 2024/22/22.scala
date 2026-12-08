@@ -236,14 +236,14 @@ object Solving:
     0L // clean this up later!
 
 object Test:
-  val lines     = os.read.lines(os.pwd / "2024" / "22" / "test")
-  val res1 = Solving.solve1(lines)(2000)
-  val res2 = Solving.solve2(lines)(2000)
+  val lines = os.read.lines(os.pwd / "2024" / "22" / "test")
+  val res1  = Solving.solve1(lines)(2000)
+  val res2  = Solving.solve2(lines)(2000)
 
 object Main:
-  val lines     = os.read.lines(os.pwd / "2024" / "22" / "input")
-  val res1 = Solving.solve1(lines)(2000)
-  val res2 = Solving.solve2(lines)(2000)
+  val lines = os.read.lines(os.pwd / "2024" / "22" / "input")
+  val res1  = Solving.solve1(lines)(2000)
+  val res2  = Solving.solve2(lines)(2000)
 
 @main
 def run: Unit =

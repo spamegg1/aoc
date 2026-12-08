@@ -263,14 +263,14 @@ object Solving:
 
 object Test:
   private lazy val line = "rn=1,cm-,qp=3,cm=2,qp-,pc=4,ot=9,ab=5,pc-,pc=6,ot=7"
-  val res1         = Solving.solve1(line)
-  val res2         = Solving.solve2(line)
+  val res1              = Solving.solve1(line)
+  val res2              = Solving.solve2(line)
 // Test.res1 // part 1: 1320
 // Test.res2 // part 2: 145 // comment out this before running Main, pollutes map
 
 object Main:
   private lazy val line = os.read.lines(os.pwd / "2023" / "15" / "input").head
-  val res1         = Solving.solve1(line)
-  val res2         = Solving.solve2(line)
+  val res1              = Solving.solve1(line)
+  val res2              = Solving.solve2(line)
 // Main.res1 // part 1: 521341
 // Main.res2 // part 2: 252782

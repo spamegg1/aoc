@@ -88,18 +88,18 @@ object Solving:
     finalState.head
 
 object Test:
-  val file      = os.pwd / "2018" / "16" / "test"
-  val lines     = os.read(file)
-  val res1 = Solving.solve1(lines)
+  val file  = os.pwd / "2018" / "16" / "test"
+  val lines = os.read(file)
+  val res1  = Solving.solve1(lines)
 // Test.res1 // part 1: 1
 
 object Main:
-  val file1     = os.pwd / "2018" / "16" / "16.input.1.txt"
-  val file2     = os.pwd / "2018" / "16" / "16.input.2.txt"
-  val lines1    = os.read(file1)
-  val lines2    = os.read.lines(file2)
-  val res1 = Solving.solve1(lines1)
-  val res2 = Solving.solve2(lines1, lines2)
+  val file1  = os.pwd / "2018" / "16" / "input1"
+  val file2  = os.pwd / "2018" / "16" / "input2"
+  val lines1 = os.read(file1)
+  val lines2 = os.read.lines(file2)
+  val res1   = Solving.solve1(lines1)
+  val res2   = Solving.solve2(lines1, lines2)
 // Main.res1 // part 1: 567
 // Main.res2 // part 2: 610
 

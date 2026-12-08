@@ -28,8 +28,8 @@ object Test:
   val file        = os.pwd / "2020" / "03" / "test"
   val lines       = os.read.lines(file)
   lazy val slopes = List((1, 1), (3, 1), (5, 1), (7, 1), (1, 2))
-  val res1   = Solving.solve1(lines)(slopes(1))
-  val res2   = Solving.solve2(lines)(slopes)
+  val res1        = Solving.solve1(lines)(slopes(1))
+  val res2        = Solving.solve2(lines)(slopes)
 // Test.res1 // part 1: 7
 // Test.res2 // part 2: 336
 
@@ -37,7 +37,7 @@ object Main:
   val file        = os.pwd / "2020" / "03" / "input"
   val lines       = os.read.lines(file)
   lazy val slopes = List((1, 1), (3, 1), (5, 1), (7, 1), (1, 2))
-  val res1   = Solving.solve1(lines)(slopes(1))
-  val res2   = Solving.solve2(lines)(slopes)
+  val res1        = Solving.solve1(lines)(slopes(1))
+  val res2        = Solving.solve2(lines)(slopes)
 // Main.res1 // part 1: 244
 // Main.res2 // part 2: 9406609920

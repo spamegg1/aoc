@@ -62,17 +62,17 @@ object Solving:
     mostAsleepGuard._1 * mostAsleepGuard._2._1
 
 object Test:
-  val file      = os.pwd / "2018" / "04" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2018" / "04" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Test.res1 // part 1: 240
 // Test.res2 // part 2: 4455
 
 object Main:
-  val file      = os.pwd / "2018" / "04" / "04.input.sorted.txt"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2018" / "04" / "sorted"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 35184
 // Main.res2 // part 2: 37886

@@ -24,16 +24,16 @@ object Solving:
   def solve2(lines: Seq[String]): Fuel = Parsing.parse(lines).map(_.moreFuel).sum
 
 object Test:
-  val file      = os.pwd / "2019" / "01" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2019" / "01" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 object Main:
-  val file      = os.pwd / "2019" / "01" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2019" / "01" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 
 @main
 def run: Unit =

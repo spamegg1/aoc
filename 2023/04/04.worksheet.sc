@@ -149,14 +149,14 @@ object Solving:
 
 object Test:
   private val lines = os.read.lines(os.pwd / "2023" / "04" / "test")
-  val res1     = Solving.sumCardPoints(lines)
-  val res2     = Solving.processCopies(lines)
+  val res1          = Solving.sumCardPoints(lines)
+  val res2          = Solving.processCopies(lines)
 // Test.res1 // part 1: 13
 // Test.res2 // part 2: 30
 
 object Main:
   private val lines = os.read.lines(os.pwd / "2023" / "04" / "input")
-  val res1     = Solving.sumCardPoints(lines)
-  val res2     = Solving.processCopies(lines)
+  val res1          = Solving.sumCardPoints(lines)
+  val res2          = Solving.processCopies(lines)
 // Main.res1 // part 1: 33950
 // Main.res2 // part 2: 14814534

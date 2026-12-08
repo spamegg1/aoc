@@ -137,24 +137,24 @@ object Solving:
 
 // I have 2 copies of the input files. One with carts removed.
 object Test:
-  val file1        = os.pwd / "2018" / "13" / "13.test.input.1.txt"
-  val file2        = os.pwd / "2018" / "13" / "13.test.input.2.txt"
-  val file3        = os.pwd / "2018" / "13" / "13.test.input.3.txt"
-  val file4        = os.pwd / "2018" / "13" / "13.test.input.4.txt"
-  lazy val tracks1 = os.read.lines(file1)
-  lazy val starts1 = os.read.lines(file2)
-  lazy val tracks2 = os.read.lines(file3)
-  lazy val starts2 = os.read.lines(file4)
+  val file1   = os.pwd / "2018" / "13" / "test1"
+  val file2   = os.pwd / "2018" / "13" / "test2"
+  val file3   = os.pwd / "2018" / "13" / "test3"
+  val file4   = os.pwd / "2018" / "13" / "test4"
+  val tracks1 = os.read.lines(file1)
+  val starts1 = os.read.lines(file2)
+  val tracks2 = os.read.lines(file3)
+  val starts2 = os.read.lines(file4)
   val res1    = Solving.solve1(tracks1)(starts1)
   val res2    = Solving.solve2(tracks2)(starts2)
 // Test.res1 // part 1: 7,3
 // Test.res2 // part 2: 6,4
 
 object Main:
-  val file1       = os.pwd / "2018" / "13" / "13.input.1.txt"
-  val file2       = os.pwd / "2018" / "13" / "13.input.2.txt"
-  lazy val tracks = os.read.lines(file1)
-  lazy val starts = os.read.lines(file2)
+  val file1  = os.pwd / "2018" / "13" / "input1"
+  val file2  = os.pwd / "2018" / "13" / "input2"
+  val tracks = os.read.lines(file1)
+  val starts = os.read.lines(file2)
   val res1   = Solving.solve1(tracks)(starts)
   val res2   = Solving.solve2(tracks)(starts)
 // Main.res1 // part 1: 118,112

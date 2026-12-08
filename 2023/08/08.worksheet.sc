@@ -198,8 +198,8 @@ object Main:
   private val lines: Seq[String] = os.read.lines(os.pwd / "input")
   lazy val (moves, bonds)        = Parsing.parseInput(lines)
   lazy val wasteland             = Wasteland.populate(bonds)
-  val res1                  = 0
-  val res2                  = 0
+  val res1                       = 0
+  val res2                       = 0
 // Main.wasteland.nodes
 // Main.res1 // part 1: 11309
 // Main.res2 // part 2: 13740108158591

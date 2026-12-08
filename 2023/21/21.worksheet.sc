@@ -234,8 +234,8 @@ object Test:
   import DataDefs.*, Ground.*
   private val lines      = os.read.lines(os.pwd / "2023" / "21" / "test")
   private lazy val start = Pos(5, 5, Plot) // I replaced S with . in the input file.
-  val res1          = Solving.solve1(lines)(start)(6)
-  val res2          = Solving.solve2(lines)(start)(5000)
+  val res1               = Solving.solve1(lines)(start)(6)
+  val res2               = Solving.solve2(lines)(start)(5000)
 // Test.res1 // part 1: 16
 // Test.res2 // part 2: 16733044
 
@@ -243,7 +243,7 @@ object Main:
   import DataDefs.*, Ground.*
   private val lines      = os.read.lines(os.pwd / "2023" / "21" / "input")
   private lazy val start = Pos(65, 65, Plot) // I replaced S with . in the input file.
-  val res1          = Solving.solve1(lines)(start)(64)
-  val res2          = Solving.solve1(lines)(start)(26501365)
+  val res1               = Solving.solve1(lines)(start)(64)
+  val res2               = Solving.solve1(lines)(start)(26501365)
 // Main.res1 // part 1: 3841
 // Main.res2 // part 2: 636391426712747

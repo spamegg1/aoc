@@ -23,7 +23,7 @@ object Items:
 
   case class Shop(weapons: List[Item], armors: List[Item], rings: List[Item]):
     val allArmors = Nil :: armors.map(List(_))
-    val allRings = (Nil :: rings.map(List(_))) ++ rings.combinations(2).map(_.toList)
+    val allRings  = (Nil :: rings.map(List(_))) ++ rings.combinations(2).map(_.toList)
     val allGears =
       for
         weapon <- weapons
@@ -100,14 +100,12 @@ object Solving:
     val start  = State(player, boss)
     playGame(start)
 
-  def solve1(shop: Shop) = shop
-    .allGears
+  def solve1(shop: Shop) = shop.allGears
     .filter(tryGear(_) == Winner.User)
     .map(_.cost)
     .min
 
-  def solve2(shop: Shop) = shop
-    .allGears
+  def solve2(shop: Shop) = shop.allGears
     .filter(tryGear(_) == Winner.Computer)
     .map(_.cost)
     .max

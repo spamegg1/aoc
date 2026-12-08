@@ -1,0 +1,6 @@
+E -> Set(B, D, F)
+F -> Set(C)
+A -> Set(C)
+B -> Set(A)
+C -> Set()
+D -> Set(A)

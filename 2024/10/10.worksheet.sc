@@ -230,14 +230,14 @@ object Solving:
 
 object Test:
   private val lines = os.read.lines(os.pwd / "2024" / "10" / "test")
-  val res1     = Solving.solve1(lines)
-  val res2     = Solving.solve2(lines)
+  val res1          = Solving.solve1(lines)
+  val res2          = Solving.solve2(lines)
 // Test.res1 // part 1: 36
 // Test.res2 // part 2: 81
 
 object Main:
   private val lines = os.read.lines(os.pwd / "2024" / "10" / "input")
-  val res1     = Solving.solve1(lines)
-  val res2     = Solving.solve2(lines)
+  val res1          = Solving.solve1(lines)
+  val res2          = Solving.solve2(lines)
 // Main.res1 // part 1: 582
 // Main.res2 // part 2: 1302

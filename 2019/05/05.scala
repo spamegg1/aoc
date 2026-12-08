@@ -52,16 +52,16 @@ object Solving:
   val solve2 = solve(5)
 
 object Test:
-  val file1      = os.pwd / "2019" / "05" / "05.test.input.1.txt"
-  val file2      = os.pwd / "2019" / "05" / "05.test.input.2.txt"
-  lazy val line1 = os.read.lines(file1).head
-  lazy val line2 = os.read.lines(file2).head
+  val file1 = os.pwd / "2019" / "05" / "test1"
+  val file2 = os.pwd / "2019" / "05" / "test2"
+  val line1 = os.read.lines(file1).head
+  val line2 = os.read.lines(file2).head
   val res1  = Solving.solve1(line1)
   val res2  = Solving.solve1(line2)
 
 object Main:
-  val file      = os.pwd / "2019" / "05" / "input"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2019" / "05" / "input"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)
 

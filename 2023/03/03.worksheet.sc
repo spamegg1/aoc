@@ -162,14 +162,14 @@ object Solving:
 
 object Test:
   private val lines = os.read.lines(os.pwd / "2023" / "03" / "test")
-  val res1     = Solving.sumPartNumbers(lines)
-  val res2     = Solving.sumGearRatios(lines)
+  val res1          = Solving.sumPartNumbers(lines)
+  val res2          = Solving.sumGearRatios(lines)
 // Test.res1 // part 1: 4361
 // Test.res2 // part 2: 467835
 
 object Main:
   private val lines = os.read.lines(os.pwd / "2023" / "03" / "input")
-  val res1     = Solving.sumPartNumbers(lines)
-  val res2     = Solving.sumGearRatios(lines)
+  val res1          = Solving.sumPartNumbers(lines)
+  val res2          = Solving.sumGearRatios(lines)
 // Main.res1 // Part 1: 514969
 // Main.res2 // Part 2: 78915902

@@ -25,17 +25,17 @@ object Solving:
     .size
 
 object Test:
-  val file1    = os.pwd / "2018" / "25" / "25.test.input.1.txt"
-  val file2    = os.pwd / "2018" / "25" / "25.test.input.2.txt"
-  val file3    = os.pwd / "2018" / "25" / "25.test.input.3.txt"
-  val files    = Seq(file1, file2, file3)
-  val lines    = files map os.read.lines
-  lazy val res = lines map Solving.solve
+  val file1 = os.pwd / "2018" / "25" / "test1"
+  val file2 = os.pwd / "2018" / "25" / "test2"
+  val file3 = os.pwd / "2018" / "25" / "test3"
+  val files = Seq(file1, file2, file3)
+  val lines = files map os.read.lines
+  val res   = lines map Solving.solve
 
 object Main:
-  val file     = os.pwd / "2018" / "25" / "input"
-  val lines    = os.read.lines(file)
-  lazy val res = Solving.solve(lines)
+  val file  = os.pwd / "2018" / "25" / "input"
+  val lines = os.read.lines(file)
+  val res   = Solving.solve(lines)
 
 @main
 def run: Unit =

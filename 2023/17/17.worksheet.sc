@@ -219,14 +219,14 @@ object Test:
   private val lines           = os.read.lines(os.pwd / "2023" / "17" / "test")
   lazy val (grid, start, end) = Parsing.parse(lines)
   lazy val graph              = Solving.populate(grid)
-  val res1               = Solving.solve1(lines)
-  val res2               = Solving.solve2(lines)
+  val res1                    = Solving.solve1(lines)
+  val res2                    = Solving.solve2(lines)
 // Test.res1 // part 1: 102
 // Test.res2 // part 2: ???
 
 object Main:
   private val lines = os.read.lines(os.pwd / "2023" / "17" / "input")
-  val res1     = Solving.solve1(lines)
-  val res2     = Solving.solve2(lines)
+  val res1          = Solving.solve1(lines)
+  val res2          = Solving.solve2(lines)
 // Main.res1 // part 1: 814
 // Main.res2 // part 2: 974

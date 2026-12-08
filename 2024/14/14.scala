@@ -246,17 +246,17 @@ object Solving:
 
 object Test:
   import DataDefs.Size
-  val lines     = os.read.lines(os.pwd / "2024" / "14" / "test")
-  given Size    = (7, 11)
-  val res1 = Solving.solve1(lines)(100) // part 1: 12
+  val lines  = os.read.lines(os.pwd / "2024" / "14" / "test")
+  given Size = (7, 11)
+  val res1   = Solving.solve1(lines)(100) // part 1: 12
 
 object Main:
   import DataDefs.Size
   val lines        = os.read.lines(os.pwd / "2024" / "14" / "input")
   given Size       = (103, 101)
   given grpSz: Int = 20                          // just try some values here
-  val res1    = Solving.solve1(lines)(100)  // part 1: 236628054
-  val res2    = Solving.solve2(lines)(8000) // just try some values here
+  val res1         = Solving.solve1(lines)(100)  // part 1: 236628054
+  val res2         = Solving.solve2(lines)(8000) // just try some values here
 
 @main
 def run: Unit =

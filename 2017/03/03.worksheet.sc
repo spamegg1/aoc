@@ -58,7 +58,7 @@ object Test:
 // Test.res2 // part 2: 806
 
 object Main:
-  lazy val input = 361527
+  val input = 361527
   val res1  = Solving.solve1(input)
   val res2  = Solving.solve2(input)
 // Main.res1 // part 1: 326

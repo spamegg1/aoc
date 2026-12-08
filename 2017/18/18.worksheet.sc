@@ -148,19 +148,19 @@ object Solving:
     twoProgs.p1.sent
 
 object Test:
-  val file1     = os.pwd / "2017" / "18" / "test"
-  val file2     = os.pwd / "2017" / "18" / "18.test.input.2.txt"
-  val lines1    = os.read.lines(file1)
-  val lines2    = os.read.lines(file2)
-  val res1 = Solving.solve1(lines1)
-  val res2 = Solving.solve2(lines2)
+  val file1  = os.pwd / "2017" / "18" / "test1"
+  val file2  = os.pwd / "2017" / "18" / "test2"
+  val lines1 = os.read.lines(file1)
+  val lines2 = os.read.lines(file2)
+  val res1   = Solving.solve1(lines1)
+  val res2   = Solving.solve2(lines2)
 // Test.res1 // part 1: 4
 // Test.res2 // part 2: 3
 
 object Main:
-  val file      = os.pwd / "2017" / "18" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2017" / "18" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 1187
 // Main.res2 // part 2: 5969

@@ -29,17 +29,17 @@ object Solving:
   lazy val solve2 = solve(_.forall)
 
 object Test:
-  val file      = os.pwd / "2020" / "06" / "test"
-  val lines     = os.read.lines(file).toList
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2020" / "06" / "test"
+  val lines = os.read.lines(file).toList
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Test.res1 // part 1: 11
 // Test.res2 // part 2: 6
 
 object Main:
-  val file      = os.pwd / "2020" / "06" / "input"
-  val lines     = os.read.lines(file).toList
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2020" / "06" / "input"
+  val lines = os.read.lines(file).toList
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 6680
 // Main.res2 // part 2: 3117

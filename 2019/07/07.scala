@@ -71,17 +71,17 @@ object Solving:
       .max
 
 object Test:
-  val file1     = os.pwd / "2019" / "07" / "07.test.1.txt"
-  val file2     = os.pwd / "2019" / "07" / "07.test.2.txt"
-  val file3     = os.pwd / "2019" / "07" / "07.test.3.txt"
-  val files     = Seq(file1, file2, file3)
-  val lines     = files.map(os.read.lines(_).head)
-  val res1 = lines map Solving.solve1
-  val res2 = Solving.solve2(lines.head)
+  val file1 = os.pwd / "2019" / "07" / "test1"
+  val file2 = os.pwd / "2019" / "07" / "test2"
+  val file3 = os.pwd / "2019" / "07" / "test3"
+  val files = Seq(file1, file2, file3)
+  val lines = files.map(os.read.lines(_).head)
+  val res1  = lines map Solving.solve1
+  val res2  = Solving.solve2(lines.head)
 
 object Main:
-  val file      = os.pwd / "2019" / "07" / "input"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2019" / "07" / "input"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)
 

@@ -67,19 +67,19 @@ object Solving:
   val solve2 = solve((c, i) => c.next2(i))
 
 object Test:
-  val file1     = os.pwd / "2020" / "14" / "14.test.input.1.txt"
-  val file2     = os.pwd / "2020" / "14" / "14.test.input.2.txt"
-  val lines1    = os.read.lines(file1)
-  val lines2    = os.read.lines(file2)
-  val res1 = Solving.solve1(lines1)
-  val res2 = Solving.solve2(lines2)
+  val file1  = os.pwd / "2020" / "14" / "14.test.input.1.txt"
+  val file2  = os.pwd / "2020" / "14" / "14.test.input.2.txt"
+  val lines1 = os.read.lines(file1)
+  val lines2 = os.read.lines(file2)
+  val res1   = Solving.solve1(lines1)
+  val res2   = Solving.solve2(lines2)
 // Test.res1 // part 1: 165
 // Test.res2 // part 2: 208
 
 object Main:
-  val file      = os.pwd / "2020" / "14" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2020" / "14" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 11884151942312
 // Main.res2 // part 2: 2625449018811

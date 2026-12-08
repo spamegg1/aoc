@@ -556,27 +556,27 @@ object Solving:
   def solve2(boxes: Seq[String], moves: Seq[String], start: Pos)(using size: Int) = 0L
 
 object Test: // robot starts at 2,2 and 4,4
-  val boxes1   = os.read.lines(os.pwd / "2024" / "15" / "test1")
-  val moves1   = os.read.lines(os.pwd / "2024" / "15" / "test2")
-  val boxes2   = os.read.lines(os.pwd / "2024" / "15" / "test3")
-  val moves2   = os.read.lines(os.pwd / "2024" / "15" / "test4")
-  val start1        = (2, 2)
-  val start2        = (4, 4)
-  val res11 = Solving.solve1(boxes1, moves1, start1)(using 8)
-  val res12 = Solving.solve1(boxes2, moves2, start2)(using 10)
-  val res21 = Solving.solve2(boxes1, moves1, start1)(using 8)
-  val res22 = Solving.solve2(boxes2, moves2, start2)(using 10)
+  val boxes1 = os.read.lines(os.pwd / "2024" / "15" / "test1")
+  val moves1 = os.read.lines(os.pwd / "2024" / "15" / "test2")
+  val boxes2 = os.read.lines(os.pwd / "2024" / "15" / "test3")
+  val moves2 = os.read.lines(os.pwd / "2024" / "15" / "test4")
+  val start1 = (2, 2)
+  val start2 = (4, 4)
+  val res11  = Solving.solve1(boxes1, moves1, start1)(using 8)
+  val res12  = Solving.solve1(boxes2, moves2, start2)(using 10)
+  val res21  = Solving.solve2(boxes1, moves1, start1)(using 8)
+  val res22  = Solving.solve2(boxes2, moves2, start2)(using 10)
 // Test.res11 // part 1: 2028
 // Test.res12 // part 1: 10092
 // Test.res21 // part 2: 9021
 // Test.res22 // part 2: 9021
 
 object Main: // robot starts at 24,24
-  val boxes   = os.read.lines(os.pwd / "2024" / "15" / "input1")
-  val moves   = os.read.lines(os.pwd / "2024" / "15" / "input2")
-  val start        = (24, 24)
-  given size: Int  = 50
-  val res1 = Solving.solve1(boxes, moves, start)
-  val res2 = Solving.solve2(boxes, moves, start)
+  val boxes       = os.read.lines(os.pwd / "2024" / "15" / "input1")
+  val moves       = os.read.lines(os.pwd / "2024" / "15" / "input2")
+  val start       = (24, 24)
+  given size: Int = 50
+  val res1        = Solving.solve1(boxes, moves, start)
+  val res2        = Solving.solve2(boxes, moves, start)
 // Main.res1 // part 1: 1478649
 // Main.res2 // part 2:

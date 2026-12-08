@@ -182,7 +182,7 @@ object Test:
 
 object Main:
   private val lines = os.read.lines(os.pwd / "2023" / "02" / "input")
-  val res1     = Solving.solve1(lines)(Solving.globalLimit)
-  val res2     = Solving.solve2(lines)
+  val res1          = Solving.solve1(lines)(Solving.globalLimit)
+  val res2          = Solving.solve2(lines)
 // Main.res1 // Part 1: 2913
 // Main.res2 // Part 2: 55593

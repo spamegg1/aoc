@@ -145,8 +145,8 @@ object Test:
   lazy val raceData = Parsing.parseData(lines)
   lazy val races1   = raceData(Parsing.parseLine1)
   lazy val races2   = raceData(Parsing.parseLine2)
-  val res1     = races1.map(Solving.waysToWin).product // part 1
-  val res2     = races2.map(Solving.waysToWin).head    // part 2
+  val res1          = races1.map(Solving.waysToWin).product // part 1
+  val res2          = races2.map(Solving.waysToWin).head    // part 2
 // Test.res1 // part 1: 288
 // Test.res2 // part 2: 71503
 
@@ -155,7 +155,7 @@ object Main:
   lazy val raceData = Parsing.parseData(lines)
   lazy val races1   = raceData(Parsing.parseLine1)
   lazy val races2   = raceData(Parsing.parseLine2)
-  val res1     = races1.map(Solving.waysToWin).product
-  val res2     = races2.map(Solving.waysToWin).head
+  val res1          = races1.map(Solving.waysToWin).product
+  val res2          = races2.map(Solving.waysToWin).head
 // Main.res1 // part 1: 316800
 // Main.res2 // part 2: 45647654

@@ -26,16 +26,16 @@ object Solving:
   def solve2(line: String) = solve(line).count
 
 object Test:
-  val file      = os.pwd / "2017" / "09" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = lines map Solving.solve1
-  val res2 = lines map Solving.solve2
+  val file  = os.pwd / "2017" / "09" / "test"
+  val lines = os.read.lines(file)
+  val res1  = lines map Solving.solve1
+  val res2  = lines map Solving.solve2
 // Test.res1 // part 1: 1,6,5,16,1,9,9, 3, 1,9, 3, 0
 // Test.res2 // part 2: 0,0,0, 0,4,8,0,17,10,4,13,17
 
 object Main:
-  val file      = os.pwd / "2017" / "09" / "input"
-  lazy val line = os.read.lines(file).head
+  val file = os.pwd / "2017" / "09" / "input"
+  val line = os.read.lines(file).head
   val res1 = Solving.solve1(line)
   val res2 = Solving.solve2(line)
 // Main.res1 // part 1: 21037

@@ -141,15 +141,15 @@ object Solving:
     lefts.map(left => freqs.getOrElse(left, 0L) * left).sum
 
 object Test:
-  val lines     = os.read.lines(os.pwd / "2024" / "01" / "test")
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val lines = os.read.lines(os.pwd / "2024" / "01" / "test")
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Test.res1 // part 1: 11
 // Test.res2 // part 2: 31
 
 object Main:
-  val lines     = os.read.lines(os.pwd / "2024" / "01" / "input")
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val lines = os.read.lines(os.pwd / "2024" / "01" / "input")
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 1222801
 // Main.res2 // part 2: 22545250

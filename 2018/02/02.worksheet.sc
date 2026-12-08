@@ -21,19 +21,19 @@ object Solving:
   def solve2(lines: Seq[String]) = commonLetters(findCorrectBoxes(lines))
 
 object Test:
-  val file1     = os.pwd / "2018" / "02" / "02.test.input.1.txt"
-  val file2     = os.pwd / "2018" / "02" / "02.test.input.2.txt"
-  val lines1    = os.read.lines(file1)
-  val lines2    = os.read.lines(file2)
-  val res1 = Solving.solve1(lines1)
-  val res2 = Solving.solve2(lines2)
+  val file1  = os.pwd / "2018" / "02" / "test1"
+  val file2  = os.pwd / "2018" / "02" / "test2"
+  val lines1 = os.read.lines(file1)
+  val lines2 = os.read.lines(file2)
+  val res1   = Solving.solve1(lines1)
+  val res2   = Solving.solve2(lines2)
 // Test.res1 // part 1: 12
 // Test.res2 // part 2: fgij
 
 object Main:
-  val file      = os.pwd / "2018" / "02" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2018" / "02" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 7350
 // Main.res2 // part 2: wmlnjevbfodamyiqpucrhsukg

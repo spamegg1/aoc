@@ -104,14 +104,14 @@ object Solving:
   def solve2(target: Pos, depth: Int) = aStar(target, Cave.populate(depth, target))
 
 object Test:
-  lazy val target = (10, 10)
-  lazy val depth  = 510
+  val target = (10, 10)
+  val depth  = 510
   val res1   = Solving.solve1(target, depth)
   val res2   = Solving.solve2(target, depth)
 
 object Main:
-  lazy val target = (9, 751)
-  lazy val depth  = 11817
+  val target = (9, 751)
+  val depth  = 11817
   val res1   = Solving.solve1(target, depth)
   val res2   = Solving.solve2(target, depth)
 

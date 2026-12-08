@@ -43,17 +43,17 @@ object Solving:
     (start to end by 17).count(composite)
 
 object Test:
-  val file      = os.pwd / "2017" / "23" / "test"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2017" / "23" / "test"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Test.res1 // part 1: 0
 // Test.res2 // part 2: 917
 
 object Main:
-  val file      = os.pwd / "2017" / "23" / "input"
-  val lines     = os.read.lines(file)
-  val res1 = Solving.solve1(lines)
-  val res2 = Solving.solve2(lines)
+  val file  = os.pwd / "2017" / "23" / "input"
+  val lines = os.read.lines(file)
+  val res1  = Solving.solve1(lines)
+  val res2  = Solving.solve2(lines)
 // Main.res1 // part 1: 3969
 // Main.res2 // part 2: 917

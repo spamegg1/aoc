@@ -189,14 +189,14 @@ object Solving:
 object Test:
   private val lines1 = os.read.lines(os.pwd / "2023" / "20" / "test")
   private val lines2 = os.read.lines(os.pwd / "2023" / "20" / "20.test.input.2.txt")
-  val res1      = 0
-  val res2      = 0
+  val res1           = 0
+  val res2           = 0
 // Test.res1 // part 1: 32000000
 // Test.res2 // part 2: 11687500
 
 object Main:
   private val lines = os.read.lines(os.pwd / "2023" / "20" / "input")
-  val res1     = 0
-  val res2     = 0
+  val res1          = 0
+  val res2          = 0
 // Main.res1 // part 1: 839775244
 // Main.res2 // part 2: 207787533680413
